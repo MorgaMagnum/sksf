@@ -105,7 +105,10 @@
   dialog .chiudi { position: absolute; top: 10px; right: 10px; z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 0; background: #181818; font-size: 20px; }
   dialog .tags { color: var(--dim); font-size: 14px; margin: 10px 0; }
   dialog .tags span { color: #fff; }
-  footer { color: #666; font-size: 13px; padding: 30px 4vw 40px; }
+  footer { color: #888; font-size: 13px; padding: 30px 4vw 40px; text-align: center; }
+  .firma { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+  .firma:hover { color: #fff; }
+  .firma img { border-radius: 4px; }
   @media (min-width: 900px) { :root { --tile: 190px; } }
   /* intro SKSF */
   #intro { position: fixed; inset: 0; z-index: 100; background: #000; display: grid; place-items: center; align-content: center; gap: 24px; cursor: pointer; }
@@ -143,14 +146,14 @@
 <div class="mood" id="mood" role="group" aria-label="Mood"></div>
 <div class="mood piu-filtri" id="filtri" role="group" aria-label="Più filtri" hidden></div>
 <main id="righe"></main>
-<footer>Catalogo aggiornato con Claude Code: /aggiorna, poi /pubblica.</footer>
+<footer><a class="firma" href="https://morgantidesign.it" target="_blank" rel="noopener"><img src="https://morgantidesign.it/wp-content/uploads/2022/03/cropped-company-logo-maker-with-an-enigmatic-icon-913c-el1-9-3-32x32.png" alt="" width="20" height="20" loading="lazy">Created by Andrea Morganti Web Designer</a></footer>
 <dialog id="dettaglio"></dialog>
 
-<script src="data.js?v=1797008734742"></script>
-<script src="immagini.js?v=1797008734742" onerror="window.IMG={}"></script>
-<script src="puntate.js?v=1797008734742" onerror="window.PUNTATE={}"></script>
-<script src="partite.js?v=1797008734742" onerror="window.PARTITE={}"></script>
-<script src="steam-nuovi.js?v=1797008734742" onerror="window.STEAM_NUOVI=[]"></script>
+<script src="data.js?v=1797008830305"></script>
+<script src="immagini.js?v=1797008830305" onerror="window.IMG={}"></script>
+<script src="puntate.js?v=1797008830305" onerror="window.PUNTATE={}"></script>
+<script src="partite.js?v=1797008830305" onerror="window.PARTITE={}"></script>
+<script src="steam-nuovi.js?v=1797008830305" onerror="window.STEAM_NUOVI=[]"></script>
 <script>
 const TIPI = { gioco: "Giochi", romance: "Videogiochi romance", mistero: "Mistero e complotti", serie: "Serie", cinema: "Film", video: "Mondo esplorato", talk: "Talk e stand-up", evento: "Eventi", sport: "Sport" };
 const MOOD = { trash: "Trash", scandalo: "Scandalo", nero: "Umorismo nero", impegnato: "Impegnato", leggero: "Leggero", cute: "Cute", adrenalina: "Adrenalina" };
