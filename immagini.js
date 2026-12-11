@@ -1798,5 +1798,245 @@ window.IMG = {
  "dark": {
   "url": "https://i.ytimg.com/vi/cTvQuB2lheE/hqdefault.jpg",
   "fonte": "YouTube: DARK | Nuovo Trailer Italiano della serie thriller su Netflix"
+ },
+ "cyberpunk-edgerunners": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Cyberpunk_Edgerunners_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Cyberpunk: Edgerunners"
+ },
+ "re-infinite-darkness": {
+  "url": "https://i.ytimg.com/vi/P-js-Eww1OI/hqdefault.jpg",
+  "fonte": "YouTube: Resident Evil: Infinite Darkness | Official Trailer | Netflix"
+ },
+ "re-death-island": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/4f/Resident_Evil_-_Death_Island.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Resident Evil: Death Island"
+ },
+ "castlevania": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/21/Castlevania_netflix_titlecard.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Castlevania (TV series)"
+ },
+ "blue-eye-samurai": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/93/Blue_Eye_Samurai_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Blue Eye Samurai"
+ },
+ "devilman-crybaby": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/11/Devilman-crybaby-visual.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Devilman Crybaby"
+ },
+ "pantheon": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Pantheon_%28TV_series%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Pantheon (TV series)"
+ },
+ "scavengers-reign": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/0c/Scavengers_Reign.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Scavengers Reign"
+ },
+ "hazbin-hotel": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Hazbin_Hotel_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Hazbin Hotel"
+ },
+ "simpson": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Simpsons_yellow_logo.svg/960px-The_Simpsons_yellow_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: The Simpsons"
+ },
+ "futurama": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Futurama_1999_logo.svg/960px-Futurama_1999_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: Futurama"
+ },
+ "family-guy": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Family_Guy_Logo.svg/960px-Family_Guy_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: Family Guy"
+ },
+ "primal": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Primal_logo.svg/960px-Primal_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: Primal (TV series)"
+ },
+ "spider-verse": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/f/fa/Spider-Man_Into_the_Spider-Verse_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Spider-Man: Into the Spider-Verse"
+ },
+ "across-spider-verse": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Spider-Man: Across the Spider-Verse"
+ },
+ "puss-boots": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/7/78/Puss_in_Boots_The_Last_Wish_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Puss in Boots: The Last Wish"
+ },
+ "kung-fu-panda": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/Kung_Fu_Panda_3_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Kung Fu Panda 3"
+ },
+ "klaus": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/26/Klaus_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Klaus (film)"
+ },
+ "mitchells": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/41/MitchellsMachinesPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: The Mitchells vs. the Machines"
+ },
+ "re-leone": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/3/3d/The_Lion_King_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: The Lion King"
+ },
+ "aladdin": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/Aladdin_%281992_Disney_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Aladdin (1992 Disney film)"
+ },
+ "frozen": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/05/Frozen_%282013_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Frozen (2013 film)"
+ },
+ "encanto": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/8/83/Encanto_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Encanto"
+ },
+ "zootropolis": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/96/Zootopia_%28movie_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Zootopia"
+ },
+ "hercules": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/6/65/Hercules_%281997_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Hercules (1997 film)"
+ },
+ "mulan": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Movie_poster_mulan.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Mulan (1998 film)"
+ },
+ "up": {
+  "url": "https://i.ytimg.com/vi/wt8-2pSuRHE/hqdefault.jpg",
+  "fonte": "YouTube: UP - Nuovo trailer del film Disney Pixar"
+ },
+ "wall-e": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/WALL-E_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: WALL-E"
+ },
+ "ratatouille": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/5/50/RatatouillePoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Ratatouille (film)"
+ },
+ "nemo": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/29/Finding_Nemo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Finding Nemo"
+ },
+ "monsters-inc": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/6/63/Monsters_Inc.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Monsters, Inc."
+ },
+ "inside-out": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/0a/Inside_Out_%282015_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Inside Out"
+ },
+ "inside-out-2": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Inside_Out_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Inside Out 2"
+ },
+ "chihiro": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/d/db/Spirited_Away_Japanese_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Spirited Away"
+ },
+ "mononoke": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/8/8c/Princess_Mononoke_Japanese_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Princess Mononoke"
+ },
+ "ragazzo-airone": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/41/How_Do_You_Live_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: The Boy and the Heron"
+ },
+ "your-name": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/0b/Your_Name_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Your Name"
+ },
+ "akira": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/AKIRA_%281988_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Akira (1988 film)"
+ },
+ "perfect-blue": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Perfectblueposter.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Perfect Blue"
+ },
+ "paprika": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/16/Paprikaposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Paprika (2006 film)"
+ },
+ "ghost-shell": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/c/ca/Ghostintheshellposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Ghost in the Shell (1995 film)"
+ },
+ "attack-titan": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/d/d6/Shingeki_no_Kyojin_manga_volume_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Attack on Titan"
+ },
+ "one-piece": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/13/One_Piece_Anime_Logo_International.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: One Piece (1999 TV series)"
+ },
+ "demon-slayer": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/09/Demon_Slayer_-_Kimetsu_no_Yaiba%2C_volume_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Demon Slayer: Kimetsu no Yaiba"
+ },
+ "jujutsu-kaisen": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/46/Jujutsu_kaisen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Jujutsu Kaisen"
+ },
+ "chainsaw-man": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/24/Chainsawman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Chainsaw Man"
+ },
+ "cowboy-bebop": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/a9/Cowboy_Bebop_key_visual.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Cowboy Bebop"
+ },
+ "evangelion": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/7/72/Evangelion_retouched.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Neon Genesis Evangelion"
+ },
+ "frieren": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/6/60/Frieren_Beyond_Journey%27s_End.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Frieren"
+ },
+ "solo-leveling": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/6/6c/Solo_Leveling_Volume_1_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Solo Leveling"
+ },
+ "dandadan": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Dandadan_vol._1_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Dandadan"
+ },
+ "spy-family": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/5/51/Spy_Family_vol_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Spy × Family"
+ },
+ "fma": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/7/7e/Fullmetal_Alchemist_Brotherhood_key_visual.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: List of Fullmetal Alchemist: Brotherhood episodes"
+ },
+ "mob-psycho": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/4b/Mob_Psycho_100_manga_vol_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Mob Psycho 100"
+ },
+ "hunter-x-hunter": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/8/82/Hunter_%C3%97_Hunter_%282011%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: List of Hunter × Hunter (2011 TV series) episodes"
+ },
+ "made-in-abyss": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/9a/Made_in_Abyss_volume_1_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Made in Abyss"
+ },
+ "one-punch-man": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/c/c3/OnePunchMan_manga_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: One-Punch Man"
+ },
+ "liga-portugal": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Liga_Portugal_Betclic_logo.svg/960px-Liga_Portugal_Betclic_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: Primeira Liga"
+ },
+ "big-mouth": {
+  "url": "https://i.ytimg.com/vi/0VyRmndForI/hqdefault.jpg",
+  "fonte": "YouTube: Big Mouth - The Final Season | Official Trailer | Netflix"
+ },
+ "death-note": {
+  "url": "https://i.ytimg.com/vi/liTn_k2cBvI/hqdefault.jpg",
+  "fonte": "YouTube: Death Note | Opening 1: The World | (Lyrics in description)"
  }
 };

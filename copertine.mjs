@@ -45,7 +45,7 @@ async function steam(titolo) {
   };
 }
 
-const HINT = { serie: "TV series", cinema: "film", gioco: "video game" };
+const HINT = { serie: "TV series", cinema: "film", gioco: "video game", animazione: "animated" };
 async function wiki(titolo, tipo, lingua) {
   const q = encodeURIComponent(`${titolo} ${lingua === "en" ? HINT[tipo] || "" : ""}`.trim());
   const j = await json(`https://${lingua}.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=${q}&gsrlimit=3&prop=pageimages&piprop=thumbnail&pithumbsize=600&pilicense=any`);
@@ -54,7 +54,7 @@ async function wiki(titolo, tipo, lingua) {
 }
 
 // Apple/iTunes: locandine di serie, film, podcast e icone app. Pubblico, senza chiavi.
-const MEDIA = { serie: "tvShow", cinema: "movie", talk: "podcast", video: "podcast", gioco: "software" };
+const MEDIA = { serie: "tvShow", cinema: "movie", animazione: "movie", talk: "podcast", video: "podcast", gioco: "software" };
 async function itunes(titolo, media) {
   const j = await json(`https://itunes.apple.com/search?term=${encodeURIComponent(titolo)}&media=${media}&country=IT&limit=8`);
   const inizia = (a, b) => norm(a).startsWith(norm(b)) && norm(b).length > 3; // Apple: confronto severo

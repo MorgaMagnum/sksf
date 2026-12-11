@@ -80,6 +80,7 @@
   .tile > .cov, .hero > .cov, dialog .cover > .cov { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
   .hero > .cov { opacity: .8; }
   /* carattere del titolo per tipo */
+  .ty-animazione { font-family: "Trebuchet MS", "Arial Rounded MT Bold", sans-serif !important; color: #b3ecff; }
   .ty-mistero { font-family: "Courier New", Courier, monospace !important; text-transform: uppercase; color: #b9f6ca; letter-spacing: .02em; }
   .ty-romance { font-family: Georgia, serif !important; font-style: italic; color: #ffd0e0; }
   .ty-gioco { font-family: ui-monospace, Consolas, monospace !important; text-transform: uppercase; letter-spacing: -0.02em; }
@@ -149,15 +150,15 @@
 <footer><a class="firma" href="https://morgantidesign.it" target="_blank" rel="noopener"><img src="https://morgantidesign.it/wp-content/uploads/2022/03/cropped-company-logo-maker-with-an-enigmatic-icon-913c-el1-9-3-32x32.png" alt="" width="20" height="20" loading="lazy">Created by Andrea Morganti Web Designer</a></footer>
 <dialog id="dettaglio"></dialog>
 
-<script src="data.js?v=1797008830305"></script>
-<script src="immagini.js?v=1797008830305" onerror="window.IMG={}"></script>
-<script src="puntate.js?v=1797008830305" onerror="window.PUNTATE={}"></script>
-<script src="partite.js?v=1797008830305" onerror="window.PARTITE={}"></script>
-<script src="steam-nuovi.js?v=1797008830305" onerror="window.STEAM_NUOVI=[]"></script>
+<script src="data.js?v=1797018368554"></script>
+<script src="immagini.js?v=1797018368554" onerror="window.IMG={}"></script>
+<script src="puntate.js?v=1797018368554" onerror="window.PUNTATE={}"></script>
+<script src="partite.js?v=1797018368554" onerror="window.PARTITE={}"></script>
+<script src="steam-nuovi.js?v=1797018368554" onerror="window.STEAM_NUOVI=[]"></script>
 <script>
-const TIPI = { gioco: "Giochi", romance: "Videogiochi romance", mistero: "Mistero e complotti", serie: "Serie", cinema: "Film", video: "Mondo esplorato", talk: "Talk e stand-up", evento: "Eventi", sport: "Sport" };
+const TIPI = { gioco: "Giochi", romance: "Videogiochi romance", mistero: "Mistero e complotti", animazione: "Animazione e anime", serie: "Serie", cinema: "Film", video: "Mondo esplorato", talk: "Talk e stand-up", evento: "Eventi", sport: "Sport" };
 const MOOD = { trash: "Trash", scandalo: "Scandalo", nero: "Umorismo nero", impegnato: "Impegnato", leggero: "Leggero", cute: "Cute", adrenalina: "Adrenalina" };
-const COLORI = { gioco: [222, 70], romance: [335, 80], mistero: [120, 55], serie: [280, 55], cinema: [355, 70], video: [168, 60], talk: [38, 80], evento: [325, 65], sport: [135, 55] };
+const COLORI = { gioco: [222, 70], romance: [335, 80], mistero: [120, 55], animazione: [195, 75], serie: [280, 55], cinema: [355, 70], video: [168, 60], talk: [38, 80], evento: [325, 65], sport: [135, 55] };
 const GIORNI_PAUSA = 30;   // dopo una serata, l'item non esce per 30 giorni
 const GIORNI_VICINO = 7;   // eventi evidenziati entro 7 giorni
 
@@ -233,6 +234,7 @@ const f2 = x => x.toFixed(1);
 
 // un disegno per tipo, su tela 200x300; c = colore chiaro del tipo
 const MOTIVI = {
+  animazione: (r, c) => ripeti(7, () => { const x = f2(r() * 200), y = f2(r() * 300), R = f2(14 + r() * 30); return `<g opacity="${f2(.35 + r() * .5)}"><circle cx="${x}" cy="${y}" r="${R}" fill="${c}"/><circle cx="${f2(+x - R / 3)}" cy="${f2(+y - R / 3)}" r="${f2(R / 4)}" fill="#fff"/></g>`; }),
   mistero: (r, c) => { const x = f2(50 + r() * 100), y = f2(70 + r() * 50); return ripeti(40, () => `<circle cx="${f2(r() * 200)}" cy="${f2(r() * 300)}" r="${f2(.5 + r() * 1.5)}" fill="#fff" opacity="${f2(.2 + r() * .6)}"/>`)
     + `<polygon points="${+x - 14},${+y + 10} ${+x + 14},${+y + 10} ${+x + 60},300 ${+x - 60},300" fill="${c}" opacity=".18"/>`
     + `<g transform="translate(${x} ${y}) rotate(${f2(-12 + r() * 24)})"><ellipse rx="42" ry="11" fill="#cfd8dc"/><ellipse cy="-8" rx="17" ry="12" fill="${c}" opacity=".9"/>${ripeti(4, k => `<circle cx="${-24 + k * 16}" cy="2" r="3" fill="#ffd166"/>`)}</g>`; },

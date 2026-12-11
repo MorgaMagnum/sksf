@@ -11,13 +11,14 @@ Web app statica (`index.html` + `data.js`) che suggerisce serate a un gruppo di 
 - Serie impegnative viste insieme (Dark)
 - Visual novel e dating sim (anche spinte) da giocare in gruppo per ridere: tipo `romance`
 - Mistero: complotti, alieni/UFO, casi irrisolti, paranormale (anche il trash alla Giacobbo): tipo `mistero`
+- Animazione: per adulti (Arcane, Cyberpunk: Edgerunners, Resident Evil), Disney/Pixar, Ghibli e anime: tipo `animazione`
 - Una del gruppo ama Hello Kitty / Sanrio: tieni sempre qualche voce `cute`
 
 ## Schema `data.js`
 Il file è `window.DATA = { items, eventi, storico }`: JS, non JSON (serve per aprirlo da file://).
 - `items[]`: `{ id, titolo, tipo, mood: [], min, max, dove, durata, nota }`
   - `id`: kebab-case, unico. Prima di aggiungere, controlla che id e titolo non esistano già.
-  - `tipo`: `gioco | romance | mistero | cinema | serie | talk | video | evento | sport`
+  - `tipo`: `gioco | romance | mistero | animazione | cinema | serie | talk | video | evento | sport`
   - `mood`: uno o più tra `trash | scandalo | nero | impegnato | leggero | cute | adrenalina`
   - `min`/`max`: persone (3-8). Per film e serie usa 3-8. Per i giochi rispetta i limiti reali del gioco.
   - `nuovo: true` (facoltativo, solo giochi): compare nella riga "Multiplayer: nuove uscite". La data di uscita la prende `copertine.mjs` da Steam. Togli `nuovo` quando un gioco ha più di ~6 mesi.

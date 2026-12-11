@@ -234,6 +234,80 @@ window.PARTITE = {
  ],
  "derby-milano": [],
  "clasico": [],
+ "liga-portugal": [
+  {
+   "nome": "Académico de Viseu - Arouca",
+   "quando": "2026-12-11T20:15Z",
+   "dove": "Estádio do Fontelo",
+   "tv": ""
+  },
+  {
+   "nome": "Estoril - Santa Clara",
+   "quando": "2026-12-12T15:30Z",
+   "dove": "Estádio António Coimbra da Mota",
+   "tv": ""
+  },
+  {
+   "nome": "Maritimo - Rio Ave",
+   "quando": "2026-12-12T18:00Z",
+   "dove": "Estádio do Marítimo",
+   "tv": ""
+  },
+  {
+   "nome": "Gil Vicente - Sporting CP",
+   "quando": "2026-12-12T20:30Z",
+   "dove": "Estádio Cidade de Barcelos",
+   "tv": ""
+  },
+  {
+   "nome": "Casa Pia - C.D. Nacional",
+   "quando": "2026-12-13T15:30Z",
+   "dove": "Estádio Municipal de Rio Maior",
+   "tv": ""
+  },
+  {
+   "nome": "Moreirense - FC Famalicao",
+   "quando": "2026-12-13T15:30Z",
+   "dove": "Estádio Comendador Joaquim de Almeida Freitas",
+   "tv": ""
+  },
+  {
+   "nome": "Vitória de Guimaraes - Alverca",
+   "quando": "2026-12-13T18:00Z",
+   "dove": "Estádio D. Afonso Henriques",
+   "tv": ""
+  },
+  {
+   "nome": "FC Porto - Estrela",
+   "quando": "2026-12-13T20:30Z",
+   "dove": "Estádio do Dragão",
+   "tv": ""
+  },
+  {
+   "nome": "Benfica - Braga",
+   "quando": "2026-12-14T20:15Z",
+   "dove": "Estádio da Luz",
+   "tv": ""
+  },
+  {
+   "nome": "Alverca - Gil Vicente",
+   "quando": "2026-12-19T18:00Z",
+   "dove": "Complexo Desportivo FC Alverca",
+   "tv": ""
+  },
+  {
+   "nome": "Arouca - Casa Pia",
+   "quando": "2026-12-19T20:30Z",
+   "dove": "Estádio Municipal de Arouca",
+   "tv": ""
+  },
+  {
+   "nome": "C.D. Nacional - Moreirense",
+   "quando": "2026-12-20T15:30Z",
+   "dove": "Estádio da Madeira",
+   "tv": ""
+  }
+ ],
  "premier": [
   {
    "nome": "Fulham - Brentford",
