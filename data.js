@@ -37,7 +37,7 @@ window.DATA = {
     { id: "kitman", titolo: "KITMAN", tipo: "gioco", nuovo: true, mood: ["leggero"], min: 3, max: 4, dove: "Steam", durata: "1-2h", nota: "Simulatore di lavoro co-op, uscita prevista inizio 2027" },
 
     // --- SERIE ---
-    { id: "dark", titolo: "Dark", tipo: "serie", mood: ["impegnato"], min: 3, max: 8, dove: "Netflix", durata: "3 stagioni", nota: "Già vista insieme: rewatch sapendo già tutto" },
+    { id: "dark", titolo: "Dark", cerca: "wiki:Dark (TV series)", tipo: "serie", mood: ["impegnato"], min: 3, max: 8, dove: "Netflix", durata: "3 stagioni", nota: "Già vista insieme: rewatch sapendo già tutto" },
     { id: "1899", titolo: "1899", tipo: "serie", mood: ["impegnato"], min: 3, max: 8, dove: "Netflix", durata: "1 stagione", nota: "Stessi autori di Dark" },
     { id: "black-mirror", titolo: "Black Mirror", tipo: "serie", mood: ["nero", "impegnato"], min: 3, max: 8, dove: "Netflix", durata: "episodi autoconclusivi", nota: "Un episodio a serata, poi dibattito" },
     { id: "dahmer", titolo: "Dahmer", tipo: "serie", mood: ["nero", "impegnato"], min: 3, max: 8, dove: "Netflix", durata: "1 stagione", nota: "Pesante, da serata seria" },
@@ -48,7 +48,7 @@ window.DATA = {
     { id: "squid-game", titolo: "Squid Game", tipo: "serie", mood: ["adrenalina", "nero"], min: 3, max: 8, dove: "Netflix", durata: "3 stagioni", nota: "" },
     { id: "jersey-shore", titolo: "Jersey Shore", tipo: "serie", mood: ["trash"], min: 3, max: 8, dove: "MTV / Paramount+", durata: "quanto reggete", nota: "Il trash fondativo" },
     { id: "naked-attraction", titolo: "Appuntamenti Nudi UK", cerca: "Naked Attraction", tipo: "serie", mood: ["trash", "scandalo"], min: 3, max: 8, dove: "Real Time / discovery+", durata: "puntate da 45 min", nota: "Naked Attraction: commento collettivo obbligatorio" },
-    { id: "love-island", titolo: "Love Island UK", tipo: "serie", mood: ["trash"], min: 3, max: 8, dove: "ITVX / clip YouTube", durata: "infinito", nota: "" },
+    { id: "love-island", titolo: "Love Island UK", ytq: "Love Island trailer", tipo: "serie", mood: ["trash"], min: 3, max: 8, dove: "ITVX / clip YouTube", durata: "infinito", nota: "" },
     { id: "too-hot", titolo: "Too Hot to Handle", tipo: "serie", mood: ["trash"], min: 3, max: 8, dove: "Netflix", durata: "stagioni brevi", nota: "" },
     { id: "love-is-blind", titolo: "Love Is Blind", tipo: "serie", mood: ["trash"], min: 3, max: 8, dove: "Netflix", durata: "stagioni brevi", nota: "Scommesse su chi dice sì all'altare" },
     { id: "temptation", titolo: "Temptation Island", tipo: "serie", mood: ["trash", "scandalo"], min: 3, max: 8, dove: "Mediaset Infinity", durata: "puntate lunghe", nota: "Falò di confronto sul divano" },
@@ -326,7 +326,7 @@ window.DATA = {
     { id: "gta-online", titolo: "GTA Online", cerca: "Grand Theft Auto V", tipo: "gioco", mood: ["trash", "adrenalina"], min: 3, max: 8, dove: "PC / console", durata: "1-2h", nota: "" },
     { id: "splatoon", titolo: "Splatoon 3", cerca: "wiki:Splatoon 3", tipo: "gioco", mood: ["leggero", "cute"], min: 3, max: 4, dove: "Switch", durata: "1-2h", nota: "" },
     { id: "uno", titolo: "UNO", tipo: "gioco", mood: ["leggero"], min: 3, max: 8, dove: "Carte o app", durata: "1-2h", nota: "" },
-    { id: "wavelength", titolo: "Wavelength", tipo: "gioco", mood: ["leggero"], min: 4, max: 8, dove: "Gioco da tavolo / app", durata: "1-2h", nota: "" },
+    { id: "wavelength", titolo: "Wavelength", ytq: "Wavelength gioco da tavolo come si gioca", tipo: "gioco", mood: ["leggero"], min: 4, max: 8, dove: "Gioco da tavolo / app", durata: "1-2h", nota: "" },
     { id: "dixit", titolo: "Dixit", tipo: "gioco", mood: ["cute", "leggero"], min: 3, max: 6, dove: "Gioco da tavolo", durata: "1-2h", nota: "" },
     { id: "bang", titolo: "Bang!", tipo: "gioco", mood: ["nero"], min: 4, max: 7, dove: "Gioco da carte", durata: "1-2h", nota: "" },
     { id: "catan", titolo: "Catan", tipo: "gioco", mood: ["impegnato"], min: 3, max: 4, dove: "Gioco da tavolo / app", durata: "1-2h", nota: "" },
@@ -487,16 +487,24 @@ window.DATA = {
     { id: "hot-dog", titolo: "Gara di hot dog di Nathan's", cerca: "Nathan's Hot Dog Eating Contest", tipo: "sport", mood: ["trash", "leggero"], min: 3, max: 8, dove: "streaming / TV", durata: "serata", nota: "" }
   ],
 
-  // Date e orari in ora italiana. Verificati il 2026-12-11.
+  // Date e orari in ora italiana. Verificati il 2026-12-11. voce = id della voce in items: la sua copertina mostra la data.
   eventi: [
-    { titolo: "Golden Globes 2027", data: "2027-01-11", ora: "02:00", tipo: "evento", dove: "CBS / Paramount+", nota: "Notte tra 10 e 11 gennaio, conduce Nikki Glaser" },
-    { titolo: "Grammy Awards 2027", data: "2027-02-07", ora: "notte", tipo: "evento", dove: "ABC / Disney+", nota: "Orario non ancora annunciato, di solito la notte tra domenica e lunedì" },
-    { titolo: "Super Bowl LXI", data: "2027-02-15", ora: "00:30", tipo: "sport", dove: "da verificare", nota: "Notte tra 14 e 15 febbraio, halftime show di Jay-Z" },
-    { titolo: "Festival di Sanremo 2027 (prima serata)", data: "2027-02-16", ora: "20:40", tipo: "evento", dove: "Rai 1", nota: "Dal 16 al 20 febbraio, conduce Stefano De Martino" },
-    { titolo: "Festival di Sanremo 2027 (finale)", data: "2027-02-20", ora: "20:40", tipo: "evento", dove: "Rai 1", nota: "" },
-    { titolo: "F1: GP del Bahrain (inizio stagione)", data: "2027-03-14", ora: "da confermare", tipo: "sport", dove: "Sky / NOW", nota: "Le gare in Medio Oriente potrebbero cambiare" },
-    { titolo: "Oscar 2027", data: "2027-03-15", ora: "00:00", tipo: "evento", dove: "da verificare", nota: "Notte tra 14 e 15 marzo" },
-    { titolo: "Finale di Champions League", data: "2027-06-05", ora: "21:00", tipo: "sport", dove: "da verificare", nota: "Madrid, Estadio Metropolitano" }
+    { titolo: "Golden Globes 2027", voce: "notte-awards", data: "2027-01-11", ora: "02:00", tipo: "evento", dove: "CBS / Paramount+", nota: "Notte tra 10 e 11 gennaio, conduce Nikki Glaser" },
+    { titolo: "Grammy Awards 2027", voce: "notte-awards", data: "2027-02-07", ora: "notte", tipo: "evento", dove: "ABC / Disney+", nota: "Orario non ancora annunciato, di solito la notte tra domenica e lunedì" },
+    { titolo: "Super Bowl LXI", voce: "nfl", data: "2027-02-15", ora: "00:30", tipo: "sport", dove: "da verificare", nota: "Notte tra 14 e 15 febbraio, halftime show di Jay-Z" },
+    { titolo: "Festival di Sanremo 2027 (prima serata)", voce: "fantasanremo", data: "2027-02-16", ora: "20:40", tipo: "evento", dove: "Rai 1", nota: "Dal 16 al 20 febbraio, conduce Stefano De Martino" },
+    { titolo: "Festival di Sanremo 2027 (finale)", voce: "fantasanremo", data: "2027-02-20", ora: "20:40", tipo: "evento", dove: "Rai 1", nota: "" },
+    { titolo: "F1: GP del Bahrain (inizio stagione)", voce: "f1", data: "2027-03-14", ora: "da confermare", tipo: "sport", dove: "Sky / NOW", nota: "Le gare in Medio Oriente potrebbero cambiare" },
+    { titolo: "Oscar 2027", voce: "notte-awards", data: "2027-03-15", ora: "00:00", tipo: "evento", dove: "da verificare", nota: "Notte tra 14 e 15 marzo" },
+    { titolo: "Finale di Champions League", voce: "champions", data: "2027-06-05", ora: "21:00", tipo: "sport", dove: "da verificare", nota: "Madrid, Estadio Metropolitano" },
+    { titolo: "BAFTA 2027", voce: "bafta", data: "2027-02-21", ora: "da confermare", tipo: "evento", dove: "BBC / streaming vari", nota: "Londra, i premi del cinema britannico" },
+    { titolo: "Coachella 2027 (primo weekend)", voce: "coachella", data: "2027-04-09", ora: "notte", tipo: "evento", dove: "YouTube", nota: "9-11 e 16-18 aprile, diretta di notte. Headliner: Dua Lipa, SZA, Tame Impala" },
+    { titolo: "Concertone del Primo Maggio 2027", voce: "primo-maggio", data: "2027-05-01", ora: "da confermare", tipo: "evento", dove: "Rai 3", nota: "Roma" },
+    { titolo: "Met Gala 2027", voce: "met-gala", data: "2027-05-03", ora: "notte", tipo: "evento", dove: "streaming vari", nota: "Primo lunedì di maggio, la data potrebbe cambiare. Tema: extraORDINARY" },
+    { titolo: "Festival di Cannes 2027", voce: "cannes", data: "2027-05-11", ora: "da confermare", tipo: "evento", dove: "streaming vari", nota: "Dall'11 al 22 maggio, 80ª edizione" },
+    { titolo: "Eurovision 2027 (finale)", voce: "eurovision", data: "2027-05-15", ora: "21:00", tipo: "evento", dove: "Rai 1", nota: "Burgas, Bulgaria. Semifinali l'11 e il 13 maggio" },
+    { titolo: "Gamescom Opening Night Live 2027", voce: "gamescom", data: "2027-08-24", ora: "da confermare", tipo: "evento", dove: "YouTube / Twitch", nota: "Colonia, LANXESS arena" },
+    { titolo: "Mostra del Cinema di Venezia 2027", voce: "venezia", data: "2027-09-01", ora: "da confermare", tipo: "evento", dove: "Rai / streaming vari", nota: "Dall'1 all'11 settembre, 84ª edizione" }
   ],
 
   // { id: <id di items>, data: "YYYY-MM-DD", voto: 1-5, nota: "" }

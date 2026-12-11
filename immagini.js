@@ -4,11 +4,6 @@ window.IMG = {
   "url": "https://upload.wikimedia.org/wikipedia/en/5/59/1899NetflixPosterEnglish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "fonte": "Wikipedia en: 1899 (TV series)"
  },
- "jackbox": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4199960/header.jpg",
-  "fonte": "Steam: The Jackbox Party Pack 12",
-  "uscita": "2026-10-14"
- },
  "codenames": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Codenames_board_game.jpg/960px-Codenames_board_game.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "fonte": "Wikipedia en: Codenames (board game)"
@@ -48,11 +43,6 @@ window.IMG = {
   "fonte": "Steam: R.E.P.O.",
   "uscita": "2025-02-26"
  },
- "peak": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3527290/header.jpg",
-  "fonte": "Steam: PEAK",
-  "uscita": "2025-06-16"
- },
  "overcooked": {
   "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/728880/library_600x900.jpg",
   "fonte": "Steam: Overcooked! 2",
@@ -72,24 +62,10 @@ window.IMG = {
   "fonte": "Steam: Lost Castle 2",
   "uscita": "2026-06-10"
  },
- "aliens-fe2": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3448650/header.jpg",
-  "fonte": "Steam: Aliens: Fireteam Elite 2",
-  "uscita": "2026-08-25"
- },
  "subnautica-2": {
   "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1962700/library_600x900.jpg",
   "fonte": "Steam: Subnautica 2",
   "uscita": "2026-05-14"
- },
- "kitman": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/5126240/header.jpg",
-  "fonte": "Steam: Kitman Demo",
-  "uscita": "2026-10-08"
- },
- "dark": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Dark_Matter_%282024_TV_series%29_logo.svg/960px-Dark_Matter_%282024_TV_series%29_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "fonte": "Wikipedia en: Dark Matter (2024 TV series)"
  },
  "black-mirror": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Charlie_Brooker.jpg/960px-Charlie_Brooker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -458,11 +434,6 @@ window.IMG = {
   "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3164500/library_600x900.jpg",
   "fonte": "Steam: Schedule I",
   "uscita": "2025-03-24"
- },
- "ea-fc": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4080220/header.jpg",
-  "fonte": "Steam: EA SPORTS FC™ 27",
-  "uscita": "2026-09-24"
  },
  "exploding-kittens": {
   "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2999030/library_600x900.jpg",
@@ -850,11 +821,6 @@ window.IMG = {
   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/e5/2a/0fe52ad8-fc20-ad6c-8b42-cb67dfe235ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/600x600bb.jpg",
   "fonte": "Apple: Fortnite"
  },
- "minecraft": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1912410/header.jpg",
-  "fonte": "Steam: Minecraft Dungeons II",
-  "uscita": "2026-09-29"
- },
  "terraria": {
   "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg",
   "fonte": "Steam: Terraria",
@@ -898,11 +864,6 @@ window.IMG = {
   "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/470220/library_600x900.jpg",
   "fonte": "Steam: UNO",
   "uscita": "2017-01-03"
- },
- "wavelength": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3776830/header.jpg",
-  "fonte": "Steam: Born for the Light ~Wavelength Radiant Collapse~",
-  "uscita": "To be announced"
  },
  "dixit": {
   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/3f/cf/653fcfc2-5b84-2866-1063-d551fac72c8a/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/600x600bb.jpg",
@@ -1363,10 +1324,6 @@ window.IMG = {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Playing_mafia_game.jpg/960px-Playing_mafia_game.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "fonte": "DA VERIFICARE Wikipedia it: Mafia (gioco)"
  },
- "love-island": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CourtLoveRoyalGeo040325_%2849_of_54%29_%28crop%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "fonte": "DA VERIFICARE Wikipedia it: Courtney Love"
- },
  "vendetta": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Eliotness.jpg/960px-Eliotness.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "fonte": "DA VERIFICARE Wikipedia it: Eliot Ness"
@@ -1518,11 +1475,6 @@ window.IMG = {
  "geoguessr": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/GeoGuessr_World_Championsship_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "fonte": "Wikipedia en: GeoGuessr World Championship"
- },
- "sexnatural": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3920160/header.jpg",
-  "fonte": "Steam: SEXNATURAL: MILFs Must Be Filled 😈💦",
-  "uscita": "2026-09-05"
  },
  "ddlc": {
   "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/698780/library_600x900.jpg",
@@ -1791,13 +1743,60 @@ window.IMG = {
   "uscita": "2024-10-01"
  },
  "rob-run": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4262460/header.jpg",
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
   "fonte": "Steam: ROB RUN",
   "uscita": "2026-11-04"
  },
  "aion-2": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3393110/header.jpg",
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/027b2394776a86e6a089bfc6acf7ea9e538cfdca/header.jpg?t=1797007685",
   "fonte": "Steam: AION 2",
   "uscita": "2026-10-05"
+ },
+ "jackbox": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4199960/4bac43ddff058a8f96a9686596ce05a6ca922f41/header.jpg?t=1792701225",
+  "fonte": "Steam: The Jackbox Party Pack 12",
+  "uscita": "2026-10-14"
+ },
+ "peak": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg?t=1792684718",
+  "fonte": "Steam: PEAK",
+  "uscita": "2025-06-16"
+ },
+ "aliens-fe2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448650/9b3d808b5a39c572dc13ced8024e8085bd306805/header.jpg?t=1789664423",
+  "fonte": "Steam: Aliens: Fireteam Elite 2",
+  "uscita": "2026-08-25"
+ },
+ "kitman": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5126240/8eb22699cc533559707bfe1a8a66e84a028d4176/header.jpg?t=1791787762",
+  "fonte": "Steam: Kitman Demo",
+  "uscita": "2026-10-08"
+ },
+ "ea-fc": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
+  "fonte": "Steam: EA SPORTS FC™ 27",
+  "uscita": "2026-09-24"
+ },
+ "sexnatural": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920160/f4eb84a163fd208d75153f953e6eb476446bb609/header.jpg?t=1788783754",
+  "fonte": "Steam: SEXNATURAL: MILFs Must Be Filled 😈💦",
+  "uscita": "2026-09-05"
+ },
+ "minecraft": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/251a51ddafa6cca66b7b434e96479a8d437a52db/header_alt_assets_1.jpg?t=1796114035",
+  "fonte": "Steam: Minecraft Dungeons II",
+  "uscita": "2026-09-29"
+ },
+ "wavelength": {
+  "url": "https://i.ytimg.com/vi/KykzIa28QnU/hqdefault.jpg",
+  "fonte": "YouTube: Wavelength - Giochi da Tavolo"
+ },
+ "love-island": {
+  "url": "https://i.ytimg.com/vi/dFYGtPaPm7g/hqdefault.jpg",
+  "fonte": "YouTube: Trailer ufficiale: Love Island USA"
+ },
+ "dark": {
+  "url": "https://i.ytimg.com/vi/cTvQuB2lheE/hqdefault.jpg",
+  "fonte": "YouTube: DARK | Nuovo Trailer Italiano della serie thriller su Netflix"
  }
 };

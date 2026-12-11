@@ -26,7 +26,8 @@ Il file è `window.DATA = { items, eventi, storico }`: JS, non JSON (serve per a
   - Se nessuna fonte trova nulla, `copertine.mjs` usa la miniatura del primo video YouTube "titolo trailer". Se il video è sbagliato, metti `ytq: "ricerca YouTube esatta"`.
   - `img` (facoltativo): percorso di un'immagine propria, es. `img/dark.jpg`. Senza `img` la copertina viene generata. Non scaricare locandine ufficiali (copyright).
   - `dove`: piattaforma in Italia (Netflix, Prime Video, RaiPlay, Steam, YouTube…). Se non sei sicuro scrivi "streaming vari".
-- `eventi[]`: `{ titolo, data: "YYYY-MM-DD", ora: "HH:MM" | "notte" | "da confermare", tipo, dove, nota }`
+- `eventi[]`: `{ titolo, voce, data: "YYYY-MM-DD", ora: "HH:MM" | "notte" | "da confermare", tipo, dove, nota }`
+  - `voce` (facoltativo): id della voce in `items`; la sua copertina mostra la prossima data. Le voci `evento` senza data mostrano "Data da annunciare".
   - Data e ora in **ora italiana** (per eventi USA spesso è la notte del giorno dopo: scrivilo in `nota`).
   - Solo date verificate con ricerca web, mai inventate. Aggiorna il commento "Verificati il …".
 - `storico[]`: `{ id, data: "YYYY-MM-DD", voto: 1-5, nota }`: `id` deve esistere in `items`.

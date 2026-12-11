@@ -38,7 +38,8 @@ async function steam(titolo) {
   const det = (await json(`https://store.steampowered.com/api/appdetails?appids=${g.id}&l=english`))[g.id]?.data;
   const data = det?.release_date?.date ? new Date(det.release_date.date + " UTC") : null;
   return {
-    url: base + (alta ? "library_600x900.jpg" : "header.jpg"),
+    // i giochi nuovi hanno le immagini in una cartella con hash: header_image da appdetails è quello giusto
+    url: alta ? base + "library_600x900.jpg" : det?.header_image || base + "header.jpg",
     fonte: `Steam: ${g.name}`,
     uscita: data && !isNaN(data) ? data.toISOString().slice(0, 10) : (det?.release_date?.date || ""),
   };

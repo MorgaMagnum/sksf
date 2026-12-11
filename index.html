@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://shared.fastly.steamstatic.com"><link rel="preconnect" href="https://upload.wikimedia.org"><link rel="preconnect" href="https://i.ytimg.com">
 <title>SKSF · Stasera ke si fa</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%23000%22/%3E%3Ctext x=%2232%22 y=%2250%22 text-anchor=%22middle%22 font-family=%22Arial Black,Arial,sans-serif%22 font-weight=%22900%22 font-size=%2252%22 fill=%22%23e3262f%22%3ES%3C/text%3E%3C/svg%3E">
 <style>
@@ -23,7 +24,7 @@
 
   /* hero */
   .hero { position: relative; min-height: 78vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 90px 4vw 40px; overflow: hidden; }
-  .hero::before { content: ""; position: absolute; inset: 0; background: var(--g); transition: background .4s; }
+  .hero::before { content: ""; position: absolute; inset: 0; background: var(--img, none) center/cover, var(--g); transition: background .4s; }
   .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 40%, var(--bg)), linear-gradient(90deg, #000a, transparent 70%); }
   .hero .big { position: absolute; right: -2vw; top: 12%; font-size: 34vw; font-weight: 900; line-height: .8; color: #ffffff0d; letter-spacing: -0.06em; text-transform: uppercase; white-space: nowrap; }
   .hero > *:not(.big):not(.cov) { position: relative; z-index: 1; max-width: 640px; }
@@ -34,7 +35,8 @@
   .hero .meta { color: #ddd; font-size: 15px; }
   .hero .meta .match { color: #46d369; font-weight: 700; }
   .hero p { margin: 10px 0 0; font-size: 16px; max-width: 520px; }
-  .azioni { display: flex; gap: 10px; margin-top: 20px; }
+  .azioni { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #fff; color: #000; padding: 10px 18px; border-radius: 6px; font-weight: 700; z-index: 200; }
   .btn { border: 0; border-radius: 6px; padding: 12px 22px; font-weight: 700; font-size: 17px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
   .btn.play { background: #fff; color: #000; }
   .btn.info { background: #6d6d6e99; color: #fff; }
@@ -45,6 +47,9 @@
   .mood::-webkit-scrollbar, .riga::-webkit-scrollbar { display: none; }
   .chip { flex: none; border: 1px solid #fff5; background: #0009; border-radius: 999px; padding: 7px 14px; font-size: 14px; }
   .chip[aria-pressed=true] { background: #fff; color: #000; border-color: #fff; }
+  .chip.altro { border-style: dashed; }
+  .piu-filtri { margin-top: 0; }
+  .piu-filtri small { flex: none; align-self: center; color: var(--dim); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
 
   /* righe */
   .riga-wrap { position: relative; }
@@ -62,6 +67,7 @@
   section.blocco h2 small { color: var(--dim); font-weight: 400; font-size: 14px; margin-left: 6px; }
   .riga { display: flex; gap: 8px; overflow-x: auto; padding: 4px 4vw 14px; scroll-snap-type: x mandatory; scroll-padding: 0 4vw; scrollbar-width: none; }
   .tile { flex: none; width: var(--tile); aspect-ratio: 2/3; border: 0; border-radius: 6px; padding: 10px; position: relative; overflow: hidden; text-align: left; scroll-snap-align: start; background: var(--g); display: flex; flex-direction: column; justify-content: flex-end; transition: transform .2s; }
+  .tile.vis { background: var(--img, none) center/cover, var(--g); }
   .tile:hover { transform: scale(1.05); z-index: 1; }
   a.tile { color: #fff; text-decoration: none; }
   .tile .ep { font-size: 13px; font-weight: 600; line-height: 1.25; margin-top: 5px; color: #fff; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; text-shadow: 0 1px 3px #000; }
@@ -92,7 +98,7 @@
   /* dettaglio */
   dialog { border: 0; padding: 0; border-radius: 10px; background: #181818; color: #fff; width: min(560px, 94vw); max-height: 88vh; }
   dialog::backdrop { background: #000b; }
-  dialog .cover { height: 180px; background: var(--g); position: relative; display: flex; align-items: flex-end; padding: 18px; }
+  dialog .cover { height: 180px; background: var(--img, none) center/cover, var(--g); position: relative; display: flex; align-items: flex-end; padding: 18px; }
   dialog .cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent, #181818); }
   dialog .cover h3 { position: relative; z-index: 1; margin: 0; font-size: 30px; font-weight: 900; letter-spacing: -0.02em; line-height: 1; }
   dialog .corpo { padding: 4px 18px 20px; }
@@ -135,6 +141,7 @@
 
 <section class="hero" id="hero" aria-live="polite"></section>
 <div class="mood" id="mood" role="group" aria-label="Mood"></div>
+<div class="mood piu-filtri" id="filtri" role="group" aria-label="Più filtri" hidden></div>
 <main id="righe"></main>
 <footer>Catalogo aggiornato con Claude Code: /aggiorna, poi /pubblica.</footer>
 <dialog id="dettaglio"></dialog>
@@ -156,10 +163,27 @@ const isoLocale = d => new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISO
 const giorniTra = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 const ultima = (storico, id) => storico.filter(s => s.id === id).sort((a, b) => b.data.localeCompare(a.data))[0];
 
-function filtra(items, { n, tipi, mood }) {
+// durata (testo libero in data.js) -> fascia per il filtro
+const DURATE = { breve: "Meno di 1 ora", media: "1-3 ore", lunga: "Serata lunga", puntate: "A puntate" };
+function fascia(durata = "") {
+  const d = durata.toLowerCase();
+  if (/serata|notte|lung|reggete|fino all/.test(d)) return "lunga";
+  if (/stagion|episod|puntat|docuserie|binge|infinito|\d film/.test(d)) return "puntate";
+  if (d === "film") return "media";
+  if (/corti/.test(d)) return "breve";
+  const ore = [...d.matchAll(/(\d+)\s*(h|min)?(\d+)?/g)].map(m => +m[1] / (m[2] === "min" || (!m[2] && /min/.test(d)) ? 60 : 1));
+  if (!ore.length) return "media";
+  const h = ore.length > 1 ? (ore[0] + ore[1]) / 2 : ore[0];
+  return h <= 1 ? "breve" : h < 3 ? "media" : "lunga";
+}
+const gratis = i => /gratis|free|youtube|raiplay|twitch|browser|mediaset|la7|rai \d|rai$|itch/i.test(i.dove);
+
+function filtra(items, { n, tipi, mood, durate = new Set(), soloGratis = false }) {
   return items.filter(i => i.min <= n && n <= i.max
     && (!tipi.size || tipi.has(i.tipo))
-    && (!mood.size || i.mood.some(m => mood.has(m))));
+    && (!mood.size || i.mood.some(m => mood.has(m)))
+    && (!durate.size || durate.has(fascia(i.durata)))
+    && (!soloGratis || gratis(i)));
 }
 
 function peso(item, storico, oggi) {
@@ -181,7 +205,7 @@ const prossimiEventi = (eventi, oggi) => eventi.filter(e => e.data >= oggi).sort
 // --- UI ---
 const D = window.DATA;
 const OGGI = isoLocale(new Date());
-const stato = { n: 4, tipi: new Set(), mood: new Set(), scelto: null };
+const stato = { n: 4, tipi: new Set(), mood: new Set(), durate: new Set(), soloGratis: false, scelto: null };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const stelle = v => "★".repeat(v) + "☆".repeat(5 - v);
@@ -244,17 +268,23 @@ const IMG = window.IMG || {};
 const PUNTATE = window.PUNTATE || {};
 const PARTITE = window.PARTITE || {};
 const quando = iso => new Date(iso).toLocaleString("it-IT", { timeZone: "Europe/Rome", weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+// eventi: la prossima data in calendario collegata alla voce (campo voce in eventi)
+const dataEvento = (eventi, id, oggi) => prossimiEventi(eventi.filter(e => e.voce === id), oggi)[0];
 const prossima = i => (PARTITE[i.id] || []).find(p => p.quando > new Date().toISOString());
 const foto = i => i.img || IMG[i.id]?.url || PUNTATE[i.id]?.thumb;
 const fa = iso => { const g = giorniTra(iso, OGGI); return g <= 0 ? "oggi" : g === 1 ? "ieri" : `${g} giorni fa`; };
-const sfondo = (i, seed = i.id) => foto(i) ? `--g:url('${esc(foto(i))}') center/cover, ${grad(i.tipo, seed)}` : `--g:${grad(i.tipo, seed)}`;
+// --img non scarica nulla finché il CSS non la usa: le copertine partono solo quando la tile è vicina allo schermo
+const img = u => u ? `--img:url('${esc(u)}');` : "";
+const sfondo = (i, seed = i.id) => `${img(foto(i))}--g:${grad(i.tipo, seed)}`;
 const cov = (i, seed = i.id) => foto(i) ? "" : copertina(i.tipo, seed);
 const uscita = i => IMG[i.id]?.uscita || i.uscita || "";
 
 function tile(i, extra = "") {
   const p = PUNTATE[i.id]; // programmi YouTube: sotto il nome, l'ultimo video
   const m = prossima(i);    // sport: la prossima partita vera
-  const tag = p ? `Nuova puntata · ${fa(p.data)}` : m ? quando(m.quando) : esc(TIPI[i.tipo]);
+  const ev = !p && !m && dataEvento(D.eventi, i.id, OGGI);
+  const tag = p ? `Nuova puntata · ${fa(p.data)}` : m ? quando(m.quando)
+    : ev ? `${dataIt(ev.data)}${/^\d/.test(ev.ora) ? " · " + ev.ora : ""}` : i.tipo === "evento" ? "Data da annunciare" : esc(TIPI[i.tipo]);
   const sotto = p ? `<span class="ep">▶ ${esc(p.titolo)}</span>` : m ? `<span class="ep">${esc(m.nome)}</span>` : `<span class="s">${esc(i.durata)}</span>`;
   return `<button class="tile ${extra}" style="${sfondo(i)}" data-id="${esc(i.id)}">${cov(i)}
     <span class="tipo">${tag}</span>
@@ -269,8 +299,8 @@ function blocco(titolo, sotto, html) {
 function renderHero(i, spin = false) {
   const h = $("hero");
   h.className = "hero" + (spin ? " spin" : "");
-  if (!i) { h.style.setProperty("--g", "#111"); h.innerHTML = `<div class="kicker">Niente da proporre</div><h1>Togli qualche filtro</h1>`; return; }
-  h.style.setProperty("--g", sfondo(i).slice(4));
+  if (!i) { h.style.setProperty("--g", "#111"); h.style.setProperty("--img", "none"); h.innerHTML = `<div class="kicker">Niente da proporre</div><h1>Togli qualche filtro</h1>`; return; }
+  h.style.setProperty("--g", grad(i.tipo, i.id)); h.style.setProperty("--img", foto(i) ? `url('${foto(i)}')` : "none");
   const s = ultima(D.storico, i.id);
   h.innerHTML = `${cov(i)}<div class="big" aria-hidden="true">${esc(TIPI[i.tipo])}</div>
     <div class="kicker"><b>■</b> ${spin ? "Sto scegliendo…" : "La proposta di stasera"}</div>
@@ -278,7 +308,7 @@ function renderHero(i, spin = false) {
     ${PUNTATE[i.id] ? `<p><b>▶ Ultima puntata (${fa(PUNTATE[i.id].data)}):</b> <a href="${esc(PUNTATE[i.id].url)}" target="_blank" rel="noopener" style="color:#fff">${esc(PUNTATE[i.id].titolo)}</a></p>` : ""}
     <div class="meta"><span class="match">${i.mood.map(m => MOOD[m]).join(" · ")}</span> &nbsp; ${esc(i.durata)} &nbsp; ${i.min}-${i.max} persone${s ? ` &nbsp; ${stelle(s.voto)}` : ""}</div>
     ${spin ? "" : `${i.nota ? `<p>${esc(i.nota)}</p>` : ""}
-    <div class="azioni"><button class="btn play" id="decidi">🎲 Decidi tu</button><button class="btn info" data-id="${esc(i.id)}">ⓘ Altre info</button></div>`}`;
+    <div class="azioni"><button class="btn play" id="decidi">🎲 Decidi tu</button><button class="btn info" data-id="${esc(i.id)}">ⓘ Altre info</button><button class="btn info" data-condividi="${esc(i.id)}">📤 Condividi</button></div>`}`;
   if (!spin) $("decidi").onclick = decidi;
 }
 
@@ -299,7 +329,8 @@ function renderRighe() {
   const lista = filtra(D.items, stato).filter(i => !q || testo(`${i.titolo} ${i.nota} ${i.dove}`).includes(q));
   const eventi = prossimiEventi(D.eventi, OGGI).map(e => {
     const g = giorniTra(OGGI, e.data);
-    return `<div class="tile wide ${g <= GIORNI_VICINO ? "soon" : ""}" style="--g:${grad(e.tipo, e.titolo)}">${copertina(e.tipo, e.titolo)}
+    const v = D.items.find(i => i.id === e.voce); // copertina della voce collegata, se c'è
+    return `<div class="tile wide ${g <= GIORNI_VICINO ? "soon" : ""}" style="${v ? sfondo(v, e.titolo) : `--g:${grad(e.tipo, e.titolo)}`}">${v ? cov(v) : copertina(e.tipo, e.titolo)}
       <span class="tipo">${g === 0 ? "Stasera" : `Tra ${g} giorni`}</span>
       <span class="t ty-${e.tipo}">${esc(e.titolo)}</span><span class="s">${dataIt(e.data)} · ${esc(e.ora)} · ${esc(e.dove)}</span>
       ${e.nota ? `<span class="s">${esc(e.nota)}</span>` : ""}</div>`;
@@ -320,7 +351,7 @@ function renderRighe() {
   // ultima puntata dei programmi YouTube (puntate.js), la più recente prima
   const puntate = lista.filter(i => PUNTATE[i.id]).sort((a, b) => PUNTATE[b.id].data.localeCompare(PUNTATE[a.id].data)).map(i => {
     const p = PUNTATE[i.id];
-    return `<a class="tile wide" href="${esc(p.url)}" target="_blank" rel="noopener" style="--g:url('${esc(p.thumb)}') center/cover">
+    return `<a class="tile wide" href="${esc(p.url)}" target="_blank" rel="noopener" style="${img(p.thumb)}--g:#222">
       <span class="tipo">Nuova puntata · ${fa(p.data)}</span>
       <span class="t">${esc(i.titolo)}</span><span class="ep">▶ ${esc(p.titolo)}</span></a>`;
   }).join("");
@@ -338,7 +369,7 @@ function renderRighe() {
     + blocco("Multiplayer: nuove uscite", `per ${stato.n} persone`, nuove)
     + blocco("Appena usciti su Steam", "ultimi 30 multiplayer con recensioni", (window.STEAM_NUOVI || [])
       .filter(g => !q || testo(g.titolo).includes(q))
-      .map(g => `<a class="tile wide" href="${esc(g.url)}" target="_blank" rel="noopener" style="--g:url('${esc(g.img)}') center/cover">
+      .map(g => `<a class="tile wide" href="${esc(g.url)}" target="_blank" rel="noopener" style="${img(g.img)}--g:#222">
         <span class="tipo">Uscito ${esc(g.data)}</span><span class="t ty-gioco">${esc(g.titolo)}</span>
         <span class="s">${esc(g.prezzo)} · ${esc(g.recensioni)}</span></a>`).join(""))
     + blocco("In arrivo da guardare insieme", "", eventi)
@@ -349,6 +380,7 @@ function renderRighe() {
     }).join("")
     + blocco("Già fatte", "dite a Claude com'è andata", fatte)
     || "";
+  osserva();
   if (!lista.length) $("righe").insertAdjacentHTML("afterbegin", `<p class="vuoto">Niente per ${stato.n} persone con questo mood.</p>`);
 }
 
@@ -364,10 +396,16 @@ function apri(id) {
       <div class="tags">Dove: <span>${esc(i.dove)}</span><br>Durata: <span>${esc(i.durata)}</span><br>Persone: <span>${i.min}-${i.max}</span>${s ? `<br>Ultima volta: <span>${dataIt(s.data)} ${stelle(s.voto)}</span>` : ""}</div>
       ${PARTITE[i.id]?.length ? `<div class="tags">Prossime partite:<br>${PARTITE[i.id].slice(0, 6).map(m => `<span>${quando(m.quando)}</span> · ${esc(m.nome)}`).join("<br>")}</div>` : ""}
       ${PUNTATE[i.id] ? `<div class="tags">Ultima puntata (${fa(PUNTATE[i.id].data)}): <a href="${esc(PUNTATE[i.id].url)}" target="_blank" rel="noopener" style="color:#fff">${esc(PUNTATE[i.id].titolo)}</a></div>` : ""}
-      <div class="azioni"><button class="btn play" data-scegli="${esc(i.id)}">▶ Facciamo questa</button><a class="btn info" href="${cerca(i)}" target="_blank" rel="noopener">Dove si trova</a></div>
+      <div class="azioni"><button class="btn play" data-scegli="${esc(i.id)}">▶ Facciamo questa</button><button class="btn info" data-condividi="${esc(i.id)}">📤 Scelgo questo</button><a class="btn info" href="${cerca(i)}" target="_blank" rel="noopener">Dove si trova</a></div>
     </div>`;
   d.showModal();
 }
+
+// carica le copertine solo delle tile visibili o vicine (anche scorrendo le righe di lato)
+const vista = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("vis"); vista.unobserve(e.target); }
+}), { rootMargin: "300px" }) : null;
+const osserva = () => document.querySelectorAll("#righe .tile:not(.vis)").forEach(t => vista ? vista.observe(t) : t.classList.add("vis"));
 
 function setN(n) { stato.n = Math.min(8, Math.max(3, n)); $("n-out").textContent = stato.n; renderRighe(); }
 
@@ -381,10 +419,20 @@ document.body.addEventListener("click", e => {
 });
 $("meno").onclick = () => setN(stato.n - 1);
 $("piu").onclick = () => setN(stato.n + 1);
-$("mood").innerHTML = Object.entries(MOOD).map(([k, v]) => `<button class="chip" aria-pressed="false" data-k="${k}">${v}</button>`).join("");
+$("mood").innerHTML = Object.entries(MOOD).map(([k, v]) => `<button class="chip" aria-pressed="false" data-k="${k}">${v}</button>`).join("")
+  + `<button class="chip altro" id="altri" aria-expanded="false" aria-controls="filtri">Più filtri ▾</button>`;
+$("filtri").innerHTML = `<small>Durata</small>` + Object.entries(DURATE).map(([k, v]) => `<button class="chip" aria-pressed="false" data-d="${k}">${v}</button>`).join("")
+  + `<small>Costo</small><button class="chip" aria-pressed="false" data-gratis>Gratis</button>`;
+$("filtri").onclick = e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  if (b.dataset.d) { const k = b.dataset.d; stato.durate.has(k) ? stato.durate.delete(k) : stato.durate.add(k); b.setAttribute("aria-pressed", stato.durate.has(k)); }
+  else { stato.soloGratis = !stato.soloGratis; b.setAttribute("aria-pressed", stato.soloGratis); }
+  renderRighe();
+};
 $("q").oninput = e => { stato.q = e.target.value; renderRighe(); if (stato.q) $("righe").scrollIntoView({ behavior: "smooth" }); };
 $("mood").onclick = e => {
   const b = e.target.closest(".chip"); if (!b) return;
+  if (b.id === "altri") { const f = $("filtri"); f.hidden = !f.hidden; b.setAttribute("aria-expanded", !f.hidden); b.textContent = f.hidden ? "Più filtri ▾" : "Meno filtri ▴"; return; }
   stato.mood.has(b.dataset.k) ? stato.mood.delete(b.dataset.k) : stato.mood.add(b.dataset.k);
   b.setAttribute("aria-pressed", stato.mood.has(b.dataset.k));
   renderRighe();
@@ -430,7 +478,26 @@ else {
   else { intro.classList.add("attesa"); intro.onclick = parti; }
 }
 
-renderHero(estrai(D.items, D.storico, OGGI));
+// condividi: link diretto alla voce (sito#id). Sul telefono apre il menu di condivisione (WhatsApp, Telegram...)
+// avviso: dentro il dialog aperto, se no resterebbe dietro
+function avviso(t) { const el = document.createElement("div"); el.className = "toast"; el.textContent = t; (document.querySelector("dialog[open]") || document.body).append(el); setTimeout(() => el.remove(), 2200); }
+async function condividi(i) {
+  const url = location.origin + location.pathname + "#" + i.id;
+  const text = `Stasera ke si fa? Io scelgo: ${i.titolo} (${TIPI[i.tipo]}, ${i.dove})`;
+  // menu di condivisione solo su telefono: su PC (Windows) quello di sistema si blocca, meglio copiare il link
+  if (navigator.share && matchMedia("(pointer: coarse)").matches) { try { await navigator.share({ title: i.titolo, text, url }); } catch {} return; }
+  try { await navigator.clipboard.writeText(`${text}\n${url}`); avviso("Link copiato: incollalo nel gruppo"); }
+  catch { open(`https://wa.me/?text=${encodeURIComponent(`${text}\n${url}`)}`, "_blank", "noopener"); }
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-condividi]"); if (!b) return;
+  e.stopPropagation(); const i = D.items.find(x => x.id === b.dataset.condividi); if (i) condividi(i);
+}, true);
+
+// aperto da un link condiviso (sito#id): mostra subito quella proposta
+const condivisa = D.items.find(i => i.id === decodeURIComponent(location.hash.slice(1)));
+if (condivisa) { chiudiIntro(); stato.scelto = condivisa; renderHero(condivisa); apri(condivisa.id); }
+else renderHero(estrai(D.items, D.storico, OGGI));
 renderRighe();
 
 // --- self-check: apri index.html?test e guarda la console ---
@@ -441,6 +508,8 @@ if (location.search.includes("test")) {
   ok(filtra(items, { n: 6, tipi: new Set(), mood: new Set() }).map(i => i.id).join() === "b,c", "filtro persone");
   ok(filtra(items, { n: 4, tipi: new Set(["gioco"]), mood: new Set() }).map(i => i.id).join() === "a", "filtro tipo");
   ok(filtra(items, { n: 4, tipi: new Set(), mood: new Set(["trash", "nero"]) }).length === 2, "mood in OR");
+  ok(["film", "1-2h", "2h40", "30-60 min", "serata lunga", "8 episodi", "1h", "3h", "notte intera", "1-3h"].map(fascia).join() === "media,media,media,breve,lunga,puntate,breve,lunga,lunga,media", "fasce di durata");
+  ok(filtra([{ min: 3, max: 8, tipo: "x", mood: [], durata: "1h", dove: "YouTube" }, { min: 3, max: 8, tipo: "x", mood: [], durata: "1h", dove: "Netflix" }], { n: 4, tipi: new Set(), mood: new Set(), durate: new Set(["breve"]), soloGratis: true }).length === 1, "filtro durata + gratis");
   const st = [{ id: "a", data: "2026-12-01", voto: 5 }, { id: "b", data: "2026-01-01", voto: 2 }, { id: "c", data: "2026-01-01", voto: 5 }];
   ok(peso(items[0], st, "2026-12-11") === 0, "fatto da poco escluso");
   ok(peso(items[1], st, "2026-12-11") === 0, "voto basso escluso");
@@ -448,6 +517,7 @@ if (location.search.includes("test")) {
   ok(peso(it("z", "gioco", [], 3, 8), st, "2026-12-11") === 1, "mai fatto peso 1");
   for (let k = 0; k < 50; k++) ok(estrai(items, st, "2026-12-11").id === "c", "estrae solo i validi");
   ok(estrai(items.slice(0, 2), st, "2026-12-11") === null, "null se nulla estraibile");
+  ok(dataEvento([{ voce: "a", data: "2027-05-01" }, { voce: "a", data: "2026-12-20" }, { voce: "b", data: "2026-12-12" }, { voce: "a", data: "2026-01-01" }], "a", "2026-12-11").data === "2026-12-20", "data evento della voce");
   ok(prossimiEventi([{ data: "2027-02-01" }, { data: "2026-01-01" }, { data: "2026-12-20" }], "2026-12-11").map(e => e.data).join() === "2026-12-20,2027-02-01", "eventi futuri ordinati");
   ok(new Set(D.items.map(i => i.id)).size === D.items.length, "id del catalogo unici");
   console.info("Self-check OK");

@@ -27,10 +27,18 @@ for (let p = 0; p < MAX_PAGINE && giochi.length < QUANTI; p++) {
       prezzo: campo(riga, /discount_final_price[^>]*>([^<]*)</) || "",
       recensioni,
       url: `https://store.steampowered.com/app/${appid}/`,
-      img: `https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${appid}/header.jpg`,
+      img: campo(riga, /<img src="([^"]*)/), // piccola: sotto la sostituiamo con header_image di appdetails
     });
     if (giochi.length >= QUANTI) break;
   }
+}
+// immagine grande: i giochi nuovi hanno un percorso con hash che solo appdetails conosce
+for (const g of giochi) {
+  try {
+    const d = (await (await fetch(`https://store.steampowered.com/api/appdetails?appids=${g.appid}&filters=basic`)).json())[g.appid]?.data;
+    if (d?.header_image) g.img = d.header_image;
+  } catch (e) { console.error(`immagine ${g.titolo}: ${e.message}`); }
+  await new Promise(r => setTimeout(r, 300));
 }
 fs.writeFileSync(DIR + "steam-nuovi.js", `// Generato da steam-nuovi.mjs il ${new Date().toISOString().slice(0, 10)}. Non modificare a mano.\nwindow.STEAM_NUOVI = ${JSON.stringify(giochi, null, 1)};\n`);
 giochi.forEach(g => console.log(`${g.data.padEnd(12)} ${g.titolo} · ${g.prezzo} · ${g.recensioni}`));
