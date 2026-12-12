@@ -53,3 +53,6 @@ Le voci sport con `espn` (es. `"soccer/ita.1"`, `"basketball/nba"`) e `filtro` f
 
 ## Appena usciti su Steam
 `node steam-nuovi.mjs` scrive `steam-nuovi.js`: gli ultimi 30 giochi multiplayer usciti su Steam (solo giochi, con recensioni), dalla ricerca pubblica dello store. Link solo allo store Steam.
+
+## Statistiche visite
+Umami Cloud (script in `<head>` di `index.html`, conta solo `morgamagnum.github.io`). Visitatori e attivi adesso si vedono su https://cloud.umami.is con l'account dell'utente. Il Website ID è pubblico; eventuali chiavi API non vanno mai nella repo.
