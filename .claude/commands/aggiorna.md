@@ -12,7 +12,7 @@ Aggiorna `data.js` seguendo le regole in `CLAUDE.md`.
    - se capita, qualcosa di Hello Kitty / Sanrio
    $ARGUMENTS
 4. Aggiungi solo ciò che non esiste già (controlla id e titolo). Non toccare `storico`.
-   I party/co-op game appena usciti o in arrivo vanno con `nuovo: true`; togli `nuovo` a quelli usciti da più di 6 mesi.
+   I party/co-op game appena usciti o in arrivo vanno con `nuovo: true`; togli `nuovo` a quelli usciti da più di 6 mesi. Per serie, docu e film nuovi metti `uscita: "YYYY-MM-DD"` (data verificata).
 5. Esegui `node steam-nuovi.mjs` (ultimi multiplayer su Steam), `node partite.mjs` (prossime partite), `node puntate.mjs` (ultime puntate YouTube) e `node copertine.mjs` e controlla che ogni fonte corrisponda alla voce giusta (altrimenti aggiungi `cerca`).
 6. Esegui la verifica indicata in `CLAUDE.md`.
 7. Riassumi in poche righe cosa hai aggiunto e tolto, con le fonti degli eventi. Ricorda che per andare online serve `/pubblica`.

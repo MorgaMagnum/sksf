@@ -22,6 +22,7 @@ Il file è `window.DATA = { items, eventi, storico }`: JS, non JSON (serve per a
   - `mood`: uno o più tra `trash | scandalo | nero | impegnato | leggero | cute | adrenalina`
   - `min`/`max`: persone (3-8). Per film e serie usa 3-8. Per i giochi rispetta i limiti reali del gioco.
   - `nuovo: true` (facoltativo, solo giochi): compare nella riga "Multiplayer: nuove uscite". La data di uscita la prende `copertine.mjs` da Steam. Togli `nuovo` quando un gioco ha più di ~6 mesi.
+  - `uscita: "YYYY-MM-DD"` (facoltativo): data di uscita verificata di serie, film e docu nuovi. Serve ai filtri "Novità della settimana/del mese" (per i giochi la data arriva da Steam).
   - `cerca` (facoltativo): titolo esatto da cercare su Steam/Wikipedia quando quello italiano non trova la copertina giusta.
   - Copertine: dopo aver aggiunto voci esegui `node copertine.mjs` (scrive `immagini.js`; non modificarlo a mano). Controlla nell'output che la fonte corrisponda alla voce; se no, aggiungi `cerca` e rilancia con `--tutte`.
   - Se nessuna fonte trova nulla, `copertine.mjs` usa la miniatura del primo video YouTube "titolo trailer". Se il video è sbagliato, metti `ytq: "ricerca YouTube esatta"`.

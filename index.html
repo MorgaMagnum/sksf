@@ -49,6 +49,7 @@
   .chip[aria-pressed=true] { background: #fff; color: #000; border-color: #fff; }
   .chip.altro { border-style: dashed; }
   .piu-filtri { margin-top: 0; }
+  .mood[hidden] { display: none; }
   .piu-filtri small { flex: none; align-self: center; color: var(--dim); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
 
   /* righe */
@@ -151,11 +152,11 @@
 <footer><a class="firma" href="https://morgantidesign.it" target="_blank" rel="noopener"><img src="https://morgantidesign.it/wp-content/uploads/2022/03/cropped-company-logo-maker-with-an-enigmatic-icon-913c-el1-9-3-32x32.png" alt="" width="20" height="20" loading="lazy">Created by Andrea Morganti Web Designer</a><br><small>Statistiche anonime con Umami, senza cookie</small></footer>
 <dialog id="dettaglio"></dialog>
 
-<script src="data.js?v=1797195643358"></script>
-<script src="immagini.js?v=1797195643358" onerror="window.IMG={}"></script>
-<script src="puntate.js?v=1797195643358" onerror="window.PUNTATE={}"></script>
-<script src="partite.js?v=1797195643358" onerror="window.PARTITE={}"></script>
-<script src="steam-nuovi.js?v=1797195643358" onerror="window.STEAM_NUOVI=[]"></script>
+<script src="data.js?v=1797195857054"></script>
+<script src="immagini.js?v=1797195857054" onerror="window.IMG={}"></script>
+<script src="puntate.js?v=1797195857054" onerror="window.PUNTATE={}"></script>
+<script src="partite.js?v=1797195857054" onerror="window.PARTITE={}"></script>
+<script src="steam-nuovi.js?v=1797195857054" onerror="window.STEAM_NUOVI=[]"></script>
 <script>
 const TIPI = { gioco: "Giochi", romance: "Videogiochi romance", mistero: "Mistero e complotti", animazione: "Animazione e anime", serie: "Serie", cinema: "Film", video: "Mondo esplorato", talk: "Talk e stand-up", evento: "Eventi", sport: "Sport" };
 const MOOD = { trash: "Trash", scandalo: "Scandalo", nero: "Umorismo nero", impegnato: "Impegnato", leggero: "Leggero", cute: "Cute", adrenalina: "Adrenalina" };
@@ -205,12 +206,17 @@ function estrai(lista, storico, oggi, rnd = Math.random) {
   return null;
 }
 
+const NOVITA = { 7: "Novità della settimana", 30: "Novità del mese" };
+const vicino = (iso, oggi, giorni) => /^\d{4}-\d\d-\d\d$/.test(iso || "") && Math.abs(giorniTra(oggi, iso)) <= giorni;
+const MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
+function isoIt(s = "") { const [g, m, a] = s.split(" "), k = MESI.indexOf((m || "").slice(0, 3).toLowerCase()); return k < 0 || !a ? "" : `${a}-${String(k + 1).padStart(2, "0")}-${g.padStart(2, "0")}`; }
+
 const prossimiEventi = (eventi, oggi) => eventi.filter(e => e.data >= oggi).sort((a, b) => a.data.localeCompare(b.data));
 
 // --- UI ---
 const D = window.DATA;
 const OGGI = isoLocale(new Date());
-const stato = { n: 4, tipi: new Set(), mood: new Set(), durate: new Set(), soloGratis: false, scelto: null };
+const stato = { n: 4, tipi: new Set(), mood: new Set(), durate: new Set(), soloGratis: false, novita: 0, scelto: null };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const stelle = v => "★".repeat(v) + "☆".repeat(5 - v);
@@ -332,8 +338,9 @@ function decidi() {
 const testo = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 function renderRighe() {
   const q = testo(stato.q || "");
-  const lista = filtra(D.items, stato).filter(i => !q || testo(`${i.titolo} ${i.nota} ${i.dove}`).includes(q));
-  const eventi = prossimiEventi(D.eventi, OGGI).map(e => {
+  const lista = filtra(D.items, stato).filter(i => !q || testo(`${i.titolo} ${i.nota} ${i.dove}`).includes(q))
+    .filter(i => !stato.novita || [uscita(i), PUNTATE[i.id]?.data, PARTITE[i.id]?.[0]?.quando?.slice(0, 10), dataEvento(D.eventi, i.id, OGGI)?.data].some(d => vicino(d, OGGI, stato.novita)));
+  const eventi = prossimiEventi(D.eventi, OGGI).filter(e => !stato.novita || vicino(e.data, OGGI, stato.novita)).map(e => {
     const g = giorniTra(OGGI, e.data);
     const v = D.items.find(i => i.id === e.voce); // copertina della voce collegata, se c'è
     return `<div class="tile wide ${g <= GIORNI_VICINO ? "soon" : ""}" style="${v ? sfondo(v, e.titolo) : `--g:${grad(e.tipo, e.titolo)}`}">${v ? cov(v) : copertina(e.tipo, e.titolo)}
@@ -374,7 +381,7 @@ function renderRighe() {
     + blocco("Prossime partite", "orari italiani, prossimi 7 giorni", partite)
     + blocco("Multiplayer: nuove uscite", `per ${stato.n} persone`, nuove)
     + blocco("Appena usciti su Steam", "ultimi 30 multiplayer con recensioni", (window.STEAM_NUOVI || [])
-      .filter(g => !q || testo(g.titolo).includes(q))
+      .filter(g => (!q || testo(g.titolo).includes(q)) && (!stato.novita || vicino(isoIt(g.data), OGGI, stato.novita)))
       .map(g => `<a class="tile wide" href="${esc(g.url)}" target="_blank" rel="noopener" style="${img(g.img)}--g:#222">
         <span class="tipo">Uscito ${esc(g.data)}</span><span class="t ty-gioco">${esc(g.titolo)}</span>
         <span class="s">${esc(g.prezzo)} · ${esc(g.recensioni)}</span></a>`).join(""))
@@ -428,10 +435,15 @@ $("piu").onclick = () => setN(stato.n + 1);
 $("mood").innerHTML = Object.entries(MOOD).map(([k, v]) => `<button class="chip" aria-pressed="false" data-k="${k}">${v}</button>`).join("")
   + `<button class="chip altro" id="altri" aria-expanded="false" aria-controls="filtri">Più filtri ▾</button>`;
 $("filtri").innerHTML = `<small>Durata</small>` + Object.entries(DURATE).map(([k, v]) => `<button class="chip" aria-pressed="false" data-d="${k}">${v}</button>`).join("")
-  + `<small>Costo</small><button class="chip" aria-pressed="false" data-gratis>Gratis</button>`;
+  + `<small>Costo</small><button class="chip" aria-pressed="false" data-gratis>Gratis</button>`
+  + `<small>Novità</small>` + Object.entries(NOVITA).map(([k, v]) => `<button class="chip" aria-pressed="false" data-novita="${k}">${v}</button>`).join("");
 $("filtri").onclick = e => {
   const b = e.target.closest(".chip"); if (!b) return;
   if (b.dataset.d) { const k = b.dataset.d; stato.durate.has(k) ? stato.durate.delete(k) : stato.durate.add(k); b.setAttribute("aria-pressed", stato.durate.has(k)); }
+  else if (b.dataset.novita) { // settimana e mese si escludono
+    stato.novita = stato.novita === +b.dataset.novita ? 0 : +b.dataset.novita;
+    $("filtri").querySelectorAll("[data-novita]").forEach(c => c.setAttribute("aria-pressed", +c.dataset.novita === stato.novita));
+  }
   else { stato.soloGratis = !stato.soloGratis; b.setAttribute("aria-pressed", stato.soloGratis); }
   renderRighe();
 };
@@ -525,6 +537,9 @@ if (location.search.includes("test")) {
   ok(estrai(items.slice(0, 2), st, "2026-12-11") === null, "null se nulla estraibile");
   ok(dataEvento([{ voce: "a", data: "2027-05-01" }, { voce: "a", data: "2026-12-20" }, { voce: "b", data: "2026-12-12" }, { voce: "a", data: "2026-01-01" }], "a", "2026-12-11").data === "2026-12-20", "data evento della voce");
   ok(prossimiEventi([{ data: "2027-02-01" }, { data: "2026-01-01" }, { data: "2026-12-20" }], "2026-12-11").map(e => e.data).join() === "2026-12-20,2027-02-01", "eventi futuri ordinati");
+  ok(vicino("2026-12-08", "2026-12-13", 7) && vicino("2026-12-20", "2026-12-13", 7) && !vicino("2026-11-30", "2026-12-13", 7) && vicino("2026-11-30", "2026-12-13", 30) && !vicino("", "2026-12-13", 30), "novità nel periodo");
+  ok(isoIt("3 dic 2026") === "2026-12-03" && isoIt("boh") === "", "data Steam in ISO");
+  ok(document.getElementById("filtri").hidden && getComputedStyle(document.getElementById("filtri")).display === "none", "più filtri nascosto all'avvio");
   ok(new Set(D.items.map(i => i.id)).size === D.items.length, "id del catalogo unici");
   console.info("Self-check OK");
 }
