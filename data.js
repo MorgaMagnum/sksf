@@ -31,12 +31,21 @@ window.DATA = {
     { id: "poker", titolo: "Poker Texas Hold'em", cerca: "wiki:Texas hold 'em", tipo: "gioco", mood: ["adrenalina"], min: 3, max: 8, dove: "Carte e fiches", durata: "2-3h", nota: "Posta simbolica: chi perde offre la pizza" },
 
     // --- MULTIPLAYER NUOVE USCITE (nuovo: true; data di uscita presa da Steam con copertine.mjs) ---
-    { id: "lost-castle-2", titolo: "Lost Castle 2", tipo: "gioco", nuovo: true, mood: ["adrenalina", "leggero"], min: 3, max: 4, dove: "Steam", durata: "1-2h", nota: "Picchiaduro roguelite co-op, ottimo anche sullo stesso divano" },
+    { id: "lost-castle-2", titolo: "Lost Castle 2", tipo: "gioco", mood: ["adrenalina", "leggero"], min: 3, max: 4, dove: "Steam", durata: "1-2h", nota: "Picchiaduro roguelite co-op, ottimo anche sullo stesso divano" },
     { id: "aliens-fe2", titolo: "Aliens: Fireteam Elite 2", tipo: "gioco", nuovo: true, mood: ["adrenalina"], min: 3, max: 3, dove: "Steam / console", durata: "1-2h", nota: "Sparatutto co-op a squadre contro orde di xenomorfi" },
-    { id: "subnautica-2", titolo: "Subnautica 2", tipo: "gioco", nuovo: true, mood: ["adrenalina", "impegnato"], min: 3, max: 4, dove: "Steam (accesso anticipato)", durata: "sessioni lunghe", nota: "Sopravvivenza sottomarina in co-op fino a 4" },
+    { id: "subnautica-2", titolo: "Subnautica 2", tipo: "gioco", mood: ["adrenalina", "impegnato"], min: 3, max: 4, dove: "Steam (accesso anticipato)", durata: "sessioni lunghe", nota: "Sopravvivenza sottomarina in co-op fino a 4" },
     { id: "kitman", titolo: "KITMAN", tipo: "gioco", nuovo: true, mood: ["leggero"], min: 3, max: 4, dove: "Steam", durata: "1-2h", nota: "Simulatore di lavoro co-op, uscita prevista inizio 2027" },
 
+    { id: "how-to-fish", titolo: "How to Fish", tipo: "gioco", nuovo: true, mood: ["leggero", "nero"], min: 3, max: 4, dove: "Steam", durata: "1-2h", nota: "Pesca co-op con fisica assurda: il pesce si spara in aria e si abbatte col cecchino. Costa pochissimo" },
+    { id: "rayman-legends-retold", titolo: "Rayman Legends Retold", tipo: "gioco", nuovo: true, mood: ["leggero", "cute"], min: 3, max: 4, dove: "Steam / PS5", durata: "1-2h", nota: "Platform co-op sullo stesso divano, uscito il 3 dicembre 2026" },
+    { id: "rv-there-yet", titolo: "RV There Yet?", tipo: "gioco", mood: ["leggero", "adrenalina"], min: 3, max: 4, dove: "Steam / Xbox / PS5", durata: "1-2h", nota: "Portare un camper a casa su strade impossibili, con chat vocale di prossimità. Costa poco" },
+
     // --- SERIE ---
+    { id: "jonbenet-ramsey", titolo: "L'omicidio di JonBenét Ramsey", tipo: "serie", mood: ["scandalo", "impegnato"], min: 3, max: 8, dove: "Netflix", durata: "miniserie", nota: "Il caso della bambina di Boulder del 1996, con Melissa McCarthy e Clive Owen" },
+    { id: "pamela-smart", titolo: "A Deadly Affair: il caso Pamela Smart", tipo: "cinema", mood: ["scandalo", "nero"], min: 3, max: 8, dove: "Netflix", durata: "1h30", nota: "Documentario true crime: l'insegnante che fece uccidere il marito dal suo amante quindicenne" },
+    { id: "vedova-banchiere", titolo: "Chi ha ucciso la vedova del banchiere?", ytq: "Chi ha ucciso la vedova del banchiere Netflix trailer", tipo: "cinema", mood: ["scandalo", "nero"], min: 3, max: 8, dove: "Netflix", durata: "1h40", nota: "Documentario true crime, uscito il 4 dicembre 2026" },
+    { id: "honey-trap", titolo: "Honey Trap", ytq: "Honey Trap Netflix trailer", tipo: "serie", mood: ["trash", "leggero"], min: 3, max: 8, dove: "Netflix", durata: "5 episodi", nota: "Reality giapponese: sei celebrità vittime di finte truffe romantiche architettate a puntino" },
+    { id: "high-korea", titolo: "High Korea: Under the Influence", tipo: "serie", mood: ["scandalo", "impegnato"], min: 3, max: 8, dove: "Netflix", durata: "docuserie", nota: "Docuserie in uscita il 29 dicembre 2026" },
     { id: "dark", titolo: "Dark", cerca: "wiki:Dark (TV series)", tipo: "serie", mood: ["impegnato"], min: 3, max: 8, dove: "Netflix", durata: "3 stagioni", nota: "Già vista insieme: rewatch sapendo già tutto" },
     { id: "1899", titolo: "1899", tipo: "serie", mood: ["impegnato"], min: 3, max: 8, dove: "Netflix", durata: "1 stagione", nota: "Stessi autori di Dark" },
     { id: "black-mirror", titolo: "Black Mirror", tipo: "serie", mood: ["nero", "impegnato"], min: 3, max: 8, dove: "Netflix", durata: "episodi autoconclusivi", nota: "Un episodio a serata, poi dibattito" },
@@ -550,8 +559,14 @@ window.DATA = {
     { id: "hot-dog", titolo: "Gara di hot dog di Nathan's", cerca: "Nathan's Hot Dog Eating Contest", tipo: "sport", mood: ["trash", "leggero"], min: 3, max: 8, dove: "streaming / TV", durata: "serata", nota: "" }
   ],
 
-  // Date e orari in ora italiana. Verificati il 2026-12-11. voce = id della voce in items: la sua copertina mostra la data.
+  // Date e orari in ora italiana. Verificati il 2026-12-13. voce = id della voce in items: la sua copertina mostra la data.
   eventi: [
+    { titolo: "Critics Choice Awards 2027", voce: "notte-awards", data: "2027-01-04", ora: "01:00", tipo: "evento", dove: "streaming vari", nota: "Notte tra 3 e 4 gennaio, conduce Janelle James" },
+    { titolo: "Nomination Oscar 2027", voce: "notte-awards", data: "2027-01-21", ora: "da confermare", tipo: "evento", dove: "streaming vari", nota: "L'anno scorso l'annuncio era nel primo pomeriggio" },
+    { titolo: "Australian Open: finale maschile", voce: "aus-open", data: "2027-01-31", ora: "09:30", tipo: "sport", dove: "streaming vari", nota: "Melbourne, le 19:30 locali (orario indicato da fonti non ufficiali)" },
+    { titolo: "Sei Nazioni: Scozia-Italia", voce: "sei-nazioni", data: "2027-02-06", ora: "15:10", tipo: "sport", dove: "streaming vari", nota: "Esordio dell'Italia a Murrayfield. Il torneo va dal 5 febbraio al 13 marzo" },
+    { titolo: "NBA All-Star Game 2027", voce: "nba-allstar", data: "2027-02-22", ora: "notte", tipo: "sport", dove: "streaming vari", nota: "Phoenix, notte tra 21 e 22 febbraio (le 2:00 secondo fonti non ufficiali)" },
+    { titolo: "Actor Awards 2027 (ex SAG Awards)", voce: "notte-awards", data: "2027-03-01", ora: "02:00", tipo: "evento", dove: "Netflix", nota: "Notte tra 28 febbraio e 1 marzo, in diretta su Netflix" },
     { titolo: "Golden Globes 2027", voce: "notte-awards", data: "2027-01-11", ora: "02:00", tipo: "evento", dove: "CBS / Paramount+", nota: "Notte tra 10 e 11 gennaio, conduce Nikki Glaser" },
     { titolo: "Grammy Awards 2027", voce: "notte-awards", data: "2027-02-07", ora: "notte", tipo: "evento", dove: "ABC / Disney+", nota: "Orario non ancora annunciato, di solito la notte tra domenica e lunedì" },
     { titolo: "Super Bowl LXI", voce: "nfl", data: "2027-02-15", ora: "00:30", tipo: "sport", dove: "da verificare", nota: "Notte tra 14 e 15 febbraio, halftime show di Jay-Z" },

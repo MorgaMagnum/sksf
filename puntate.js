@@ -51,10 +51,10 @@ window.PUNTATE = {
  "why-files": {
   "canale": "UCIFk2uvCNcEmZ77g0ESKLcQ",
   "nomeCanale": "The Why Files",
-  "titolo": "What the Anunnaki Left Inside the Ark of the Covenant | William Henry",
-  "url": "https://www.youtube.com/watch?v=DEBf8UhOFEw",
-  "data": "2026-12-07",
-  "thumb": "https://i1.ytimg.com/vi/DEBf8UhOFEw/hqdefault.jpg"
+  "titolo": "After Files Live Stream! Mall World and the GATE Program",
+  "url": "https://www.youtube.com/watch?v=fq-kGlaVagQ",
+  "data": "2026-12-12",
+  "thumb": "https://i3.ytimg.com/vi/fq-kGlaVagQ/hqdefault.jpg"
  },
  "lemmino": {
   "canale": "UCRcgy6GzDeccI7dkbbBna3Q",
@@ -67,10 +67,10 @@ window.PUNTATE = {
  "mrballen": {
   "canale": "UCtPrkXdtCM5DACLufB9jbsA",
   "nomeCanale": "MrBallen",
-  "titolo": "He wandered into a killer situation",
-  "url": "https://www.youtube.com/watch?v=livxXtZW_lo",
-  "data": "2026-12-09",
-  "thumb": "https://i1.ytimg.com/vi/livxXtZW_lo/hqdefault.jpg"
+  "titolo": "He experienced his future before it happened",
+  "url": "https://www.youtube.com/watch?v=OIeAt9vqPSw",
+  "data": "2026-12-12",
+  "thumb": "https://i4.ytimg.com/vi/OIeAt9vqPSw/hqdefault.jpg"
  },
  "nexpo": {
   "canale": "UCpFFItkfZz1qz5PpHpqzYBw",
@@ -91,10 +91,10 @@ window.PUNTATE = {
  "kill-tony": {
   "canale": "UCwzCMiicL-hBUzyjWiJaseg",
   "nomeCanale": "Kill Tony",
-  "titolo": "KT #797 - JOE DEROSA + HEIDI",
-  "url": "https://www.youtube.com/watch?v=pPGXbaNqU4I",
-  "data": "2026-12-08",
-  "thumb": "https://i1.ytimg.com/vi/pPGXbaNqU4I/hqdefault.jpg"
+  "titolo": "KT: Behind the Tape (Ep: 797 Joe Derosa + Heidi)",
+  "url": "https://www.youtube.com/watch?v=4JvaqhSSNmU",
+  "data": "2026-12-12",
+  "thumb": "https://i1.ytimg.com/vi/4JvaqhSSNmU/hqdefault.jpg"
  },
  "lundini": {
   "canale": "UCgmyZijl7MUwDu2WygA1Jdw",
@@ -119,14 +119,6 @@ window.PUNTATE = {
   "url": "https://www.youtube.com/watch?v=5JlDvXakmyQ",
   "data": "2026-12-10",
   "thumb": "https://i2.ytimg.com/vi/5JlDvXakmyQ/hqdefault.jpg"
- },
- "pulp-podcast": {
-  "canale": "UCY99TnBJ8xyat2lpeN_hcEA",
-  "nomeCanale": "Pulp Podcast",
-  "titolo": "ex Capo dei Servizi Segreti si Confessa a Pulp. | Pulp Podcast #75",
-  "url": "https://www.youtube.com/watch?v=O102RUeTgzQ",
-  "data": "2026-12-07",
-  "thumb": "https://i4.ytimg.com/vi/O102RUeTgzQ/hqdefault.jpg"
  },
  "cachemire": {
   "canale": "UCjFcu9AcbSw_0iLoXcb1y7Q",
@@ -163,42 +155,42 @@ window.PUNTATE = {
  "channel5": {
   "canale": "UC-AQKm7HUNMmxjdS371MSwg",
   "nomeCanale": "Channel 5 with Andrew Callaghan",
-  "titolo": "Secretly Filming U.S. Marine War Crimes",
-  "url": "https://www.youtube.com/watch?v=qhYhCFDHjsM",
-  "data": "2026-12-02",
-  "thumb": "https://i2.ytimg.com/vi/qhYhCFDHjsM/hqdefault.jpg"
+  "titolo": "O Block, 5 Years Later",
+  "url": "https://www.youtube.com/watch?v=A-eCHAM2-0k",
+  "data": "2026-12-11",
+  "thumb": "https://i2.ytimg.com/vi/A-eCHAM2-0k/hqdefault.jpg"
  },
  "sidemen": {
   "canale": "UCDogdKl7t7NHzQ95aEwkdMw",
   "nomeCanale": "Sidemen",
-  "titolo": "SIDEMEN HIDE & SEEK VS 30 YOUTUBERS AT F1 RACE TRACK",
-  "url": "https://www.youtube.com/watch?v=9VRqCrC_FRA",
-  "data": "2026-12-06",
-  "thumb": "https://i2.ytimg.com/vi/9VRqCrC_FRA/hqdefault.jpg"
+  "titolo": "SIDEMEN SILENT LIBRARY 3",
+  "url": "https://www.youtube.com/watch?v=d772c1ucOZs",
+  "data": "2026-12-13",
+  "thumb": "https://i1.ytimg.com/vi/d772c1ucOZs/hqdefault.jpg"
  },
  "yes-theory": {
   "canale": "UCvK4bOhULCpmLabd2pDMtnA",
   "nomeCanale": "Yes Theory",
-  "titolo": "Inside the Country Nobody is Allowed to Visit (hardest place we ever filmed)",
-  "url": "https://www.youtube.com/watch?v=UQPVJVRFaqs",
-  "data": "2026-11-30",
-  "thumb": "https://i2.ytimg.com/vi/UQPVJVRFaqs/hqdefault.jpg"
+  "titolo": "Inside Africa's Most Secretive Dictatorship (no internet)",
+  "url": "https://www.youtube.com/watch?v=uR9z5Ph3LRc",
+  "data": "2026-12-13",
+  "thumb": "https://i2.ytimg.com/vi/uR9z5Ph3LRc/hqdefault.jpg"
  },
  "drew-binsky": {
   "canale": "UC0Ize0RLIbGdH5x4wI45G-A",
   "nomeCanale": "Drew Binsky",
-  "titolo": "Inside the World's Largest Family Home (1,000 Relatives)",
-  "url": "https://www.youtube.com/watch?v=eRDFAQHkUMI",
-  "data": "2026-11-28",
-  "thumb": "https://i2.ytimg.com/vi/eRDFAQHkUMI/hqdefault.jpg"
+  "titolo": "Entering France's Poorest Island (Réunion)",
+  "url": "https://www.youtube.com/watch?v=-ljW4dRUe0E",
+  "data": "2026-12-12",
+  "thumb": "https://i2.ytimg.com/vi/-ljW4dRUe0E/hqdefault.jpg"
  },
  "real-stories": {
   "canale": "UCu4XcDBdnZkV6-5z2f16M0g",
   "nomeCanale": "Real Stories",
-  "titolo": "Anthony Joshua: The Road To Redemption | Powerful Boxing Documentary",
-  "url": "https://www.youtube.com/watch?v=RTkWYVTMEHk",
-  "data": "2026-12-10",
-  "thumb": "https://i3.ytimg.com/vi/RTkWYVTMEHk/hqdefault.jpg"
+  "titolo": "Inside The Las Vegas Concert Shooting: Minute by Minute",
+  "url": "https://www.youtube.com/watch?v=u-mBuSMnmWQ",
+  "data": "2026-12-13",
+  "thumb": "https://i2.ytimg.com/vi/u-mBuSMnmWQ/hqdefault.jpg"
  },
  "the-jackal": {
   "canale": "UCpB9uxBH-Hjoj_Jd9cnRC_w",
@@ -259,7 +251,7 @@ window.PUNTATE = {
  "johnny-harris": {
   "canale": "UCmGSJVG3mCRXVOP4yZrU1Dw",
   "nomeCanale": "Johnny Harris",
-  "titolo": "The REAL reason the ocean is rising",
+  "titolo": "How one tiny island could save our oceans",
   "url": "https://www.youtube.com/watch?v=i92uBelzEZc",
   "data": "2026-12-05",
   "thumb": "https://i2.ytimg.com/vi/i92uBelzEZc/hqdefault.jpg"
@@ -323,10 +315,10 @@ window.PUNTATE = {
  "peter-santenello": {
   "canale": "UC3Vuq4Q1bKFtAiKYlwRv3oA",
   "nomeCanale": "Peter Santenello",
-  "titolo": "Where Old-School Italian America Still Exists (with my cousin)",
-  "url": "https://www.youtube.com/watch?v=oYgHBee9qG4",
-  "data": "2026-12-05",
-  "thumb": "https://i4.ytimg.com/vi/oYgHBee9qG4/hqdefault.jpg"
+  "titolo": "The New York City Nobody Knows About",
+  "url": "https://www.youtube.com/watch?v=1c33id8Lpag",
+  "data": "2026-12-12",
+  "thumb": "https://i2.ytimg.com/vi/1c33id8Lpag/hqdefault.jpg"
  },
  "power-slap": {
   "canale": "UCX5jqLi06mE3M3L_lAdj-eQ",
