@@ -20,9 +20,9 @@ window.IMG = {
   "uscita": "2026-10-05"
  },
  "jackbox": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1211630/library_600x900.jpg",
-  "fonte": "Steam: The Jackbox Party Pack 7",
-  "uscita": "2020-10-14"
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4199960/4bac43ddff058a8f96a9686596ce05a6ca922f41/header.jpg?t=1797023129",
+  "fonte": "Steam: The Jackbox Party Pack 12",
+  "uscita": "2026-10-14"
  },
  "gartic-phone": {
   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/b8/3d/32b83df8-9b8b-6808-b669-96a660507644/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/600x600bb.jpg",
@@ -33,8 +33,8 @@ window.IMG = {
   "fonte": "Apple: Codenames: Nome in Codice"
  },
  "skribbl": {
-  "url": "https://i.ytimg.com/vi/2ZQ-ZiDpy64/hqdefault.jpg",
-  "fonte": "YouTube: How to play Skribbl.io"
+  "url": "https://i.ytimg.com/vi/Dy38f4-ZuxU/hqdefault.jpg",
+  "fonte": "YouTube: How to play Scribbl.io Game | Scribble - a mind game | Knowledge Addicts"
  },
  "geoguessr": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/GeoGuessr_World_Championsship_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -165,6 +165,10 @@ window.IMG = {
   "url": "https://i.ytimg.com/vi/DETBsFN1iqg/hqdefault.jpg",
   "fonte": "YouTube: A Widow's Game | Official Trailer | Netflix"
  },
+ "honey-trap": {
+  "url": "https://i.ytimg.com/vi/YvWH-wt1gpM/hqdefault.jpg",
+  "fonte": "YouTube: Honey Trap | Special Trailer | Netflix"
+ },
  "high-korea": {
   "url": "https://i.ytimg.com/vi/YB9htITt684/hqdefault.jpg",
   "fonte": "YouTube: High Korea: Under the Influence | Official Trailer | Netflix [ENG SUB]"
@@ -194,8 +198,8 @@ window.IMG = {
   "fonte": "Wikipedia en: The Boys (TV series)"
  },
  "white-lotus": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/1/12/The_White_Lotus_Season_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "fonte": "Wikipedia en: The White Lotus season 2"
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/The_White_Lotus_Season_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: The White Lotus season 1"
  },
  "squid-game": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Squid_Game_2021_vector_logo_english.svg/960px-Squid_Game_2021_vector_logo_english.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -992,10 +996,6 @@ window.IMG = {
   "url": "https://upload.wikimedia.org/wikipedia/en/9/90/The_Sea_Beyond_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "fonte": "Wikipedia en: The Sea Beyond (TV series)"
  },
- "strappare": {
-  "url": "https://i.ytimg.com/vi/k6CYziZBOqg/hqdefault.jpg",
-  "fonte": "YouTube: Strappare Lungo I Bordi | Trailer Ufficiale | Netflix Italia"
- },
  "bojack": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Will_Arnett_%2828575894456%29_%28cropped%29.jpg/960px-Will_Arnett_%2828575894456%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "fonte": "Wikipedia en: List of BoJack Horseman episodes"
@@ -1005,8 +1005,8 @@ window.IMG = {
   "fonte": "Wikipedia it: Personaggi di Rick and Morty"
  },
  "south-park": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/8/83/SouthParkbiggerlongeruncut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "fonte": "Wikipedia en: South Park: Bigger, Longer & Uncut"
+  "url": "https://upload.wikimedia.org/wikipedia/en/5/59/South_Park.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: South Park"
  },
  "fleabag": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Fleabag_titlecard.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1136,10 +1136,6 @@ window.IMG = {
   "url": "https://upload.wikimedia.org/wikipedia/en/e/ec/Down_to_Earth_with_Zac_Efron.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "fonte": "Wikipedia en: Down to Earth with Zac Efron"
  },
- "street-food": {
-  "url": "https://i.ytimg.com/vi/vjrpZHKbabc/hqdefault.jpg",
-  "fonte": "YouTube: Pizza on the Road | Pizza tradizionale cotta a legna | Street Food Berlino Germania"
- },
  "our-planet": {
   "url": "https://upload.wikimedia.org/wikipedia/en/f/f8/Our_Planet_%28Netflix%29_-_Series_Cover_Artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "fonte": "Wikipedia en: Our Planet"
@@ -1167,6 +1163,58 @@ window.IMG = {
  "amanda-knox": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Amanda_Knox_OFTV.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "fonte": "Wikipedia en: Amanda Knox"
+ },
+ "re-2002": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/11/Resident_Evil_%282002%29_HQ_Movie_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Resident Evil (2002 film)"
+ },
+ "re-apocalypse": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/5/50/Resident_evil_apocalypse_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Resident Evil: Apocalypse"
+ },
+ "re-extinction": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/3/34/Resident_Evil_Extinction.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Resident Evil: Extinction"
+ },
+ "re-afterlife": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Resident_Evil-_Afterlife.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Resident Evil: Afterlife"
+ },
+ "re-retribution": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/5/50/Resident_evil_retribution_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Resident Evil: Retribution"
+ },
+ "re-final-chapter": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Resident_Evil_The_Final_Chapter_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Resident Evil: The Final Chapter"
+ },
+ "re-raccoon-city": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/01/Welcome_to_Raccoon_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Resident Evil: Welcome to Raccoon City"
+ },
+ "re-2026": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Resident_Evil_2026_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Resident Evil (2026 film)"
+ },
+ "ts-eras-tour": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/d/d6/Taylor_Swift_The_Eras_Tour_film_promotional_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Taylor Swift: The Eras Tour"
+ },
+ "ts-end-of-an-era": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Taylor_Swift_-_The_End_of_an_Era_%28Official_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Taylor Swift: The End of an Era"
+ },
+ "ts-final-show": {
+  "url": "https://i.ytimg.com/vi/S1MO3bRG9qw/hqdefault.jpg",
+  "fonte": "YouTube: Taylor Swift | The Eras Tour | The Final Show | Official Trailer | Disney+"
+ },
+ "ts-miss-americana": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/ae/Taylor_Swift_-_Miss_Americana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Miss Americana"
+ },
+ "ts-folklore": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/Folklore_The_Long_Pond_Studio_Sessions_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Folklore: The Long Pond Studio Sessions"
  },
  "fight-club": {
   "url": "https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1313,8 +1361,8 @@ window.IMG = {
   "fonte": "Wikipedia en: Che tempo che fa"
  },
  "pulp-podcast": {
-  "url": "https://i.ytimg.com/vi/O102RUeTgzQ/hqdefault.jpg",
-  "fonte": "YouTube: ex Capo dei Servizi Segreti si Confessa a Pulp. | Pulp Podcast #75"
+  "url": "https://i.ytimg.com/vi/7RklTF3vKZ0/hqdefault.jpg",
+  "fonte": "YouTube: Misteri Inspiegati con Massimo Polidoro | Pulp Podcast #76"
  },
  "eurovision": {
   "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/87/Eurovision_Song_Contest_2025.svg/960px-Eurovision_Song_Contest_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1333,8 +1381,8 @@ window.IMG = {
   "fonte": "Wikipedia en: Summer Game Fest"
  },
  "nintendo-direct": {
-  "url": "https://i.ytimg.com/vi/pEaZKAgu2XY/hqdefault.jpg",
-  "fonte": "YouTube: Nintendo Direct 12.13.2026"
+  "url": "https://i.ytimg.com/vi/qZuKlmlkROI/hqdefault.jpg",
+  "fonte": "YouTube: The Duskbloods – Nintendo Switch 2 – The Game Awards 2026 Trailer"
  },
  "gamescom": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Gamescom_2012.jpg/960px-Gamescom_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1447,14 +1495,18 @@ window.IMG = {
   "fonte": "Steam: UNO",
   "uscita": "2017-01-03"
  },
+ "wavelength": {
+  "url": "https://i.ytimg.com/vi/KykzIa28QnU/hqdefault.jpg",
+  "fonte": "YouTube: Wavelength - Giochi da Tavolo"
+ },
  "dixit": {
   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/3f/cf/653fcfc2-5b84-2866-1063-d551fac72c8a/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/600x600bb.jpg",
   "fonte": "Apple: Dixit World"
  },
  "bang": {
-  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3003460/library_600x900.jpg",
-  "fonte": "Steam: Bang Bang Barrage",
-  "uscita": "2025-08-07"
+  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1227650/library_600x900.jpg",
+  "fonte": "Steam: Bang-On Balls: Chronicles",
+  "uscita": "2023-10-05"
  },
  "catan": {
   "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/544730/library_600x900.jpg",
@@ -1519,8 +1571,8 @@ window.IMG = {
   "fonte": "YouTube: La casa di carta | Trailer della serie | Netflix Italia"
  },
  "elite": {
-  "url": "https://upload.wikimedia.org/wikipedia/it/a/aa/Classroom_of_the_Elite_copertina.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "fonte": "Wikipedia it: Classroom of the Elite"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Y%C5%8Dkoso_Jitsuryoku_Shij%C5%8D_Shugi_no_Ky%C5%8Dshitsu_e_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Classroom of the Elite (TV series)"
  },
  "skam": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Skam_Italia_logo.svg/960px-Skam_Italia_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1545,10 +1597,6 @@ window.IMG = {
  "kingdom": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Title_screen_for_the_Netflix_series%2C_Kingdom.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "fonte": "Wikipedia en: Kingdom (South Korean TV series)"
- },
- "arcane": {
-  "url": "https://i.ytimg.com/vi/xj7LTA0tjJQ/hqdefault.jpg",
-  "fonte": "YouTube: Arcane | Trailer ufficiale | Netflix"
  },
  "invincible": {
   "url": "https://upload.wikimedia.org/wikipedia/en/3/34/Invincible_Season_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1583,8 +1631,8 @@ window.IMG = {
   "fonte": "Wikipedia en: Brooklyn Nine-Nine"
  },
  "friends": {
-  "url": "https://upload.wikimedia.org/wikipedia/it/0/03/AFRaflogo.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "fonte": "Wikipedia it: Angel's Friends"
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/%ED%86%A0%EB%A7%88%EC%8A%A4%EC%99%80%EC%B9%9C%EA%B5%AC%EB%93%A4%EC%98%81%EC%96%B4%EB%A1%9C%EA%B3%A0.png/960px-%ED%86%A0%EB%A7%88%EC%8A%A4%EC%99%80%EC%B9%9C%EA%B5%AC%EB%93%A4%EC%98%81%EC%96%B4%EB%A1%9C%EA%B3%A0.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: Thomas & Friends"
  },
  "himym": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/HowIMetYourMother.svg/960px-HowIMetYourMother.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1627,8 +1675,8 @@ window.IMG = {
   "fonte": "Wikipedia en: Gossip Girl"
  },
  "kardashians": {
-  "url": "https://i.ytimg.com/vi/R9caLB5MnKk/hqdefault.jpg",
-  "fonte": "YouTube: The Kardashians | Season 8 | Official Trailer"
+  "url": "https://i.ytimg.com/vi/q926FZIDpFU/hqdefault.jpg",
+  "fonte": "YouTube: The Kardashians Season 7 | Official Trailer | Disney+ UK"
  },
  "geordie-shore": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Geordie_shore.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1647,16 +1695,16 @@ window.IMG = {
   "fonte": "Wikipedia it: Uomini e donne"
  },
  "contadino": {
-  "url": "https://i.ytimg.com/vi/TdndakcxEyo/hqdefault.jpg",
-  "fonte": "YouTube: Il contadino cerca moglie (1981/2026) | RSI Archivi"
+  "url": "https://i.ytimg.com/vi/zC5yAw-3iKU/hqdefault.jpg",
+  "fonte": "YouTube: FoxLife - Il Contadino cerca Moglie (2016)"
  },
  "primo-appuntamento": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/4/49/First_Dates.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "fonte": "Wikipedia en: First Dates"
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/9d/50FirstDates.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: 50 First Dates"
  },
  "convento": {
-  "url": "https://i.ytimg.com/vi/YbnqzVTYJ18/hqdefault.jpg",
-  "fonte": "YouTube: Ti spedisco in convento Italia | Nuova vita 🌱"
+  "url": "https://i.ytimg.com/vi/VuLrh0JdA8Y/hqdefault.jpg",
+  "fonte": "YouTube: Ti spedisco in convento Italia | Nanda contro ogni regola 💣💣💣"
  },
  "alta-infedelta": {
   "url": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a4/Alta_infedelt%C3%A0_-_Logo.png/960px-Alta_infedelt%C3%A0_-_Logo.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1699,8 +1747,8 @@ window.IMG = {
   "fonte": "Wikipedia en: The Last Dance (miniseries)"
  },
  "untold": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/8/89/Untold%2C_Deal_with_the_Devil_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "fonte": "Wikipedia en: Untold: Deal with the Devil"
+  "url": "https://i.ytimg.com/vi/_2aWqecTTuE/hqdefault.jpg",
+  "fonte": "YouTube: Dracula Untold - Official Trailer (HD)"
  },
  "murdaugh": {
   "url": "https://i.ytimg.com/vi/aib52bSEpCQ/hqdefault.jpg",
@@ -1771,8 +1819,8 @@ window.IMG = {
   "fonte": "Wikipedia en: Django Unchained"
  },
  "bastardi": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/c/c3/Inglourious_Basterds_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "fonte": "Wikipedia en: Inglourious Basterds"
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/28/IBSoundtrackcover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Inglourious Basterds (soundtrack)"
  },
  "ritorno-futuro": {
   "url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Back_to_the_Future.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -1942,10 +1990,6 @@ window.IMG = {
   "url": "https://i.ytimg.com/vi/PrSdXkn9Lrs/hqdefault.jpg",
   "fonte": "YouTube: IL GIORNO DEL GIUDIZIO 😈 MR.FLAME"
  },
- "casa-surace": {
-  "url": "https://i.ytimg.com/vi/LKIdWOMAY2c/hqdefault.jpg",
-  "fonte": "YouTube: Le RAGAZZE - NORD vs SUD"
- },
  "harald-baldr": {
   "url": "https://i.ytimg.com/vi/jhTywgFRZNc/hqdefault.jpg",
   "fonte": "YouTube: This Inca Town is Criminally Underrated 🇵🇪"
@@ -2018,16 +2062,44 @@ window.IMG = {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/NathansHotDog-4_%2848034163488%29.jpg/960px-NathansHotDog-4_%2848034163488%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "fonte": "Wikipedia en: Nathan's Hot Dog Eating Contest"
  },
- "honey-trap": {
-  "url": "https://i.ytimg.com/vi/YvWH-wt1gpM/hqdefault.jpg",
-  "fonte": "YouTube: Honey Trap | Special Trailer | Netflix"
- },
  "unknown-netflix": {
   "url": "https://i.ytimg.com/vi/IeBfmOP6hac/hqdefault.jpg",
   "fonte": "YouTube: Unknown  - Trailer Ufficiale Italiano in HD"
  },
- "wavelength": {
-  "url": "https://i.ytimg.com/vi/KykzIa28QnU/hqdefault.jpg",
-  "fonte": "YouTube: Wavelength - Giochi da Tavolo"
+ "strappare": {
+  "url": "https://i.ytimg.com/vi/k6CYziZBOqg/hqdefault.jpg",
+  "fonte": "YouTube: Strappare Lungo I Bordi | Trailer Ufficiale | Netflix Italia"
+ },
+ "street-food": {
+  "url": "https://i.ytimg.com/vi/eI_LjETc_Ak/hqdefault.jpg",
+  "fonte": "YouTube: Street Food | Official Trailer | Netflix"
+ },
+ "hannah-montana": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Hannah_Montana_Logo.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Hannah Montana"
+ },
+ "hannah-montana-film": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/be/Hannah-montana-movie-poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Hannah Montana: The Movie"
+ },
+ "hannah-montana-20": {
+  "url": "https://i.ytimg.com/vi/gmv4Bnevrwo/hqdefault.jpg",
+  "fonte": "YouTube: Hannah Montana: Especial 20 aniversario | Ya disponible en Disney+"
+ },
+ "miley-something-beautiful": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/3/3b/Miley_Cyrus_%E2%80%93_Something_Beautiful_%28film_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Something Beautiful (film)"
+ },
+ "miley-backyard": {
+  "url": "https://i.ytimg.com/vi/jzJNyutbGzM/hqdefault.jpg",
+  "fonte": "YouTube: The Climb | Miley Cyrus – Endless Summer Vacation (Backyard Sessions) | Disney+"
+ },
+ "arcane": {
+  "url": "https://i.ytimg.com/vi/xj7LTA0tjJQ/hqdefault.jpg",
+  "fonte": "YouTube: Arcane | Trailer ufficiale | Netflix"
+ },
+ "casa-surace": {
+  "url": "https://i.ytimg.com/vi/tiDWB-a3-GM/hqdefault.jpg",
+  "fonte": "YouTube: Le REGOLE DELL'OFFRIRE al SUD"
  }
 };
