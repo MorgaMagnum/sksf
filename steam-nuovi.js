@@ -1,5 +1,68 @@
-// Generato da steam-nuovi.mjs il 2026-12-13. Non modificare a mano.
+// Generato da steam-nuovi.mjs il 2026-12-15. Non modificare a mano.
 window.STEAM_NUOVI = [
+ {
+  "appid": "5533400",
+  "titolo": "Dropnauts",
+  "data": "14 dic 2026",
+  "prezzo": "19,59€",
+  "recensioni": "Perlopiù positive",
+  "url": "https://store.steampowered.com/app/5533400/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533400/0fdb68401b79587dc916011359fa004a4e97f426/header.jpg?t=1797271287"
+ },
+ {
+  "appid": "2941450",
+  "titolo": "Steal Deal",
+  "data": "14 dic 2026",
+  "prezzo": "4,41€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/2941450/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2941450/header.jpg?t=1797293092"
+ },
+ {
+  "appid": "3585490",
+  "titolo": "Standard Procedures",
+  "data": "14 dic 2026",
+  "prezzo": "8,72€",
+  "recensioni": "Molto positive",
+  "url": "https://store.steampowered.com/app/3585490/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228"
+ },
+ {
+  "appid": "4247230",
+  "titolo": "GONE DIGGING",
+  "data": "14 dic 2026",
+  "prezzo": "2,59€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/4247230/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4247230/1dedc8b105b1da93218d57335412c9c503f0933f/header.jpg?t=1797265837"
+ },
+ {
+  "appid": "2245130",
+  "titolo": "Handshakes: Hands On",
+  "data": "14 dic 2026",
+  "prezzo": "5,69€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/2245130/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2245130/dbb90df7c2a479ae73ce5dee38946f05c9fae4ea/header.jpg?t=1797274460"
+ },
+ {
+  "appid": "5598710",
+  "titolo": "Million Layer Gift Simulator",
+  "data": "14 dic 2026",
+  "prezzo": "6,95€",
+  "recensioni": "Nella media",
+  "url": "https://store.steampowered.com/app/5598710/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598710/98de131d8c2c80d360aa1d1f59fe3db369d57ce9/header.jpg?t=1797259679"
+ },
+ {
+  "appid": "5423320",
+  "titolo": "疯狂世界超变",
+  "data": "13 dic 2026",
+  "prezzo": "Gratis",
+  "recensioni": "Molto positive",
+  "url": "https://store.steampowered.com/app/5423320/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423320/4b13e1acb3352b3e0ff29ece950d6aabf7047d62/header.jpg?t=1797218914"
+ },
  {
   "appid": "5339480",
   "titolo": "Terra Machina",
@@ -23,9 +86,18 @@ window.STEAM_NUOVI = [
   "titolo": "Borderfall",
   "data": "12 dic 2026",
   "prezzo": "8,23€",
-  "recensioni": "Positive",
+  "recensioni": "Perlopiù positive",
   "url": "https://store.steampowered.com/app/5545430/",
   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545430/252f1099999441f996f3d3ba532c8a45d3b5dde6/header.jpg?t=1797097508"
+ },
+ {
+  "appid": "4294030",
+  "titolo": "Tavernia",
+  "data": "12 dic 2026",
+  "prezzo": "4,89€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/4294030/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4294030/57c18631f484a5bc64d28c180a68c5f7e27e6889/header.jpg?t=1797092242"
  },
  {
   "appid": "5467120",
@@ -34,7 +106,7 @@ window.STEAM_NUOVI = [
   "prezzo": "5,82€",
   "recensioni": "Perlopiù positive",
   "url": "https://store.steampowered.com/app/5467120/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467120/6a3f567bef3a68323140ec3882428492e83c03d8/header.jpg?t=1797056592"
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467120/6a3f567bef3a68323140ec3882428492e83c03d8/header.jpg?t=1797309258"
  },
  {
   "appid": "4485570",
@@ -88,7 +160,7 @@ window.STEAM_NUOVI = [
   "prezzo": "4,63€",
   "recensioni": "Nella media",
   "url": "https://store.steampowered.com/app/5431780/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5431780/8b85ced83666e483f2cbe1918db75fb1653e7cc1/header.jpg?t=1796983214"
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5431780/8b85ced83666e483f2cbe1918db75fb1653e7cc1/header.jpg?t=1797292161"
  },
  {
   "appid": "5520870",
@@ -97,7 +169,7 @@ window.STEAM_NUOVI = [
   "prezzo": "6,74€",
   "recensioni": "Molto positive",
   "url": "https://store.steampowered.com/app/5520870/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/ce591d8984b38e6c24f185e0b42b22a2b7cfeb27/header_alt_assets_0.jpg?t=1797098353"
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/dca0ff121444fa869e02eb70b32701a728759fe1/header_alt_assets_0.jpg?t=1797324326"
  },
  {
   "appid": "4413290",
@@ -149,7 +221,7 @@ window.STEAM_NUOVI = [
   "titolo": "Gofoot",
   "data": "10 dic 2026",
   "prezzo": "7,97€",
-  "recensioni": "Positive",
+  "recensioni": "Molto positive",
   "url": "https://store.steampowered.com/app/4925690/",
   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4925690/229edb057b90ba39b916796c76a869e06bdca639/header.jpg?t=1796947219"
  },
@@ -169,7 +241,7 @@ window.STEAM_NUOVI = [
   "prezzo": "5,21€",
   "recensioni": "Molto positive",
   "url": "https://store.steampowered.com/app/5080430/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/b12b0b5add858eba5e4913933ba82010934816d9/header.jpg?t=1797002575"
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/b12b0b5add858eba5e4913933ba82010934816d9/header.jpg?t=1797262652"
  },
  {
   "appid": "4653530",
@@ -196,78 +268,6 @@ window.STEAM_NUOVI = [
   "prezzo": "12,31€",
   "recensioni": "Molto positive",
   "url": "https://store.steampowered.com/app/5507200/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507200/aa009a216279339c43ead189cfbf0664ce73631e/header_russian.jpg?t=1796925497"
- },
- {
-  "appid": "5364070",
-  "titolo": "Hell Control",
-  "data": "10 dic 2026",
-  "prezzo": "5,77€",
-  "recensioni": "Perlopiù negative",
-  "url": "https://store.steampowered.com/app/5364070/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364070/a64f4fbfee4cd7f949852f4f2483c5b6baa0983d/header.jpg?t=1796923853"
- },
- {
-  "appid": "3122680",
-  "titolo": "Night of the Living Toys",
-  "data": "10 dic 2026",
-  "prezzo": "4,92€",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/3122680/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122680/ec45a38c783753127ee8f68a51e3c9deff7bc0cc/header.jpg?t=1796924725"
- },
- {
-  "appid": "5458740",
-  "titolo": "DataCenter Tycoon",
-  "data": "10 dic 2026",
-  "prezzo": "6,29€",
-  "recensioni": "Molto positive",
-  "url": "https://store.steampowered.com/app/5458740/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg?t=1796921985"
- },
- {
-  "appid": "5355460",
-  "titolo": "That Damn Grass",
-  "data": "10 dic 2026",
-  "prezzo": "3,91€",
-  "recensioni": "Nella media",
-  "url": "https://store.steampowered.com/app/5355460/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5355460/4811af42d632184b8345410c374344f8a366ee05/header.jpg?t=1797001645"
- },
- {
-  "appid": "4824220",
-  "titolo": "Meltdown Crew",
-  "data": "10 dic 2026",
-  "prezzo": "6,79€",
-  "recensioni": "Molto positive",
-  "url": "https://store.steampowered.com/app/4824220/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1797090838"
- },
- {
-  "appid": "5643690",
-  "titolo": "Quickdrive",
-  "data": "10 dic 2026",
-  "prezzo": "6,78€",
-  "recensioni": "Molto positive",
-  "url": "https://store.steampowered.com/app/5643690/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/b7ee1fba1417698f3361ab6de92b1e2448ba5dfc/header.jpg?t=1797030806"
- },
- {
-  "appid": "5618230",
-  "titolo": "SNOWBALLZ",
-  "data": "10 dic 2026",
-  "prezzo": "5,84€",
-  "recensioni": "Molto positive",
-  "url": "https://store.steampowered.com/app/5618230/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/8389c6a252f2cd26a12919733cd98499a605b7c4/header.jpg?t=1797074879"
- },
- {
-  "appid": "5288790",
-  "titolo": "Instant Auction",
-  "data": "10 dic 2026",
-  "prezzo": "6,23€",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/5288790/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288790/74a8cc88416c18d4a31666f06f32075b07c5fbf3/header.jpg?t=1796925846"
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507200/555f9ede78a6d300877df671ab8513e06c201d05/header.jpg?t=1796925497"
  }
 ];

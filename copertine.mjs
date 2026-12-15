@@ -11,7 +11,8 @@ const DIR = fileURLToPath(new URL(".", import.meta.url));
 const window = {};
 new Function("window", fs.readFileSync(DIR + "data.js", "utf8"))(window);
 const OUT = DIR + "immagini.js";
-if (fs.existsSync(OUT) && !process.argv.includes("--tutte")) new Function("window", fs.readFileSync(OUT, "utf8"))(window);
+const TUTTE = process.argv.includes("--tutte"); // rifà le ricerche ma tiene le copertine vecchie finché non trova le nuove
+if (fs.existsSync(OUT)) new Function("window", fs.readFileSync(OUT, "utf8"))(window);
 const IMG = window.IMG || {};
 try { new Function("window", fs.readFileSync(DIR + "puntate.js", "utf8"))(window); } catch {}
 const PUNTATE = window.PUNTATE || {}; // chi ha già la miniatura dell'ultima puntata non serve
@@ -84,7 +85,7 @@ const salva = () => fs.writeFileSync(OUT, `// Generato da copertine.mjs: link a 
 
 const mancanti = [];
 for (const i of window.DATA.items) {
-  if (IMG[i.id] || i.img || PUNTATE[i.id]) continue;
+  if ((IMG[i.id] && !TUTTE) || i.img || PUNTATE[i.id]) continue;
   try {
     const r = await trova(i);
     if (r) { IMG[i.id] = r; salva(); console.log(`OK   ${i.id} <- ${r.fonte}${r.uscita ? ` (uscita ${r.uscita})` : ""}`); }

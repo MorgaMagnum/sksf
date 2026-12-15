@@ -152,11 +152,12 @@
 <footer><a class="firma" href="https://morgantidesign.it" target="_blank" rel="noopener"><img src="https://morgantidesign.it/wp-content/uploads/2022/03/cropped-company-logo-maker-with-an-enigmatic-icon-913c-el1-9-3-32x32.png" alt="" width="20" height="20" loading="lazy">Created by Andrea Morganti Web Designer</a><br><small>Statistiche anonime con Umami, senza cookie</small></footer>
 <dialog id="dettaglio"></dialog>
 
-<script src="data.js?v=1797270556794"></script>
-<script src="immagini.js?v=1797270556794" onerror="window.IMG={}"></script>
-<script src="puntate.js?v=1797270556794" onerror="window.PUNTATE={}"></script>
-<script src="partite.js?v=1797270556794" onerror="window.PARTITE={}"></script>
-<script src="steam-nuovi.js?v=1797270556794" onerror="window.STEAM_NUOVI=[]"></script>
+<script src="data.js?v=1797362374205"></script>
+<script src="immagini.js?v=1797362374205" onerror="window.IMG={}"></script>
+<script src="puntate.js?v=1797362374205" onerror="window.PUNTATE={}"></script>
+<script src="partite.js?v=1797362374205" onerror="window.PARTITE={}"></script>
+<script src="steam-nuovi.js?v=1797362374205" onerror="window.STEAM_NUOVI=[]"></script>
+<script src="voti.js?v=1797362374205" onerror="window.VOTI={}"></script>
 <script>
 const TIPI = { gioco: "Giochi", romance: "Videogiochi romance", mistero: "Mistero e complotti", animazione: "Animazione e anime", serie: "Serie", cinema: "Film", video: "Mondo esplorato", talk: "Talk e stand-up", evento: "Eventi", sport: "Sport" };
 const MOOD = { trash: "Trash", scandalo: "Scandalo", nero: "Umorismo nero", impegnato: "Impegnato", leggero: "Leggero", cute: "Cute", adrenalina: "Adrenalina" };
@@ -290,6 +291,9 @@ const img = u => u ? `--img:url('${esc(u)}');` : "";
 const sfondo = (i, seed = i.id) => `${img(foto(i))}--g:${grad(i.tipo, seed)}`;
 const cov = (i, seed = i.id) => foto(i) ? "" : copertina(i.tipo, seed);
 const uscita = i => IMG[i.id]?.uscita || i.uscita || "";
+const uscito = i => !/^\d{4}-\d\d-\d\d$/.test(uscita(i)) || uscita(i) <= OGGI; // le voci in arrivo non escono a sorte
+const VOTI = window.VOTI || {};
+const esce = i => `<span class="s">${uscita(i) === OGGI ? "Esce oggi" : "Esce il " + dataIt(uscita(i))}</span>`;
 
 function tile(i, extra = "") {
   const p = PUNTATE[i.id]; // programmi YouTube: sotto il nome, l'ultimo video
@@ -325,7 +329,7 @@ function renderHero(i, spin = false) {
 }
 
 function decidi() {
-  const lista = filtra(D.items, stato);
+  const lista = filtra(D.items, stato).filter(uscito);
   stato.scelto = estrai(lista, D.storico, OGGI);
   if (!stato.scelto || matchMedia("(prefers-reduced-motion: reduce)").matches) return renderHero(stato.scelto);
   let giri = 0;
@@ -361,6 +365,15 @@ function renderRighe() {
   const nuove = lista.filter(i => i.nuovo).sort((a, b) => uscita(b).localeCompare(uscita(a)))
     .map(i => tile(i).replace(`<span class="s">${esc(i.durata)}</span>`, `<span class="s">${uscita(i) > OGGI ? "In arrivo" : "Uscito"} ${/^\d{4}-/.test(uscita(i)) ? dataIt(uscita(i)) : esc(uscita(i))}</span>`)).join("");
 
+  // classifica Rotten Tomatoes (voti.js), le prime 20 tra quelle che passano i filtri
+  const classifica = tipo => lista.filter(i => i.tipo === tipo && VOTI[i.id]).sort((a, b) => VOTI[b.id].rt - VOTI[a.id].rt).slice(0, 20)
+    .map((i, k) => tile(i, "top").replace('<span class="tipo">', `<span class="num">${k + 1}</span><span class="tipo">🍅 ${VOTI[i.id].rt}% · `)).join("");
+  // in arrivo: le più vicine all'uscita (ignorano numero di persone e mood)
+  const prossime = giochi => D.items.filter(i => (i.tipo === "gioco" || i.tipo === "romance") === giochi && !uscito(i))
+    .filter(i => !q || testo(i.titolo).includes(q)).sort((a, b) => uscita(a).localeCompare(uscita(b)));
+  const arrivoVisti = prossime(false).slice(0, 20).map(i => tile(i).replace(`<span class="s">${esc(i.durata)}</span>`, esce(i))).join("");
+  const arrivoGiochi = prossime(true).slice(0, 10).map(i => tile(i).replace(`<span class="s">${esc(i.durata)}</span>`, esce(i))).join("");
+
   // ultima puntata dei programmi YouTube (puntate.js), la più recente prima
   const puntate = lista.filter(i => PUNTATE[i.id]).sort((a, b) => PUNTATE[b.id].data.localeCompare(PUNTATE[a.id].data)).map(i => {
     const p = PUNTATE[i.id];
@@ -386,6 +399,11 @@ function renderRighe() {
         <span class="tipo">Uscito ${esc(g.data)}</span><span class="t ty-gioco">${esc(g.titolo)}</span>
         <span class="s">${esc(g.prezzo)} · ${esc(g.recensioni)}</span></a>`).join(""))
     + blocco("In arrivo da guardare insieme", "", eventi)
+    + blocco("Film e serie in arrivo", "i 20 più vicini all'uscita", arrivoVisti)
+    + blocco("Videogiochi in arrivo", "i 10 più vicini all'uscita", arrivoGiochi)
+    + blocco("Rotten Tomatoes: serie", "le 20 col voto della critica più alto", classifica("serie"))
+    + blocco("Rotten Tomatoes: film", "le 20 col voto della critica più alto", classifica("cinema"))
+    + blocco("Rotten Tomatoes: animazione", "le 20 col voto della critica più alto", classifica("animazione"))
     + blocco("Le vostre preferite", "", migliori)
     + Object.keys(TIPI).map(t => {
       const r = lista.filter(i => i.tipo === t);
@@ -406,7 +424,7 @@ function apri(id) {
     <div class="corpo">
       <div class="tags">${esc(TIPI[i.tipo])} · <span>${i.mood.map(m => MOOD[m]).join(", ")}</span></div>
       ${i.nota ? `<p>${esc(i.nota)}</p>` : ""}
-      <div class="tags">Dove: <span>${esc(i.dove)}</span><br>Durata: <span>${esc(i.durata)}</span><br>Persone: <span>${i.min}-${i.max}</span>${s ? `<br>Ultima volta: <span>${dataIt(s.data)} ${stelle(s.voto)}</span>` : ""}</div>
+      <div class="tags">Dove: <span>${esc(i.dove)}</span><br>Durata: <span>${esc(i.durata)}</span><br>Persone: <span>${i.min}-${i.max}</span>${VOTI[i.id] ? `<br>Rotten Tomatoes: <span>🍅 ${VOTI[i.id].rt}%</span>` : ""}${!uscito(i) ? `<br>Uscita: <span>${dataIt(uscita(i))}</span>` : ""}${s ? `<br>Ultima volta: <span>${dataIt(s.data)} ${stelle(s.voto)}</span>` : ""}</div>
       ${PARTITE[i.id]?.length ? `<div class="tags">Prossime partite:<br>${PARTITE[i.id].slice(0, 6).map(m => `<span>${quando(m.quando)}</span> · ${esc(m.nome)}`).join("<br>")}</div>` : ""}
       ${PUNTATE[i.id] ? `<div class="tags">Ultima puntata (${fa(PUNTATE[i.id].data)}): <a href="${esc(PUNTATE[i.id].url)}" target="_blank" rel="noopener" style="color:#fff">${esc(PUNTATE[i.id].titolo)}</a></div>` : ""}
       <div class="azioni"><button class="btn play" data-scegli="${esc(i.id)}">▶ Facciamo questa</button><button class="btn info" data-condividi="${esc(i.id)}">📤 Scelgo questo</button><a class="btn info" href="${cerca(i)}" target="_blank" rel="noopener">Dove si trova</a></div>
@@ -515,7 +533,7 @@ document.addEventListener("click", e => {
 // aperto da un link condiviso (sito#id): mostra subito quella proposta
 const condivisa = D.items.find(i => i.id === decodeURIComponent(location.hash.slice(1)));
 if (condivisa) { chiudiIntro(); stato.scelto = condivisa; renderHero(condivisa); apri(condivisa.id); }
-else renderHero(estrai(D.items, D.storico, OGGI));
+else renderHero(estrai(D.items.filter(uscito), D.storico, OGGI));
 renderRighe();
 
 // --- self-check: apri index.html?test e guarda la console ---
@@ -540,6 +558,7 @@ if (location.search.includes("test")) {
   ok(vicino("2026-12-08", "2026-12-13", 7) && vicino("2026-12-20", "2026-12-13", 7) && !vicino("2026-11-30", "2026-12-13", 7) && vicino("2026-11-30", "2026-12-13", 30) && !vicino("", "2026-12-13", 30), "novità nel periodo");
   ok(isoIt("3 dic 2026") === "2026-12-03" && isoIt("boh") === "", "data Steam in ISO");
   ok(document.getElementById("filtri").hidden && getComputedStyle(document.getElementById("filtri")).display === "none", "più filtri nascosto all'avvio");
+  ok(uscito({ id: "x", uscita: "2000-01-01" }) && !uscito({ id: "x", uscita: "2999-01-01" }) && uscito({ id: "x" }), "in arrivo esclusi dalla sorte");
   ok(new Set(D.items.map(i => i.id)).size === D.items.length, "id del catalogo unici");
   console.info("Self-check OK");
 }

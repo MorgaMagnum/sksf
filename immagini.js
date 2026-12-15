@@ -2101,5 +2101,149 @@ window.IMG = {
  "casa-surace": {
   "url": "https://i.ytimg.com/vi/tiDWB-a3-GM/hqdefault.jpg",
   "fonte": "YouTube: Le REGOLE DELL'OFFRIRE al SUD"
+ },
+ "sonic-pico-park": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/193353d185ee1af3d51068346d9d1a32e81e8ec5/header.jpg?t=1794470411",
+  "fonte": "Steam: SONIC PICO PARK",
+  "uscita": "2026-11-12"
+ },
+ "hela": {
+  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3161310/library_600x900.jpg",
+  "fonte": "Steam: Hela: of Mice & Magic",
+  "uscita": "2026-12-01"
+ },
+ "blind-descent": {
+  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1209970/library_600x900.jpg",
+  "fonte": "Steam: Blind Descent",
+  "uscita": "2026-12-02"
+ },
+ "hellcard-2": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3106270/c2945c9427189e09f8da3904125e7f70a0889649/header.jpg?t=1797058391",
+  "fonte": "Steam: HELLCARD II",
+  "uscita": "2027-01-21"
+ },
+ "frostrail": {
+  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3517740/library_600x900.jpg",
+  "fonte": "Steam: Frostrail",
+  "uscita": "2027-01-21"
+ },
+ "dark-heresy": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1797246959",
+  "fonte": "Steam: Warhammer 40,000: Dark Heresy",
+  "uscita": "2027-01-28"
+ },
+ "trine-6": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932260/dc0f3dfe24ec2e83b5cf40680c29bc5034798534/header.jpg?t=1796919215",
+  "fonte": "Steam: Trine 6: Together in Time",
+  "uscita": "2027-03-04"
+ },
+ "join-us": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401960/8d6f3ab1edcf0145fce796c7e329f86edb4730af/header.jpg?t=1794590505",
+  "fonte": "Steam: JOIN US",
+  "uscita": "2027-03-01"
+ },
+ "fable-2027": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Fable_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Fable (2027 video game)"
+ },
+ "metro-2039": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/09/Metro_2039_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Metro 2039"
+ },
+ "the-twin": {
+  "url": "https://i.ytimg.com/vi/OCdw-QVXUbU/hqdefault.jpg",
+  "fonte": "YouTube: The Twin | Official Trailer | Netflix"
+ },
+ "finalmente-da-soli": {
+  "url": "https://i.ytimg.com/vi/fSSVvXFVBSM/hqdefault.jpg",
+  "fonte": "YouTube: Finalmente soli"
+ },
+ "poser": {
+  "url": "https://i.ytimg.com/vi/AKnmFr9_ExA/hqdefault.jpg",
+  "fonte": "YouTube: Poser | Official Trailer | Netflix"
+ },
+ "baywatch-2027": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Baywatch_%282027_TV_series%29_logo.svg/960px-Baywatch_%282027_TV_series%29_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: Baywatch (2027 TV series)"
+ },
+ "hirayasumi": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Hirayasumi_vol._1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Hirayasumi"
+ },
+ "criminal-prime": {
+  "url": "https://i.ytimg.com/vi/tsmiEfeOg7g/hqdefault.jpg",
+  "fonte": "YouTube: Criminal - Trailer Ufficiale | Prime Video"
+ },
+ "spider-man-quartiere-2": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/a8/Your_Friendly_Neighborhood_Spider-Man_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Your Friendly Neighborhood Spider-Man"
+ },
+ "three-body-2": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/3_Body_Problem_title_card.png/960px-3_Body_Problem_title_card.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: 3 Body Problem (TV series)"
+ },
+ "everest-other-side": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/6/64/Everest%2C_The_Other_Side_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Everest: The Other Side"
+ },
+ "sakamoto-days-2": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/c/c8/Sakamoto_Days_manga_volume_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Sakamoto Days"
+ },
+ "blue-eye-samurai-2": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/93/Blue_Eye_Samurai_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Blue Eye Samurai"
+ },
+ "bloodaxe": {
+  "url": "https://i.ytimg.com/vi/I2jOaPqMZkg/hqdefault.jpg",
+  "fonte": "YouTube: Bloodaxe - Official Trailer | Prime Video"
+ },
+ "nemesi-netflix": {
+  "url": "https://i.ytimg.com/vi/wLVLvKpyGJE/hqdefault.jpg",
+  "fonte": "YouTube: Nemesi - Trailer Ufficiale"
+ },
+ "one-piece-wit": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/90/One_Piece%2C_Volume_61_Cover_%28Japanese%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: One Piece"
+ },
+ "era-glaciale-6": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/7/7c/Ice_Age_Boiling_Point_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Ice Age: Boiling Point"
+ },
+ "the-land": {
+  "url": "https://i.ytimg.com/vi/O_YDkZ3XIqM/hqdefault.jpg",
+  "fonte": "YouTube: The Land | Official Trailer | Disney+ UK"
+ },
+ "overcompensating-2": {
+  "url": "https://i.ytimg.com/vi/eQUgxvlnukc/hqdefault.jpg",
+  "fonte": "YouTube: Overcompensating Season 2: FIRST LOOK at Benito Skinner's and Co.'s Return to College"
+ },
+ "eta-innocenza": {
+  "url": "https://i.ytimg.com/vi/I3Mx8OSlNYM/hqdefault.jpg",
+  "fonte": "YouTube: L'ETÀ DELL'INNOCENZA - Trailer"
+ },
+ "star-wars-50": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/8/87/StarWarsMoviePoster1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Star Wars (film)"
+ },
+ "ballard-2": {
+  "url": "https://i.ytimg.com/vi/r-Dg3Y0RMLk/hqdefault.jpg",
+  "fonte": "YouTube: Ballard Season 2 First Look | Ballard | SEASON 2 | Prime Video Release"
+ },
+ "idaho-catching-killer": {
+  "url": "https://i.ytimg.com/vi/8E-pyuegRqw/hqdefault.jpg",
+  "fonte": "YouTube: One Night in Idaho: Catching a Killer - Official Trailer | Prime Video"
+ },
+ "raising-the-cannons": {
+  "url": "https://i.ytimg.com/vi/WR-wo2hHMig/hqdefault.jpg",
+  "fonte": "YouTube: Raising The Cannons | Official Trailer | Netflix"
+ },
+ "million-dollar-secret-mx": {
+  "url": "https://i.ytimg.com/vi/AEaZKkwd1jc/hqdefault.jpg",
+  "fonte": "YouTube: Secreto millonario | Tráiler oficial | Netflix"
+ },
+ "ts-reputation": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b3/Taylor_Swift%27s_Reputation_Stadium_tour.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Reputation Stadium Tour"
  }
 };

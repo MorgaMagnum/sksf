@@ -43,18 +43,18 @@ window.PUNTATE = {
  "hot-ones": {
   "canale": "UCPD_bxCRGpmmeQcbe2kpPaA",
   "nomeCanale": "First We Feast",
-  "titolo": "Sean Evans Ultimate Wing-Eating Tips",
-  "url": "https://www.youtube.com/watch?v=BPYqBI4X1SY",
-  "data": "2026-12-10",
-  "thumb": "https://i3.ytimg.com/vi/BPYqBI4X1SY/hqdefault.jpg"
+  "titolo": "Chloe Fineman | Hot Ones Game Night",
+  "url": "https://www.youtube.com/watch?v=G3YbgRbYrnw",
+  "data": "2026-12-14",
+  "thumb": "https://i4.ytimg.com/vi/G3YbgRbYrnw/hqdefault.jpg"
  },
  "why-files": {
   "canale": "UCIFk2uvCNcEmZ77g0ESKLcQ",
   "nomeCanale": "The Why Files",
-  "titolo": "After Files Live Stream! Mall World and the GATE Program",
-  "url": "https://www.youtube.com/watch?v=fq-kGlaVagQ",
-  "data": "2026-12-12",
-  "thumb": "https://i3.ytimg.com/vi/fq-kGlaVagQ/hqdefault.jpg"
+  "titolo": "The Basement: Ben van Kerkwyk | We Are Not the First Advanced Civilization on Earth",
+  "url": "https://www.youtube.com/watch?v=ews3L8Y6DwU",
+  "data": "2026-12-14",
+  "thumb": "https://i2.ytimg.com/vi/ews3L8Y6DwU/hqdefault.jpg"
  },
  "lemmino": {
   "canale": "UCRcgy6GzDeccI7dkbbBna3Q",
@@ -67,10 +67,10 @@ window.PUNTATE = {
  "mrballen": {
   "canale": "UCtPrkXdtCM5DACLufB9jbsA",
   "nomeCanale": "MrBallen",
-  "titolo": "He experienced his future before it happened",
-  "url": "https://www.youtube.com/watch?v=OIeAt9vqPSw",
-  "data": "2026-12-12",
-  "thumb": "https://i4.ytimg.com/vi/OIeAt9vqPSw/hqdefault.jpg"
+  "titolo": "Police were barred from room 107",
+  "url": "https://www.youtube.com/watch?v=EviUjkqk4js",
+  "data": "2026-12-14",
+  "thumb": "https://i2.ytimg.com/vi/EviUjkqk4js/hqdefault.jpg"
  },
  "nexpo": {
   "canale": "UCpFFItkfZz1qz5PpHpqzYBw",
@@ -91,10 +91,10 @@ window.PUNTATE = {
  "kill-tony": {
   "canale": "UCwzCMiicL-hBUzyjWiJaseg",
   "nomeCanale": "Kill Tony",
-  "titolo": "KT: Behind the Tape (Ep: 797 Joe Derosa + Heidi)",
-  "url": "https://www.youtube.com/watch?v=4JvaqhSSNmU",
-  "data": "2026-12-12",
-  "thumb": "https://i1.ytimg.com/vi/4JvaqhSSNmU/hqdefault.jpg"
+  "titolo": "KT #798 - RICK INGRAHAM + ORNY ADAMS",
+  "url": "https://www.youtube.com/watch?v=niQewPTY1xM",
+  "data": "2026-12-15",
+  "thumb": "https://i3.ytimg.com/vi/niQewPTY1xM/hqdefault.jpg"
  },
  "lundini": {
   "canale": "UCgmyZijl7MUwDu2WygA1Jdw",
@@ -115,10 +115,18 @@ window.PUNTATE = {
  "bsmt": {
   "canale": "UC0Ku9Mx_Q6MYrnrLpv5R-KA",
   "nomeCanale": "The BSMT by Gianluca Gazzoli",
-  "titolo": "Da icona degli anni '90 a una favela di LIMA !!! Raz Degan è passato dal BSMT",
-  "url": "https://www.youtube.com/watch?v=5JlDvXakmyQ",
-  "data": "2026-12-10",
-  "thumb": "https://i2.ytimg.com/vi/5JlDvXakmyQ/hqdefault.jpg"
+  "titolo": "Voleva MOLLARE tutto ora lo ascoltano MILIONI di persone! SAMURAI JAY passa dal BSMT",
+  "url": "https://www.youtube.com/watch?v=ZU8T5OrQgZM",
+  "data": "2026-12-14",
+  "thumb": "https://i3.ytimg.com/vi/ZU8T5OrQgZM/hqdefault.jpg"
+ },
+ "pulp-podcast": {
+  "canale": "UCY99TnBJ8xyat2lpeN_hcEA",
+  "nomeCanale": "Pulp Podcast",
+  "titolo": "Misteri Inspiegati con Massimo Polidoro | Pulp Podcast #76",
+  "url": "https://www.youtube.com/watch?v=7RklTF3vKZ0",
+  "data": "2026-12-14",
+  "thumb": "https://i4.ytimg.com/vi/7RklTF3vKZ0/hqdefault.jpg"
  },
  "cachemire": {
   "canale": "UCjFcu9AcbSw_0iLoXcb1y7Q",
@@ -131,10 +139,10 @@ window.PUNTATE = {
  "one-more-time": {
   "canale": "UCXuc_HVyuWFoWQa1zyyuqJw",
   "nomeCanale": "PODCAST ONE MORE TIME di Luca Casadei",
-  "titolo": "Mario Moschetta, superare la m*rte di un figlio - One More Time",
-  "url": "https://www.youtube.com/watch?v=Gf6KCwu6PTM",
-  "data": "2026-12-08",
-  "thumb": "https://i4.ytimg.com/vi/Gf6KCwu6PTM/hqdefault.jpg"
+  "titolo": "Piero Piazzi, amarsi per bastarsi - One More Time",
+  "url": "https://www.youtube.com/watch?v=5gBUsfZIgRQ",
+  "data": "2026-12-15",
+  "thumb": "https://i2.ytimg.com/vi/5gBUsfZIgRQ/hqdefault.jpg"
  },
  "mrbeast": {
   "canale": "UCX6OQ3DkcsbYNE6H8uQQuVA",
@@ -171,7 +179,7 @@ window.PUNTATE = {
  "yes-theory": {
   "canale": "UCvK4bOhULCpmLabd2pDMtnA",
   "nomeCanale": "Yes Theory",
-  "titolo": "Inside Africa's Most Secretive Dictatorship (no internet)",
+  "titolo": "Inside \"Africa's North Korea\" (no wifi, no phone data)",
   "url": "https://www.youtube.com/watch?v=uR9z5Ph3LRc",
   "data": "2026-12-13",
   "thumb": "https://i2.ytimg.com/vi/uR9z5Ph3LRc/hqdefault.jpg"
@@ -179,7 +187,7 @@ window.PUNTATE = {
  "drew-binsky": {
   "canale": "UC0Ize0RLIbGdH5x4wI45G-A",
   "nomeCanale": "Drew Binsky",
-  "titolo": "Entering France's Poorest Island (Réunion)",
+  "titolo": "Entering The Part of France Tourists Never See",
   "url": "https://www.youtube.com/watch?v=-ljW4dRUe0E",
   "data": "2026-12-12",
   "thumb": "https://i2.ytimg.com/vi/-ljW4dRUe0E/hqdefault.jpg"
@@ -211,26 +219,26 @@ window.PUNTATE = {
  "barbascura": {
   "canale": "UCH-y44M0pvwaZx2rTq0rJoQ",
   "nomeCanale": "Barbascura X",
-  "titolo": "Quello che NON volevi sapere sulle LONTRE - SCIENZA BRUTTA",
-  "url": "https://www.youtube.com/watch?v=J0w-SlR8V8M",
-  "data": "2026-09-28",
-  "thumb": "https://i3.ytimg.com/vi/J0w-SlR8V8M/hqdefault.jpg"
+  "titolo": "I tuoi inseparabili disgustosi amici - SCIENZA BRUTTA LIVE",
+  "url": "https://www.youtube.com/watch?v=CTCn4B-1Leg",
+  "data": "2026-12-14",
+  "thumb": "https://i4.ytimg.com/vi/CTCn4B-1Leg/hqdefault.jpg"
  },
  "nova-lectio": {
   "canale": "UCRCWJCFoZUvkkWzIqzfBy6g",
   "nomeCanale": "Nova Lectio",
-  "titolo": "Il Regno Unito è prigioniero della sua geografia. Ecco perché",
-  "url": "https://www.youtube.com/watch?v=7U_OV627jac",
-  "data": "2026-12-09",
-  "thumb": "https://i4.ytimg.com/vi/7U_OV627jac/hqdefault.jpg"
+  "titolo": "Perché l’Europa vuole leggere le nostre chat",
+  "url": "https://www.youtube.com/watch?v=ziT2dhyhldg",
+  "data": "2026-12-14",
+  "thumb": "https://i3.ytimg.com/vi/ziT2dhyhldg/hqdefault.jpg"
  },
  "elisa-true-crime": {
   "canale": "UCxH0MkY6v0sjZzmMgW9TSRQ",
   "nomeCanale": "Elisa True Crime",
-  "titolo": "IL KILLER OSSESSIONATO DA DEXTER : IL CASO MARK TWITCHELL",
-  "url": "https://www.youtube.com/watch?v=e8Zdr7MOlz4",
-  "data": "2026-12-07",
-  "thumb": "https://i2.ytimg.com/vi/e8Zdr7MOlz4/hqdefault.jpg"
+  "titolo": "\"TI UCCIDERÒ, LO GIURO SULLA MIA VITA\" - IL CASO RACHEL WADE.",
+  "url": "https://www.youtube.com/watch?v=A9BoHT2SQZU",
+  "data": "2026-12-14",
+  "thumb": "https://i2.ytimg.com/vi/A9BoHT2SQZU/hqdefault.jpg"
  },
  "veritasium": {
   "canale": "UCHnyfMqiRRG1u-2MsSQLbXA",
@@ -323,9 +331,9 @@ window.PUNTATE = {
  "power-slap": {
   "canale": "UCX5jqLi06mE3M3L_lAdj-eQ",
   "nomeCanale": "Power Slap",
-  "titolo": "ARABIC STREAM | Power Slap 28: SINGH vs PEREZ 👋",
-  "url": "https://www.youtube.com/watch?v=wWdqVx9tehg",
-  "data": "2026-12-03",
-  "thumb": "https://i4.ytimg.com/vi/wWdqVx9tehg/hqdefault.jpg"
+  "titolo": "YOU GOTTA DO WHAT YOU GOTTA DO | Power Slap 24: McCubbin vs Whitmire | FULL MATCH",
+  "url": "https://www.youtube.com/watch?v=mQbc_70Axn8",
+  "data": "2026-12-15",
+  "thumb": "https://i2.ytimg.com/vi/mQbc_70Axn8/hqdefault.jpg"
  }
 };

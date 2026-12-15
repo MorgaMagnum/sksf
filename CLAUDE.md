@@ -57,3 +57,7 @@ Le voci sport con `espn` (es. `"soccer/ita.1"`, `"basketball/nba"`) e `filtro` f
 
 ## Statistiche visite
 Umami Cloud (script in `<head>` di `index.html`, conta solo `morgamagnum.github.io`). Visitatori e attivi adesso si vedono su https://cloud.umami.is con l'account dell'utente. Il Website ID è pubblico; eventuali chiavi API non vanno mai nella repo.
+
+## In arrivo e classifica Rotten Tomatoes
+- Le voci con `uscita` futura non escono a sorte e compaiono nelle righe "Film e serie in arrivo" (le 20 più vicine) e "Videogiochi in arrivo" (le 10 più vicine). Quando escono tornano normali da sole.
+- `node voti.mjs` legge il voto Rotten Tomatoes dalla pagina Wikipedia inglese della voce (quella di `copertine.mjs`, o `cerca: "wiki:..."`) e scrive `voti.js` (non modificarlo a mano). Lancialo dopo `copertine.mjs`. `--tutte` rifà tutto, `--test` controlla il riconoscimento del voto.

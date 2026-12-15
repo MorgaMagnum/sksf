@@ -1,18 +1,6 @@
-// Generato da partite.mjs il 2026-12-13. Non modificare a mano.
+// Generato da partite.mjs il 2026-12-15. Non modificare a mano.
 window.PARTITE = {
  "serie-a": [
-  {
-   "nome": "Atalanta - Genoa",
-   "quando": "2026-12-14T17:30Z",
-   "dove": "New Balance Arena",
-   "tv": "Paramount+"
-  },
-  {
-   "nome": "Juventus - Monza",
-   "quando": "2026-12-14T19:45Z",
-   "dove": "Allianz Stadium",
-   "tv": "Paramount+"
-  },
   {
    "nome": "Frosinone - Lazio",
    "quando": "2026-12-18T17:30Z",
@@ -78,110 +66,80 @@ window.PARTITE = {
  "f1": [],
  "nba": [
   {
-   "nome": "Brooklyn Nets - Boston Celtics",
-   "quando": "2026-12-13T20:00Z",
-   "dove": "Barclays Center",
-   "tv": "DAZN (YES)"
+   "nome": "Cleveland Cavaliers - San Antonio Spurs",
+   "quando": "2026-12-16T01:00Z",
+   "dove": "Rocket Arena",
+   "tv": "NBC"
   },
   {
-   "nome": "Oklahoma City Thunder - Toronto Raptors",
-   "quando": "2026-12-13T20:30Z",
-   "dove": "Paycom Center",
-   "tv": "KSBI, Thunder App"
+   "nome": "Portland Trail Blazers - Denver Nuggets",
+   "quando": "2026-12-16T04:00Z",
+   "dove": "Moda Center",
+   "tv": "NBC"
   },
   {
-   "nome": "Indiana Pacers - Detroit Pistons",
-   "quando": "2026-12-13T22:00Z",
+   "nome": "Boston Celtics - Washington Wizards",
+   "quando": "2026-12-17T00:00Z",
+   "dove": "TD Garden",
+   "tv": "ESPN, MNMT"
+  },
+  {
+   "nome": "Charlotte Hornets - LA Clippers",
+   "quando": "2026-12-17T00:00Z",
+   "dove": "Spectrum Center",
+   "tv": "ClipperVision"
+  },
+  {
+   "nome": "Detroit Pistons - Phoenix Suns",
+   "quando": "2026-12-17T00:00Z",
+   "dove": "Little Caesars Arena",
+   "tv": "Suns Live, Arizona's Family 3TV"
+  },
+  {
+   "nome": "Indiana Pacers - Golden State Warriors",
+   "quando": "2026-12-17T00:00Z",
    "dove": "Gainbridge Fieldhouse",
    "tv": "DAZN IND"
   },
   {
-   "nome": "Chicago Bulls - Houston Rockets",
-   "quando": "2026-12-13T23:00Z",
-   "dove": "United Center",
-   "tv": ""
-  },
-  {
-   "nome": "San Antonio Spurs - LA Clippers",
-   "quando": "2026-12-14T00:00Z",
-   "dove": "Frost Bank Center",
-   "tv": "DAZN SAS, ClipperVision"
-  },
-  {
-   "nome": "Sacramento Kings - New Orleans Pelicans",
-   "quando": "2026-12-14T02:00Z",
-   "dove": "Golden 1 Center",
-   "tv": "GCSEN, Pelicans.com"
-  },
-  {
-   "nome": "Charlotte Hornets - Toronto Raptors",
-   "quando": "2026-12-15T00:00Z",
-   "dove": "Spectrum Center",
-   "tv": ""
-  },
-  {
-   "nome": "Detroit Pistons - Brooklyn Nets",
-   "quando": "2026-12-15T00:00Z",
-   "dove": "Little Caesars Arena",
-   "tv": "DAZN (YES)"
-  },
-  {
-   "nome": "Orlando Magic - Philadelphia 76ers",
-   "quando": "2026-12-15T00:00Z",
+   "nome": "Orlando Magic - Cleveland Cavaliers",
+   "quando": "2026-12-17T00:00Z",
    "dove": "Kia Center",
-   "tv": "NBCSN"
+   "tv": "DAZN CLE"
   },
   {
-   "nome": "Boston Celtics - Washington Wizards",
-   "quando": "2026-12-15T00:30Z",
-   "dove": "TD Garden",
-   "tv": "MNMT"
+   "nome": "Brooklyn Nets - Dallas Mavericks",
+   "quando": "2026-12-17T00:30Z",
+   "dove": "Barclays Center",
+   "tv": "DAZN (YES), KFAA-TV, MavsTV"
   },
   {
-   "nome": "Chicago Bulls - Miami Heat",
-   "quando": "2026-12-15T01:00Z",
+   "nome": "Toronto Raptors - San Antonio Spurs",
+   "quando": "2026-12-17T00:30Z",
+   "dove": "Scotiabank Arena",
+   "tv": "DAZN SAS"
+  },
+  {
+   "nome": "Chicago Bulls - Utah Jazz",
+   "quando": "2026-12-17T01:00Z",
    "dove": "United Center",
+   "tv": "KJZZ-TV, Jazz+"
+  },
+  {
+   "nome": "Memphis Grizzlies - Miami Heat",
+   "quando": "2026-12-17T01:00Z",
+   "dove": "FedExForum",
    "tv": ""
   },
   {
-   "nome": "Dallas Mavericks - Milwaukee Bucks",
-   "quando": "2026-12-15T01:00Z",
-   "dove": "American Airlines Center",
-   "tv": "KFAA-TV, MavsTV, MyMi, Bucks App"
+   "nome": "New Orleans Pelicans - New York Knicks",
+   "quando": "2026-12-17T01:00Z",
+   "dove": "Smoothie King Center",
+   "tv": "GCSEN, Pelicans.com"
   }
  ],
  "ufc": [],
  "nfl": [
-  {
-   "nome": "Las Vegas Raiders - Los Angeles Chargers",
-   "quando": "2026-12-13T21:05Z",
-   "dove": "Allegiant Stadium",
-   "tv": "CBS"
-  },
-  {
-   "nome": "San Francisco 49ers - Los Angeles Rams",
-   "quando": "2026-12-13T21:25Z",
-   "dove": "Levi's Stadium",
-   "tv": "Fox"
-  },
-  {
-   "nome": "Seattle Seahawks - New York Giants",
-   "quando": "2026-12-13T21:25Z",
-   "dove": "Lumen Field",
-   "tv": "Fox"
-  },
-  {
-   "nome": "Green Bay Packers - Buffalo Bills",
-   "quando": "2026-12-14T01:20Z",
-   "dove": "Lambeau Field",
-   "tv": "NBC"
-  },
-  {
-   "nome": "Jacksonville Jaguars - Pittsburgh Steelers",
-   "quando": "2026-12-15T01:15Z",
-   "dove": "EverBank Stadium",
-   "tv": "ESPN"
-  },
   {
    "nome": "Los Angeles Chargers - San Francisco 49ers",
    "quando": "2026-12-18T01:15Z",
@@ -223,23 +181,41 @@ window.PARTITE = {
    "quando": "2026-12-20T18:00Z",
    "dove": "Acrisure Stadium",
    "tv": "CBS"
+  },
+  {
+   "nome": "Tampa Bay Buccaneers - New Orleans Saints",
+   "quando": "2026-12-20T18:00Z",
+   "dove": "Raymond James Stadium",
+   "tv": "Fox"
+  },
+  {
+   "nome": "Washington Commanders - Atlanta Falcons",
+   "quando": "2026-12-20T18:00Z",
+   "dove": "Northwest Stadium",
+   "tv": "Fox"
+  },
+  {
+   "nome": "Carolina Panthers - Cincinnati Bengals",
+   "quando": "2026-12-20T18:00Z",
+   "dove": "Bank of America Stadium",
+   "tv": "Fox"
+  },
+  {
+   "nome": "Houston Texans - Jacksonville Jaguars",
+   "quando": "2026-12-20T18:00Z",
+   "dove": "Reliant Stadium",
+   "tv": "CBS"
+  },
+  {
+   "nome": "Arizona Cardinals - New York Jets",
+   "quando": "2026-12-20T21:05Z",
+   "dove": "State Farm Stadium",
+   "tv": "Fox"
   }
  ],
  "derby-milano": [],
  "clasico": [],
  "liga-portugal": [
-  {
-   "nome": "FC Porto - Estrela",
-   "quando": "2026-12-13T20:30Z",
-   "dove": "Estádio do Dragão",
-   "tv": ""
-  },
-  {
-   "nome": "Benfica - Braga",
-   "quando": "2026-12-14T20:15Z",
-   "dove": "Estádio da Luz",
-   "tv": ""
-  },
   {
    "nome": "Alverca - Gil Vicente",
    "quando": "2026-12-19T18:00Z",
@@ -299,15 +275,21 @@ window.PARTITE = {
    "quando": "2026-12-27T15:30Z",
    "dove": "Estádio de São Miguel",
    "tv": ""
+  },
+  {
+   "nome": "Maritimo - Braga",
+   "quando": "2026-12-28T18:00Z",
+   "dove": "Estádio do Marítimo",
+   "tv": ""
+  },
+  {
+   "nome": "Gil Vicente - Arouca",
+   "quando": "2026-12-28T18:45Z",
+   "dove": "Estádio Cidade de Barcelos",
+   "tv": ""
   }
  ],
  "premier": [
-  {
-   "nome": "Hull City - Tottenham Hotspur",
-   "quando": "2026-12-14T20:00Z",
-   "dove": "The MKM Stadium",
-   "tv": "USA Net, Universo"
-  },
   {
    "nome": "Brentford - Newcastle United",
    "quando": "2026-12-19T12:30Z",
@@ -372,6 +354,12 @@ window.PARTITE = {
    "nome": "Aston Villa - Leeds United",
    "quando": "2026-12-26T12:30Z",
    "dove": "Villa Park",
+   "tv": ""
+  },
+  {
+   "nome": "Everton - Sunderland",
+   "quando": "2026-12-26T15:00Z",
+   "dove": "Hill Dickinson Stadium",
    "tv": ""
   }
  ]
