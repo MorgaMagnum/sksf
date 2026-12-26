@@ -133,11 +133,6 @@ window.IMG = {
   "fonte": "Steam: Subnautica 2",
   "uscita": "2026-05-14"
  },
- "kitman": {
-  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5126240/8eb22699cc533559707bfe1a8a66e84a028d4176/header.jpg?t=1791787762",
-  "fonte": "Steam: Kitman Demo",
-  "uscita": "2026-10-08"
- },
  "how-to-fish": {
   "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
   "fonte": "Steam: How to Fish",
@@ -2154,10 +2149,6 @@ window.IMG = {
   "url": "https://i.ytimg.com/vi/OCdw-QVXUbU/hqdefault.jpg",
   "fonte": "YouTube: The Twin | Official Trailer | Netflix"
  },
- "finalmente-da-soli": {
-  "url": "https://i.ytimg.com/vi/fSSVvXFVBSM/hqdefault.jpg",
-  "fonte": "YouTube: Finalmente soli"
- },
  "poser": {
   "url": "https://i.ytimg.com/vi/AKnmFr9_ExA/hqdefault.jpg",
   "fonte": "YouTube: Poser | Official Trailer | Netflix"
@@ -2245,5 +2236,119 @@ window.IMG = {
  "ts-reputation": {
   "url": "https://upload.wikimedia.org/wikipedia/en/b/b3/Taylor_Swift%27s_Reputation_Stadium_tour.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "fonte": "Wikipedia en: Reputation Stadium Tour"
+ },
+ "kitman": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4186890/e29e8a904dd34f4c31215a2b3b2f207c55df054c/header.jpg?t=1791787689",
+  "fonte": "Steam: Kitman",
+  "uscita": "Q1 2027"
+ },
+ "clowntown": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3680200/b2741c67f2d843180a0f5008025a04f64addad97/header.jpg?t=1797841112",
+  "fonte": "Steam: Clowntown",
+  "uscita": "2027-01-18"
+ },
+ "what-the-boom": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283140/55cdc4d7291a0873c4bb71fe4b6bc1871bb7be02/header.jpg?t=1798106528",
+  "fonte": "Steam: WHAT THE BOOM AM I?",
+  "uscita": "2026-12-28"
+ },
+ "passengers-buckle-up": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604610/14b7375fa834789ce4dd65fcffc27264b78c251c/header.jpg?t=1798052550",
+  "fonte": "Steam: ALL PASSENGERS BUCKLE UP",
+  "uscita": "2027-01-12"
+ },
+ "putt-party": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827480/a92c897c54562a98597e485beb30fd6b0c667978/header.jpg?t=1797918952",
+  "fonte": "Steam: Putt Party",
+  "uscita": "2026-12-30"
+ },
+ "can-we-cook": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586390/b82ee59b40c76418eb1a3f2f1569acd87976daff/header.jpg?t=1797850242",
+  "fonte": "Steam: Can We Cook?",
+  "uscita": "2027-01-07"
+ },
+ "too-hot-italia-2": {
+  "url": "https://i.ytimg.com/vi/49eRJR5bCfc/hqdefault.jpg",
+  "fonte": "YouTube: Too Hot to Handle: Italia - Stagione 2 | Annuncio Ufficiale | Netflix"
+ },
+ "werwulf": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Werwulf"
+ },
+ "vietato-minorati": {
+  "url": "https://i.ytimg.com/vi/VrLgoVX_6yM/hqdefault.jpg",
+  "fonte": "YouTube: VIETATO AI MINORATI | Trailer ufficiale"
+ },
+ "dads-house": {
+  "url": "https://i.ytimg.com/vi/WEFmvuKflno/hqdefault.jpg",
+  "fonte": "YouTube: Dad’s House | Official Trailer | Netflix"
+ },
+ "the-take": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/2/20/The_Take_2027_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: The Take (2027 film)"
+ },
+ "soliti-idioti-involuzione": {
+  "url": "https://i.ytimg.com/vi/sYn9YTD2OpI/hqdefault.jpg",
+  "fonte": "YouTube: I Soliti Idioti - L'involuzione della specie - Teaser trailer"
+ },
+ "squid-game-sfida-vip": {
+  "url": "https://i.ytimg.com/vi/bvot9tY1zo8/hqdefault.jpg",
+  "fonte": "YouTube: The VIPs Have Entered Squid Game: The VIP Challenge | Netflix"
+ },
+ "magari-unaltra-volta": {
+  "url": "https://i.ytimg.com/vi/LFUOFmM9tss/hqdefault.jpg",
+  "fonte": "YouTube: MAGARI UN'ALTRA VOLTA (2027) | Le prime immagini dal set del nuovo film di Aldo, Giovanni e Giacomo"
+ },
+ "musk-gibney": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/c/c5/Musk_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Musk (film)"
+ },
+ "invincible-5": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Invincible_Season_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Invincible season 4"
+ },
+ "knight-seven-kingdoms-2": {
+  "url": "https://i.ytimg.com/vi/FO7n-DOtRaQ/hqdefault.jpg",
+  "fonte": "YouTube: A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max"
+ },
+ "vought-rising": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Vought_Rising.jpg/960px-Vought_Rising.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: Vought Rising"
+ },
+ "gatto-pixar": {
+  "url": "https://i.ytimg.com/vi/2q2pFtwhnE4/hqdefault.jpg",
+  "fonte": "YouTube: Gatto | Trailer Ufficiale | Dal 4 Marzo al Cinema"
+ },
+ "cambogia-lundini": {
+  "url": "https://i.ytimg.com/vi/516fyoMNgoY/hqdefault.jpg",
+  "fonte": "YouTube: CAMBOGIA (2027) | La prima clip del film d'esordio di Valerio Lundini"
+ },
+ "sonic-4": {
+  "url": "https://i.ytimg.com/vi/lbnbHkpQRPw/hqdefault.jpg",
+  "fonte": "YouTube: Sonic the Hedgehog 4 | Official Trailer (2027 movie)"
+ },
+ "godzilla-kong-supernova": {
+  "url": "https://i.ytimg.com/vi/8IcuvwCof4o/hqdefault.jpg",
+  "fonte": "YouTube: Godzilla e Kong -  Supernova | Teaser Trailer Ufficiale"
+ },
+ "karen-read": {
+  "url": "https://i.ytimg.com/vi/cya18nTNMzI/hqdefault.jpg",
+  "fonte": "YouTube: The Trials of Karen Read | Official Trailer | Netflix"
+ },
+ "beast-games": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Beast_Games_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Beast Games"
+ },
+ "harry-potter-serie": {
+  "url": "https://i.ytimg.com/vi/5wUzpKCAD6k/hqdefault.jpg",
+  "fonte": "YouTube: Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max"
+ },
+ "revenge-llorona": {
+  "url": "https://i.ytimg.com/vi/muMJcpJBmyc/hqdefault.jpg",
+  "fonte": "YouTube: The Revenge of La Llorona - First Trailer (2026) | The Conjuring Universe"
+ },
+ "finalmente-da-soli": {
+  "url": "https://i.ytimg.com/vi/s0oo3kVWmHk/hqdefault.jpg",
+  "fonte": "YouTube: Enfim Sós | Trailer oficial | Netflix Brasil"
  }
 };

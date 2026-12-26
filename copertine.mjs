@@ -32,7 +32,8 @@ async function json(u, tentativi = 4) {
 
 async function steam(titolo) {
   const r = await json(`https://store.steampowered.com/api/storesearch/?term=${encodeURIComponent(titolo)}&cc=IT&l=italian`);
-  const g = (r.items || []).find(x => simile(x.name, titolo));
+  const trovati = (r.items || []).filter(x => simile(x.name, titolo));
+  const g = trovati.find(x => norm(x.name) === norm(titolo)) || trovati[0]; // il nome esatto batte "X Demo"
   if (!g) return null;
   const base = `https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${g.id}/`;
   const alta = (await fetch(base + "library_600x900.jpg", { method: "HEAD" })).ok;
@@ -74,6 +75,7 @@ async function youtube(i) {
 }
 
 async function trova(i) {
+  if (i.ytq === false) return null; // ancora nessun trailer né pagina: resta la copertina generata
   let t = i.cerca || i.titolo;
   if (i.cerca === false || i.ytq) return youtube(i); // le fonti testuali sbagliavano: solo trailer
   if (t.startsWith("wiki:")) { t = t.slice(5); return (await wiki(t, "", "en")) || (await wiki(t, "", "it")) || youtube(i); }

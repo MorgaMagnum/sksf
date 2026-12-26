@@ -827,5 +827,25 @@ window.VOTI = {
  "divin-codino": {
   "rt": 75,
   "fonte": "Wikipedia en: Baggio: The Divine Ponytail"
+ },
+ "werwulf": {
+  "rt": 78,
+  "fonte": "Wikipedia en: Werwulf"
+ },
+ "squid-game-sfida-vip": {
+  "rt": 45,
+  "fonte": "Wikipedia en: Squid Game: The Challenge"
+ },
+ "musk-gibney": {
+  "rt": 95,
+  "fonte": "Wikipedia en: Musk (film)"
+ },
+ "invincible-5": {
+  "rt": 98,
+  "fonte": "Wikipedia en: Invincible (TV series)"
+ },
+ "knight-seven-kingdoms-2": {
+  "rt": 94,
+  "fonte": "Wikipedia en: A Knight of the Seven Kingdoms (TV series)"
  }
 };
