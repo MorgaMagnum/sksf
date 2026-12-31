@@ -847,5 +847,25 @@ window.VOTI = {
  "knight-seven-kingdoms-2": {
   "rt": 94,
   "fonte": "Wikipedia en: A Knight of the Seven Kingdoms (TV series)"
+ },
+ "the-pitt-3": {
+  "rt": 94,
+  "fonte": "Wikipedia en: The Pitt"
+ },
+ "free-bert-2": {
+  "rt": 68,
+  "fonte": "Wikipedia en: Free Bert"
+ },
+ "ink-boyle": {
+  "rt": 74,
+  "fonte": "Wikipedia en: Ink (2027 film)"
+ },
+ "harry-potter-serie": {
+  "rt": 75,
+  "fonte": "Wikipedia en: Harry Potter (TV series)"
+ },
+ "baywatch-2027": {
+  "rt": 57,
+  "fonte": "Wikipedia en: Baywatch (2027 TV series)"
  }
 };

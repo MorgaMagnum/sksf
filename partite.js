@@ -1,4 +1,4 @@
-// Generato da partite.mjs il 2026-12-24. Non modificare a mano.
+// Generato da partite.mjs il 2026-12-31. Non modificare a mano.
 window.PARTITE = {
  "serie-a": [
   {
@@ -35,7 +35,7 @@ window.PARTITE = {
    "nome": "Internazionale - Sassuolo",
    "quando": "2027-01-03T11:30Z",
    "dove": "San Siro",
-   "tv": "Paramount+"
+   "tv": "CBSSN, Paramount+"
   },
   {
    "nome": "Como - Lecce",
@@ -47,7 +47,7 @@ window.PARTITE = {
    "nome": "Udinese - Atalanta",
    "quando": "2027-01-03T14:00Z",
    "dove": "Stadio Friuli",
-   "tv": "Paramount+"
+   "tv": "CBSSN, Paramount+"
   },
   {
    "nome": "Parma - Napoli",
@@ -78,198 +78,156 @@ window.PARTITE = {
  "f1": [],
  "nba": [
   {
-   "nome": "New York Knicks - San Antonio Spurs",
-   "quando": "2026-12-25T17:00Z",
-   "dove": "Madison Square Garden",
-   "tv": "ABC, ESPN"
+   "nome": "Charlotte Hornets - San Antonio Spurs",
+   "quando": "2026-12-31T18:00Z",
+   "dove": "Spectrum Center",
+   "tv": "NBA TV, DAZN SAS"
   },
   {
-   "nome": "Boston Celtics - Miami Heat",
-   "quando": "2026-12-25T19:30Z",
-   "dove": "TD Garden",
-   "tv": "ABC, ESPN"
-  },
-  {
-   "nome": "Los Angeles Lakers - Philadelphia 76ers",
-   "quando": "2026-12-25T22:00Z",
-   "dove": "crypto.com Arena",
-   "tv": "ABC, ESPN"
-  },
-  {
-   "nome": "Minnesota Timberwolves - Oklahoma City Thunder",
-   "quando": "2026-12-26T01:00Z",
-   "dove": "Target Center",
-   "tv": "ABC, ESPN"
-  },
-  {
-   "nome": "Golden State Warriors - Denver Nuggets",
-   "quando": "2026-12-26T03:30Z",
-   "dove": "Chase Center",
-   "tv": "ABC, ESPN"
-  },
-  {
-   "nome": "Washington Wizards - Portland Trail Blazers",
-   "quando": "2026-12-26T18:00Z",
-   "dove": "Capital One Arena",
-   "tv": "NBA League Pass, KUNP 16, BlazerVision, MNMT"
-  },
-  {
-   "nome": "Atlanta Hawks - Charlotte Hornets",
-   "quando": "2026-12-26T20:30Z",
+   "nome": "Atlanta Hawks - Milwaukee Bucks",
+   "quando": "2026-12-31T20:00Z",
    "dove": "State Farm Arena",
+   "tv": "NBA League Pass, MyMi, Bucks App"
+  },
+  {
+   "nome": "Cleveland Cavaliers - LA Clippers",
+   "quando": "2026-12-31T20:00Z",
+   "dove": "Rocket Arena",
+   "tv": "NBA League Pass, ClipperVision, DAZN CLE"
+  },
+  {
+   "nome": "Indiana Pacers - Orlando Magic",
+   "quando": "2026-12-31T20:00Z",
+   "dove": "Gainbridge Fieldhouse",
    "tv": "NBA League Pass"
   },
   {
-   "nome": "Utah Jazz - Indiana Pacers",
-   "quando": "2026-12-26T22:00Z",
-   "dove": "Delta Center",
-   "tv": "NBA League Pass, DAZN IND, KJZZ-TV, Jazz+"
+   "nome": "Minnesota Timberwolves - Denver Nuggets",
+   "quando": "2026-12-31T21:00Z",
+   "dove": "Target Center",
+   "tv": "Prime Video"
   },
   {
-   "nome": "Brooklyn Nets - New Orleans Pelicans",
-   "quando": "2026-12-26T23:00Z",
-   "dove": "Barclays Center",
-   "tv": "NBA League Pass, GCSEN, Pelicans.com, DAZN (YES)"
+   "nome": "Sacramento Kings - Brooklyn Nets",
+   "quando": "2026-12-31T23:00Z",
+   "dove": "Golden 1 Center",
+   "tv": "NBA League Pass, DAZN (YES)"
   },
   {
-   "nome": "Orlando Magic - Toronto Raptors",
-   "quando": "2026-12-27T00:00Z",
-   "dove": "Kia Center",
-   "tv": "NBA League Pass"
+   "nome": "New Orleans Pelicans - Los Angeles Lakers",
+   "quando": "2027-01-01T01:00Z",
+   "dove": "Smoothie King Center",
+   "tv": "NBA League Pass, Spectrum Sports Net, Spectrum Sports Net +, GCSEN, Pelicans.com"
   },
   {
-   "nome": "Chicago Bulls - Detroit Pistons",
-   "quando": "2026-12-27T01:00Z",
-   "dove": "United Center",
-   "tv": "NBA League Pass"
+   "nome": "Oklahoma City Thunder - Miami Heat",
+   "quando": "2027-01-01T01:00Z",
+   "dove": "Paycom Center",
+   "tv": "NBA League Pass, KSBI, Thunder App"
   },
   {
-   "nome": "Dallas Mavericks - Phoenix Suns",
-   "quando": "2026-12-27T01:00Z",
-   "dove": "American Airlines Center",
-   "tv": "NBA TV, KFAA-TV, MavsTV, Suns Live, Arizona's Family CBS5"
+   "nome": "Phoenix Suns - New York Knicks",
+   "quando": "2027-01-01T02:00Z",
+   "dove": "Mortgage Matchup Center",
+   "tv": "NBA TV, Arizona's Family 3TV, Suns Live"
+  },
+  {
+   "nome": "Washington Wizards - San Antonio Spurs",
+   "quando": "2027-01-01T22:00Z",
+   "dove": "Capital One Arena",
+   "tv": "NBA TV, DAZN SAS, MNMT"
+  },
+  {
+   "nome": "Detroit Pistons - Orlando Magic",
+   "quando": "2027-01-02T00:30Z",
+   "dove": "Little Caesars Arena",
+   "tv": ""
+  },
+  {
+   "nome": "Toronto Raptors - LA Clippers",
+   "quando": "2027-01-02T00:30Z",
+   "dove": "Scotiabank Arena",
+   "tv": "NBA League Pass, ClipperVision"
   }
  ],
  "ufc": [],
  "nfl": [
   {
-   "nome": "Philadelphia Eagles - Houston Texans",
-   "quando": "2026-12-25T01:15Z",
-   "dove": "Lincoln Financial Field",
+   "nome": "Cincinnati Bengals - Baltimore Ravens",
+   "quando": "2027-01-01T01:15Z",
+   "dove": "Paycor Stadium",
    "tv": "Prime Video"
   },
   {
-   "nome": "Chicago Bears - Green Bay Packers",
-   "quando": "2026-12-25T18:00Z",
-   "dove": "Soldier Field",
-   "tv": "Netflix"
+   "nome": "Jacksonville Jaguars - Washington Commanders",
+   "quando": "2027-01-02T21:30Z",
+   "dove": "EverBank Stadium",
+   "tv": "NBC"
   },
   {
-   "nome": "Denver Broncos - Buffalo Bills",
-   "quando": "2026-12-25T21:30Z",
-   "dove": "Empower Field at Mile High",
-   "tv": "Netflix"
+   "nome": "Los Angeles Chargers - Kansas City Chiefs",
+   "quando": "2027-01-03T01:00Z",
+   "dove": "SoFi Stadium",
+   "tv": "Peacock"
   },
   {
-   "nome": "Seattle Seahawks - Los Angeles Rams",
-   "quando": "2026-12-26T01:15Z",
-   "dove": "Lumen Field",
+   "nome": "Atlanta Falcons - New Orleans Saints",
+   "quando": "2027-01-03T18:00Z",
+   "dove": "Mercedes-Benz Stadium",
    "tv": "Fox"
   },
   {
-   "nome": "Indianapolis Colts - Cincinnati Bengals",
-   "quando": "2026-12-26T21:30Z",
-   "dove": "Lucas Oil Stadium",
-   "tv": "NFL Net"
+   "nome": "Cleveland Browns - Indianapolis Colts",
+   "quando": "2027-01-03T18:00Z",
+   "dove": "Huntington Bank Field",
+   "tv": "Fox"
   },
   {
-   "nome": "Minnesota Vikings - Washington Commanders",
-   "quando": "2026-12-27T01:00Z",
-   "dove": "U.S. Bank Stadium",
-   "tv": "NFL Net"
+   "nome": "Dallas Cowboys - New York Giants",
+   "quando": "2027-01-03T18:00Z",
+   "dove": "AT&T Stadium",
+   "tv": "Fox"
   },
   {
-   "nome": "Atlanta Falcons - Tampa Bay Buccaneers",
-   "quando": "2026-12-27T18:00Z",
-   "dove": "Mercedes-Benz Stadium",
+   "nome": "Tennessee Titans - Pittsburgh Steelers",
+   "quando": "2027-01-03T18:00Z",
+   "dove": "Nissan Stadium",
    "tv": "CBS"
   },
   {
-   "nome": "Miami Dolphins - Los Angeles Chargers",
-   "quando": "2026-12-27T18:00Z",
+   "nome": "Miami Dolphins - Buffalo Bills",
+   "quando": "2027-01-03T18:00Z",
    "dove": "Hard Rock Stadium",
-   "tv": "Fox"
+   "tv": "CBS"
   },
   {
-   "nome": "New Orleans Saints - Arizona Cardinals",
-   "quando": "2026-12-27T18:00Z",
-   "dove": "Caesars Superdome",
-   "tv": "Fox"
-  },
-  {
-   "nome": "New York Jets - New England Patriots",
-   "quando": "2026-12-27T18:00Z",
+   "nome": "New York Jets - Minnesota Vikings",
+   "quando": "2027-01-03T18:00Z",
    "dove": "MetLife Stadium",
    "tv": "CBS"
   },
   {
-   "nome": "Pittsburgh Steelers - Carolina Panthers",
-   "quando": "2026-12-27T18:00Z",
-   "dove": "Acrisure Stadium",
+   "nome": "Tampa Bay Buccaneers - Los Angeles Rams",
+   "quando": "2027-01-03T18:00Z",
+   "dove": "Raymond James Stadium",
    "tv": "Fox"
   },
   {
-   "nome": "Baltimore Ravens - Cleveland Browns",
-   "quando": "2026-12-27T18:00Z",
-   "dove": "M&T Bank Stadium",
+   "nome": "Carolina Panthers - Seattle Seahawks",
+   "quando": "2027-01-03T18:00Z",
+   "dove": "Bank of America Stadium",
+   "tv": "CBS"
+  },
+  {
+   "nome": "Arizona Cardinals - Las Vegas Raiders",
+   "quando": "2027-01-03T21:05Z",
+   "dove": "State Farm Stadium",
    "tv": "CBS"
   }
  ],
  "derby-milano": [],
  "clasico": [],
  "liga-portugal": [
-  {
-   "nome": "Santa Clara - Estrela",
-   "quando": "2026-12-27T15:30Z",
-   "dove": "Estádio de São Miguel",
-   "tv": ""
-  },
-  {
-   "nome": "Maritimo - Braga",
-   "quando": "2026-12-28T18:00Z",
-   "dove": "Estádio do Marítimo",
-   "tv": ""
-  },
-  {
-   "nome": "Gil Vicente - Arouca",
-   "quando": "2026-12-28T18:45Z",
-   "dove": "Estádio Cidade de Barcelos",
-   "tv": ""
-  },
-  {
-   "nome": "FC Porto - C.D. Nacional",
-   "quando": "2026-12-28T20:45Z",
-   "dove": "Estádio do Dragão",
-   "tv": ""
-  },
-  {
-   "nome": "Casa Pia - FC Famalicao",
-   "quando": "2026-12-29T18:45Z",
-   "dove": "Estádio Municipal de Rio Maior",
-   "tv": ""
-  },
-  {
-   "nome": "Benfica - Sporting CP",
-   "quando": "2026-12-29T20:45Z",
-   "dove": "Estádio da Luz",
-   "tv": ""
-  },
-  {
-   "nome": "Estoril - Alverca",
-   "quando": "2026-12-30T20:15Z",
-   "dove": "Estádio António Coimbra da Mota",
-   "tv": ""
-  },
   {
    "nome": "Sporting CP - Santa Clara",
    "quando": "2027-01-02T20:30Z",
@@ -293,80 +251,128 @@ window.PARTITE = {
    "quando": "2027-01-04T20:15Z",
    "dove": "Estádio António Coimbra da Mota",
    "tv": ""
+  },
+  {
+   "nome": "Alverca - Maritimo",
+   "quando": "2027-01-10T15:30Z",
+   "dove": "Complexo Desportivo FC Alverca",
+   "tv": ""
+  },
+  {
+   "nome": "C.D. Nacional - Gil Vicente",
+   "quando": "2027-01-10T15:30Z",
+   "dove": "Estádio da Madeira",
+   "tv": ""
+  },
+  {
+   "nome": "Académico de Viseu - Casa Pia",
+   "quando": "2027-01-10T18:00Z",
+   "dove": "Estádio do Fontelo",
+   "tv": ""
+  },
+  {
+   "nome": "Arouca - Benfica",
+   "quando": "2027-01-10T18:00Z",
+   "dove": "Estádio Municipal de Arouca",
+   "tv": ""
+  },
+  {
+   "nome": "Rio Ave - Moreirense",
+   "quando": "2027-01-10T18:00Z",
+   "dove": "Estádio do Rio Ave",
+   "tv": ""
+  },
+  {
+   "nome": "Braga - FC Porto",
+   "quando": "2027-01-10T20:30Z",
+   "dove": "Estádio Municipal de Braga",
+   "tv": ""
+  },
+  {
+   "nome": "FC Famalicao - Vitória de Guimaraes",
+   "quando": "2027-01-11T18:45Z",
+   "dove": "Estádio Municipal 22 de Junho",
+   "tv": ""
+  },
+  {
+   "nome": "Estrela - Estoril",
+   "quando": "2027-01-11T20:15Z",
+   "dove": "Estádio José Gomes",
+   "tv": ""
   }
  ],
  "premier": [
   {
-   "nome": "Aston Villa - Leeds United",
-   "quando": "2026-12-26T12:30Z",
-   "dove": "Villa Park",
-   "tv": "Universo, USA Net"
-  },
-  {
-   "nome": "Everton - Sunderland",
-   "quando": "2026-12-26T15:00Z",
-   "dove": "Hill Dickinson Stadium",
+   "nome": "Leeds United - Everton",
+   "quando": "2027-01-01T20:00Z",
+   "dove": "Elland Road",
    "tv": "USA Net, Universo"
   },
   {
-   "nome": "Fulham - Brighton & Hove Albion",
-   "quando": "2026-12-26T15:00Z",
-   "dove": "Craven Cottage",
-   "tv": "Peacock"
-  },
-  {
-   "nome": "Ipswich Town - Brentford",
-   "quando": "2026-12-26T15:00Z",
-   "dove": "Portman Road",
-   "tv": "Peacock"
-  },
-  {
-   "nome": "Tottenham Hotspur - AFC Bournemouth",
-   "quando": "2026-12-26T15:00Z",
-   "dove": "Tottenham Hotspur Stadium",
-   "tv": "Peacock"
-  },
-  {
-   "nome": "Hull City - Liverpool",
-   "quando": "2026-12-26T17:30Z",
-   "dove": "The MKM Stadium",
-   "tv": "NBC, Universo, Tele"
-  },
-  {
-   "nome": "Newcastle United - Manchester City",
-   "quando": "2026-12-26T20:00Z",
-   "dove": "St. James' Park",
-   "tv": "NBC, Tele, Universo"
-  },
-  {
-   "nome": "Coventry City - Chelsea",
-   "quando": "2026-12-27T14:00Z",
-   "dove": "Coventry Building Society Arena",
+   "nome": "Brighton & Hove Albion - Manchester United",
+   "quando": "2027-01-02T12:30Z",
+   "dove": "American Express Stadium",
    "tv": "USA Net, Tele"
   },
   {
-   "nome": "Manchester United - Nottingham Forest",
-   "quando": "2026-12-27T16:30Z",
-   "dove": "Old Trafford",
+   "nome": "Arsenal - Ipswich Town",
+   "quando": "2027-01-02T15:00Z",
+   "dove": "Emirates Stadium",
+   "tv": "Peacock"
+  },
+  {
+   "nome": "Brentford - Crystal Palace",
+   "quando": "2027-01-02T15:00Z",
+   "dove": "Gtech Community Stadium",
+   "tv": "Peacock"
+  },
+  {
+   "nome": "Liverpool - Coventry City",
+   "quando": "2027-01-02T15:00Z",
+   "dove": "Anfield",
    "tv": "USA Net, Tele"
   },
   {
-   "nome": "Crystal Palace - Arsenal",
-   "quando": "2026-12-27T19:00Z",
-   "dove": "Selhurst Park",
-   "tv": "NBC, Tele"
-  },
-  {
-   "nome": "Hull City - Leeds United",
-   "quando": "2026-12-29T19:30Z",
-   "dove": "The MKM Stadium",
+   "nome": "Nottingham Forest - Fulham",
+   "quando": "2027-01-02T15:00Z",
+   "dove": "The City Ground",
    "tv": "Peacock"
   },
   {
-   "nome": "Tottenham Hotspur - Brighton & Hove Albion",
-   "quando": "2026-12-29T19:30Z",
-   "dove": "Tottenham Hotspur Stadium",
+   "nome": "Sunderland - Hull City",
+   "quando": "2027-01-02T15:00Z",
+   "dove": "Stadium of Light",
    "tv": "Peacock"
+  },
+  {
+   "nome": "AFC Bournemouth - Aston Villa",
+   "quando": "2027-01-02T17:30Z",
+   "dove": "Vitality Stadium",
+   "tv": "NBC"
+  },
+  {
+   "nome": "Chelsea - Newcastle United",
+   "quando": "2027-01-03T14:00Z",
+   "dove": "Stamford Bridge",
+   "tv": ""
+  },
+  {
+   "nome": "Manchester City - Tottenham Hotspur",
+   "quando": "2027-01-03T16:30Z",
+   "dove": "Etihad Stadium",
+   "tv": ""
+  },
+  {
+   "nome": "Arsenal - Brentford",
+   "quando": "2027-01-05T19:30Z",
+   "dove": "Emirates Stadium",
+   "tv": ""
+  },
+  {
+   "nome": "Brighton & Hove Albion - AFC Bournemouth",
+   "quando": "2027-01-05T19:30Z",
+   "dove": "American Express Stadium",
+   "tv": ""
   }
  ]
 };

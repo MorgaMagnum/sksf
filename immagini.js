@@ -2350,5 +2350,84 @@ window.IMG = {
  "finalmente-da-soli": {
   "url": "https://i.ytimg.com/vi/s0oo3kVWmHk/hqdefault.jpg",
   "fonte": "YouTube: Enfim Sós | Trailer oficial | Netflix Brasil"
+ },
+ "stuck-on-me": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1798659898",
+  "fonte": "Steam: Stuck On Me",
+  "uscita": "2026-12-10"
+ },
+ "big-walk": {
+  "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1478500/library_600x900.jpg",
+  "fonte": "Steam: Big Walk",
+  "uscita": "2026-08-04"
+ },
+ "party-club-hangry": {
+  "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276750/68b9a520e090b4ca1253df8ccbb991e2a48b106d/header.jpg?t=1798702899",
+  "fonte": "Steam: Party Club: Hangry Animals",
+  "uscita": "2027-01-15"
+ },
+ "gialappa-docuserie": {
+  "url": "https://i.ytimg.com/vi/ICScGDhpvsQ/hqdefault.jpg",
+  "fonte": "YouTube: Car Carlo Pravettoni e i Sardi | L’assurda Storia della Gialappa’s band"
+ },
+ "body-at-the-mansion": {
+  "url": "https://i.ytimg.com/vi/p2dpI0IVHnQ/hqdefault.jpg",
+  "fonte": "YouTube: The Body at the Mansion | Official Trailer | Netflix"
+ },
+ "senza-volto-netflix": {
+  "url": "https://i.ytimg.com/vi/cGD5fkPfwLs/hqdefault.jpg",
+  "fonte": "YouTube: Senza Volto | Trailer Ufficiale | Netflix Italia"
+ },
+ "the-pitt-3": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/The_Pitt_Max_series_logo.svg/960px-The_Pitt_Max_series_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fonte": "Wikipedia en: The Pitt"
+ },
+ "fallout-shelter-experiment": {
+  "url": "https://i.ytimg.com/vi/tD7tEBYlC5I/hqdefault.jpg",
+  "fonte": "YouTube: Fallout Shelter: The Experiment  – Official Trailer | Prime Video"
+ },
+ "beekeeper-2": {
+  "url": "https://i.ytimg.com/vi/zaxr75gu9Ng/hqdefault.jpg",
+  "fonte": "YouTube: THE BEEKEEPER 2 Trailer Ita Ufficiale (2027) Jason Statham"
+ },
+ "free-bert-2": {
+  "url": "https://i.ytimg.com/vi/L6nDQCEH6S8/hqdefault.jpg",
+  "fonte": "YouTube: Free Bert: Season 2 | Official Trailer | Netflix"
+ },
+ "artificial-guadagnino": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/3/39/Artificial_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Artificial (2026 film)"
+ },
+ "rimani-ancora": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Remain_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Remain (film)"
+ },
+ "ink-boyle": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/05/Ink_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fonte": "Wikipedia en: Ink (2026 film)"
+ },
+ "narnia-nipote-mago": {
+  "url": "https://i.ytimg.com/vi/gDJ-ini7fF0/hqdefault.jpg",
+  "fonte": "YouTube: NARNIA: THE MAGICIAN’S NEPHEW | Official Trailer | Netflix"
+ },
+ "follemente-2": {
+  "url": "https://i.ytimg.com/vi/YsKwV2YvinY/hqdefault.jpg",
+  "fonte": "YouTube: FolleMente - Capitolo II di Paolo Genovese (2027) - Teaser Ufficiale"
+ },
+ "exorcist-martiri": {
+  "url": "https://i.ytimg.com/vi/G13U9iQGa0g/hqdefault.jpg",
+  "fonte": "YouTube: The Exorcist: Martyrs | Official Trailer 2"
+ },
+ "spie-per-caso-tokyo": {
+  "url": "https://i.ytimg.com/vi/8oOH__CK_iM/hqdefault.jpg",
+  "fonte": "YouTube: CHRISTIAN DE SICA, LILLO e CALABRESI raccontano il terremoto sul set di Spie per caso:Missione Tokyo"
+ },
+ "kennedy-netflix": {
+  "url": "https://i.ytimg.com/vi/95IAz76tIZk/hqdefault.jpg",
+  "fonte": "YouTube: Ecco Michael Fassbender nei panni di Joe Kennedy Sr. nel nuovo dramma Netflix"
+ },
+ "bsmt": {
+  "url": "https://i.ytimg.com/vi/0_GqHSiETPw/hqdefault.jpg",
+  "fonte": "YouTube: Era l'UNICA bambina tra i MASCHI, oggi è CAMPIONESSA WNBA! CECILIA ZANDALASINI passa dal BSMT"
  }
 };

@@ -19,10 +19,10 @@ window.PUNTATE = {
  "vice": {
   "canale": "UCn8zNIfYAQNdrFRrr8oibKw",
   "nomeCanale": "VICE",
-  "titolo": "The REAL Witches Of Cheshire | RULE BRITANNIA",
-  "url": "https://www.youtube.com/watch?v=0n_zofxtdpM",
-  "data": "2026-12-21",
-  "thumb": "https://i1.ytimg.com/vi/0n_zofxtdpM/hqdefault.jpg"
+  "titolo": "Anna Delvey: America's Most Controversial Socialite | PUBLIC ENEMY",
+  "url": "https://www.youtube.com/watch?v=-i8fNh5GXLI",
+  "data": "2026-12-29",
+  "thumb": "https://i2.ytimg.com/vi/-i8fNh5GXLI/hqdefault.jpg"
  },
  "falsissimo": {
   "canale": "UCuqUDrPi1CPUzZIH6G6NSMQ",
@@ -43,18 +43,18 @@ window.PUNTATE = {
  "hot-ones": {
   "canale": "UCPD_bxCRGpmmeQcbe2kpPaA",
   "nomeCanale": "First We Feast",
-  "titolo": "Gianmarco Soresi | Hot Ones Game Night",
-  "url": "https://www.youtube.com/watch?v=p79_oIHh2XA",
-  "data": "2026-12-23",
-  "thumb": "https://i1.ytimg.com/vi/p79_oIHh2XA/hqdefault.jpg"
+  "titolo": "The Best Da Bomb Reactions of 2026 | Hot Ones",
+  "url": "https://www.youtube.com/watch?v=388rb9SgMm0",
+  "data": "2026-12-29",
+  "thumb": "https://i4.ytimg.com/vi/388rb9SgMm0/hqdefault.jpg"
  },
  "why-files": {
   "canale": "UCIFk2uvCNcEmZ77g0ESKLcQ",
   "nomeCanale": "The Why Files",
-  "titolo": "The Why Files: You'll Log | 10 Hours of Crackling Fire",
-  "url": "https://www.youtube.com/watch?v=JFM4dradzkg",
-  "data": "2026-12-22",
-  "thumb": "https://i3.ytimg.com/vi/JFM4dradzkg/hqdefault.jpg"
+  "titolo": "Lost Technology of the Ancients | Basement Compilation",
+  "url": "https://www.youtube.com/watch?v=qkFh66BtXGg",
+  "data": "2026-12-28",
+  "thumb": "https://i2.ytimg.com/vi/qkFh66BtXGg/hqdefault.jpg"
  },
  "lemmino": {
   "canale": "UCRcgy6GzDeccI7dkbbBna3Q",
@@ -67,10 +67,10 @@ window.PUNTATE = {
  "mrballen": {
   "canale": "UCtPrkXdtCM5DACLufB9jbsA",
   "nomeCanale": "MrBallen",
-  "titolo": "He went to extreme lengths to prove his theory",
-  "url": "https://www.youtube.com/watch?v=gdeNKdRGV5g",
-  "data": "2026-12-23",
-  "thumb": "https://i4.ytimg.com/vi/gdeNKdRGV5g/hqdefault.jpg"
+  "titolo": "One mistake wiped them off the map",
+  "url": "https://www.youtube.com/watch?v=YP8BzRLXAOI",
+  "data": "2026-12-30",
+  "thumb": "https://i2.ytimg.com/vi/YP8BzRLXAOI/hqdefault.jpg"
  },
  "nexpo": {
   "canale": "UCpFFItkfZz1qz5PpHpqzYBw",
@@ -83,18 +83,18 @@ window.PUNTATE = {
  "wendigoon": {
   "canale": "UC3cpN6gcJQqcCM6mxRUo_dA",
   "nomeCanale": "Wendigoon",
-  "titolo": "The Obelisk & the Monsters We Can't Remember",
-  "url": "https://www.youtube.com/watch?v=9u5MviEEhRU",
-  "data": "2026-11-30",
-  "thumb": "https://i2.ytimg.com/vi/9u5MviEEhRU/hqdefault.jpg"
+  "titolo": "The Cryptid Iceberg & Tier List",
+  "url": "https://www.youtube.com/watch?v=NMOcsSepYDM",
+  "data": "2026-12-30",
+  "thumb": "https://i3.ytimg.com/vi/NMOcsSepYDM/hqdefault.jpg"
  },
  "kill-tony": {
   "canale": "UCwzCMiicL-hBUzyjWiJaseg",
   "nomeCanale": "Kill Tony",
-  "titolo": "KT #799 - JOE ROGAN + JOEY DIAZ",
-  "url": "https://www.youtube.com/watch?v=O7cQ5ikcki8",
-  "data": "2026-12-22",
-  "thumb": "https://i4.ytimg.com/vi/O7cQ5ikcki8/hqdefault.jpg"
+  "titolo": "KT #800 - JESUS TREJO + EHSAN AHMAD",
+  "url": "https://www.youtube.com/watch?v=YZrmey4Wb8g",
+  "data": "2026-12-29",
+  "thumb": "https://i2.ytimg.com/vi/YZrmey4Wb8g/hqdefault.jpg"
  },
  "lundini": {
   "canale": "UCgmyZijl7MUwDu2WygA1Jdw",
@@ -107,26 +107,10 @@ window.PUNTATE = {
  "tintoria": {
   "canale": "UCvbLX67F72gQBrqE4IX5yGA",
   "nomeCanale": "Tintoria Podcast",
-  "titolo": "Tintoria #327 Diletta Leotta",
-  "url": "https://www.youtube.com/watch?v=f3EznKJ-mzw",
-  "data": "2026-12-22",
-  "thumb": "https://i3.ytimg.com/vi/f3EznKJ-mzw/hqdefault.jpg"
- },
- "bsmt": {
-  "canale": "UC0Ku9Mx_Q6MYrnrLpv5R-KA",
-  "nomeCanale": "The BSMT by Gianluca Gazzoli",
-  "titolo": "È in TUTTE le case d'ITALIA, ma chi è davvero? CAROLINA BENVENGA passa dal BSMT",
-  "url": "https://www.youtube.com/watch?v=GSp3tG3YxXc",
-  "data": "2026-12-24",
-  "thumb": "https://i4.ytimg.com/vi/GSp3tG3YxXc/hqdefault.jpg"
- },
- "pulp-podcast": {
-  "canale": "UCY99TnBJ8xyat2lpeN_hcEA",
-  "nomeCanale": "Pulp Podcast",
-  "titolo": "Cuciniamo con Iginio Massari, Awed, Dadda e Dose | Pulp Podcast #77",
-  "url": "https://www.youtube.com/watch?v=mbZVrjcUOpI",
-  "data": "2026-12-21",
-  "thumb": "https://i2.ytimg.com/vi/mbZVrjcUOpI/hqdefault.jpg"
+  "titolo": "Tintoria #328 Ivano Bisi",
+  "url": "https://www.youtube.com/watch?v=wrWpD-vEoVQ",
+  "data": "2026-12-29",
+  "thumb": "https://i4.ytimg.com/vi/wrWpD-vEoVQ/hqdefault.jpg"
  },
  "cachemire": {
   "canale": "UCjFcu9AcbSw_0iLoXcb1y7Q",
@@ -139,10 +123,10 @@ window.PUNTATE = {
  "one-more-time": {
   "canale": "UCXuc_HVyuWFoWQa1zyyuqJw",
   "nomeCanale": "PODCAST ONE MORE TIME di Luca Casadei",
-  "titolo": "Kean Talingdan, quella notte a Crans-Montana – One More Time",
-  "url": "https://www.youtube.com/watch?v=O8yuGpvRcc4",
-  "data": "2026-12-22",
-  "thumb": "https://i4.ytimg.com/vi/O8yuGpvRcc4/hqdefault.jpg"
+  "titolo": "Alessandra Calò, mamma di 14 figli - One More Time",
+  "url": "https://www.youtube.com/watch?v=ZotVNcmEqJM",
+  "data": "2026-12-29",
+  "thumb": "https://i3.ytimg.com/vi/ZotVNcmEqJM/hqdefault.jpg"
  },
  "mrbeast": {
   "canale": "UCX6OQ3DkcsbYNE6H8uQQuVA",
@@ -171,18 +155,18 @@ window.PUNTATE = {
  "sidemen": {
   "canale": "UCDogdKl7t7NHzQ95aEwkdMw",
   "nomeCanale": "Sidemen",
-  "titolo": "SIDEMEN SPEND $100,000 ON YOUTUBERS: CHRISTMAS EDITION",
-  "url": "https://www.youtube.com/watch?v=ghNHKG0wYZ4",
-  "data": "2026-12-20",
-  "thumb": "https://i4.ytimg.com/vi/ghNHKG0wYZ4/hqdefault.jpg"
+  "titolo": "SIDEMEN AWARDS 2026",
+  "url": "https://www.youtube.com/watch?v=L_QDuOQSz1w",
+  "data": "2026-12-27",
+  "thumb": "https://i1.ytimg.com/vi/L_QDuOQSz1w/hqdefault.jpg"
  },
  "yes-theory": {
   "canale": "UCvK4bOhULCpmLabd2pDMtnA",
   "nomeCanale": "Yes Theory",
-  "titolo": "Inside \"Africa's North Korea\" (no wifi, no phone data)",
-  "url": "https://www.youtube.com/watch?v=uR9z5Ph3LRc",
-  "data": "2026-12-13",
-  "thumb": "https://i2.ytimg.com/vi/uR9z5Ph3LRc/hqdefault.jpg"
+  "titolo": "Inside Brazil's Unsolved Alien Encounter (UFO Crash + Aliens Recovered)",
+  "url": "https://www.youtube.com/watch?v=APvpMgnS1go",
+  "data": "2026-12-27",
+  "thumb": "https://i2.ytimg.com/vi/APvpMgnS1go/hqdefault.jpg"
  },
  "drew-binsky": {
   "canale": "UC0Ize0RLIbGdH5x4wI45G-A",
@@ -195,18 +179,18 @@ window.PUNTATE = {
  "real-stories": {
   "canale": "UCu4XcDBdnZkV6-5z2f16M0g",
   "nomeCanale": "Real Stories",
-  "titolo": "Remembering Clint Eastwood: The Untold Story of Hollywood’s Greatest Legend",
-  "url": "https://www.youtube.com/watch?v=ms7XwRYbSVE",
-  "data": "2026-12-23",
-  "thumb": "https://i2.ytimg.com/vi/ms7XwRYbSVE/hqdefault.jpg"
+  "titolo": "What is the  'Fake Homeless' Epidemic?",
+  "url": "https://www.youtube.com/watch?v=P6AbI5p5Yw0",
+  "data": "2026-12-29",
+  "thumb": "https://i1.ytimg.com/vi/P6AbI5p5Yw0/hqdefault.jpg"
  },
  "kings-league": {
   "canale": "UCFQ7VowR_DImhFRfbz-0FNw",
   "nomeCanale": "Sergio Cruz ufficiale",
-  "titolo": "TEDESCA CHALLENGE SERIE A 2027 ! W/PirlasV, Ragnar & Gilbert Nana",
-  "url": "https://www.youtube.com/watch?v=OhWB-mj32wc",
-  "data": "2026-12-22",
-  "thumb": "https://i4.ytimg.com/vi/OhWB-mj32wc/hqdefault.jpg"
+  "titolo": "MUNDIALITO BUBBLE FOOTBALL CHALLENGE! *cadute epiche* 😂  w/PirlasV & Sergej GK",
+  "url": "https://www.youtube.com/watch?v=SSi_y9bAujE",
+  "data": "2026-12-31",
+  "thumb": "https://i4.ytimg.com/vi/SSi_y9bAujE/hqdefault.jpg"
  },
  "the-jackal": {
   "canale": "UCpB9uxBH-Hjoj_Jd9cnRC_w",
@@ -235,10 +219,10 @@ window.PUNTATE = {
  "nova-lectio": {
   "canale": "UCRCWJCFoZUvkkWzIqzfBy6g",
   "nomeCanale": "Nova Lectio",
-  "titolo": "Da quando festeggiamo il Natale così?",
-  "url": "https://www.youtube.com/watch?v=wwWK7gMPSYA",
-  "data": "2026-12-23",
-  "thumb": "https://i4.ytimg.com/vi/wwWK7gMPSYA/hqdefault.jpg"
+  "titolo": "Se l’IA è così pericolosa, perché non ci fermiamo?",
+  "url": "https://www.youtube.com/watch?v=kHhMChL5h50",
+  "data": "2026-12-31",
+  "thumb": "https://i4.ytimg.com/vi/kHhMChL5h50/hqdefault.jpg"
  },
  "elisa-true-crime": {
   "canale": "UCxH0MkY6v0sjZzmMgW9TSRQ",
@@ -251,18 +235,18 @@ window.PUNTATE = {
  "veritasium": {
   "canale": "UCHnyfMqiRRG1u-2MsSQLbXA",
   "nomeCanale": "Veritasium",
-  "titolo": "Stealth is so much weirder than I thought...",
-  "url": "https://www.youtube.com/watch?v=A_5xGnBny0k",
-  "data": "2026-12-07",
-  "thumb": "https://i2.ytimg.com/vi/A_5xGnBny0k/hqdefault.jpg"
+  "titolo": "The Deadliest Radiation Problem No One Knows About",
+  "url": "https://www.youtube.com/watch?v=_lvztttSpS8",
+  "data": "2026-12-31",
+  "thumb": "https://i4.ytimg.com/vi/_lvztttSpS8/hqdefault.jpg"
  },
  "mark-rober": {
   "canale": "UCY1kMZp36IQSyNx_9h4mpCg",
   "nomeCanale": "Mark Rober",
-  "titolo": "I Cooked Steak with Lightning",
-  "url": "https://www.youtube.com/watch?v=cmGMlzXlbUQ",
-  "data": "2026-11-27",
-  "thumb": "https://i4.ytimg.com/vi/cmGMlzXlbUQ/hqdefault.jpg"
+  "titolo": "I Finally Have My Dream Job",
+  "url": "https://www.youtube.com/watch?v=Vd0ZKnoib7A",
+  "data": "2026-12-25",
+  "thumb": "https://i3.ytimg.com/vi/Vd0ZKnoib7A/hqdefault.jpg"
  },
  "johnny-harris": {
   "canale": "UCmGSJVG3mCRXVOP4yZrU1Dw",
@@ -307,10 +291,10 @@ window.PUNTATE = {
  "fern": {
   "canale": "UCODHrzPMGbNv67e84WDZhQQ",
   "nomeCanale": "fern",
-  "titolo": "The Taiwan War Explained Before It Happens",
-  "url": "https://www.youtube.com/watch?v=4GMTBVa3p3c",
-  "data": "2026-12-21",
-  "thumb": "https://i1.ytimg.com/vi/4GMTBVa3p3c/hqdefault.jpg"
+  "titolo": "Why the German Chancellor Is So Hard to Kill",
+  "url": "https://www.youtube.com/watch?v=G5Wq2XF-SIU",
+  "data": "2026-12-30",
+  "thumb": "https://i4.ytimg.com/vi/G5Wq2XF-SIU/hqdefault.jpg"
  },
  "bald-bankrupt": {
   "canale": "UCxDZs_ltFFvn0FDHT6kmoXA",
@@ -336,12 +320,20 @@ window.PUNTATE = {
   "data": "2026-12-19",
   "thumb": "https://i2.ytimg.com/vi/UBIWMifKX_E/hqdefault.jpg"
  },
+ "harald-baldr": {
+  "canale": "UCKr68ZJ4vv6VloNdnS2hjhA",
+  "nomeCanale": "Harald Baldr",
+  "titolo": "$140 Night Train to Vietnam’s Foggiest Town 🚂",
+  "url": "https://www.youtube.com/watch?v=IEqSq2B7OyY",
+  "data": "2026-12-25",
+  "thumb": "https://i2.ytimg.com/vi/IEqSq2B7OyY/hqdefault.jpg"
+ },
  "power-slap": {
   "canale": "UCX5jqLi06mE3M3L_lAdj-eQ",
   "nomeCanale": "Power Slap",
-  "titolo": "PUT TO SHLEEP 💤 | Power Slap 25: Horelican vs Vujicic | FULL MATCH",
-  "url": "https://www.youtube.com/watch?v=NsgRZr7SsZ8",
-  "data": "2026-12-24",
-  "thumb": "https://i3.ytimg.com/vi/NsgRZr7SsZ8/hqdefault.jpg"
+  "titolo": "THE MARIACHI IS IN TOWN 🕺 | Power Slap 26: Montoya vs Logan | FULL MATCH",
+  "url": "https://www.youtube.com/watch?v=3rCGCPHRaB8",
+  "data": "2026-12-30",
+  "thumb": "https://i4.ytimg.com/vi/3rCGCPHRaB8/hqdefault.jpg"
  }
 };

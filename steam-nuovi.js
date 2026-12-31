@@ -1,273 +1,273 @@
-// Generato da steam-nuovi.mjs il 2026-12-24. Non modificare a mano.
+// Generato da steam-nuovi.mjs il 2026-12-31. Non modificare a mano.
 window.STEAM_NUOVI = [
  {
-  "appid": "756360",
-  "titolo": "LINCH",
-  "data": "23 dic 2026",
-  "prezzo": "2,99€",
-  "recensioni": "Nella media",
-  "url": "https://store.steampowered.com/app/756360/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756360/737383ac70a3bfda61bc8e49575d3c10031ab26b/header.jpg?t=1798076755"
- },
- {
-  "appid": "5403550",
-  "titolo": "Runemoor",
-  "data": "23 dic 2026",
+  "appid": "5588000",
+  "titolo": "AFK Throne",
+  "data": "30 dic 2026",
   "prezzo": "Gratis",
-  "recensioni": "Nella media",
-  "url": "https://store.steampowered.com/app/5403550/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/0515680c329d130ccfad5a06b638ff1af5d1eec6/header.jpg?t=1798045418"
- },
- {
-  "appid": "1144800",
-  "titolo": "Drop In - VR F2P",
-  "data": "22 dic 2026",
-  "prezzo": "Gratis",
-  "recensioni": "Molto positive",
-  "url": "https://store.steampowered.com/app/1144800/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144800/header.jpg?t=1798002990"
- },
- {
-  "appid": "780270",
-  "titolo": "Brimstone Brawlers - Early Access",
-  "data": "22 dic 2026",
-  "prezzo": "14,49€",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/780270/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780270/header.jpg?t=1797990804"
- },
- {
-  "appid": "720830",
-  "titolo": "Subtransit Drive",
-  "data": "22 dic 2026",
-  "prezzo": "27,44€",
-  "recensioni": "Molto positive",
-  "url": "https://store.steampowered.com/app/720830/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/206aae57a5e11fe2bfc4bfbbc7d8f3d3a74d1b8e/header.jpg?t=1797990942"
- },
- {
-  "appid": "5183520",
-  "titolo": "Wish Impossible",
-  "data": "22 dic 2026",
-  "prezzo": "6,64€",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/5183520/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183520/61ce9a0ca23878cdf00e22411fd833d55a88fe06/header.jpg?t=1798060356"
- },
- {
-  "appid": "5659500",
-  "titolo": "Cinder Vigil",
-  "data": "22 dic 2026",
-  "prezzo": "4,40€",
-  "recensioni": "Molto positive",
-  "url": "https://store.steampowered.com/app/5659500/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659500/0e80db1a9a02669648bd62d5d899b7e87ede4881/header.jpg?t=1798110878"
- },
- {
-  "appid": "873270",
-  "titolo": "Rolled Out!",
-  "data": "21 dic 2026",
-  "prezzo": "12,59€",
-  "recensioni": "Molto positive",
-  "url": "https://store.steampowered.com/app/873270/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/873270/604536444f47882e62d2c9dd987613cd3bfc08d7/header.jpg?t=1797894306"
- },
- {
-  "appid": "4781800",
-  "titolo": "Zoocatchers",
-  "data": "21 dic 2026",
-  "prezzo": "5,29€",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/4781800/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781800/02a1fbff6cfbf4843b4f5b863281c93405cd8bfc/header.jpg?t=1797995522"
- },
- {
-  "appid": "4914960",
-  "titolo": "ORION",
-  "data": "21 dic 2026",
-  "prezzo": "8,69€",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/4914960/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4914960/a7635da409ae06e4252bb1ca905513607524bd92/header.jpg?t=1797917048"
- },
- {
-  "appid": "3629570",
-  "titolo": "Red Core Division",
-  "data": "21 dic 2026",
-  "prezzo": "3,74€",
-  "recensioni": "Perlopiù negative",
-  "url": "https://store.steampowered.com/app/3629570/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3629570/902bb543db0c2fe66b6223b23c13bacd3fbd4a10/header.jpg?t=1797885517"
- },
- {
-  "appid": "3556350",
-  "titolo": "DRAFTYCAR 2",
-  "data": "21 dic 2026",
-  "prezzo": "11,83€",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/3556350/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556350/d6742db6aa6de54af936938a6d2711324118c376/header.jpg?t=1798080491"
- },
- {
-  "appid": "5630310",
-  "titolo": "坦克大战2026",
-  "data": "21 dic 2026",
-  "prezzo": "6,23€",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/5630310/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630310/7f1ea49fa18106441fe033691ee7871b3b299fff/header.jpg?t=1797880260"
- },
- {
-  "appid": "4241310",
-  "titolo": "Oceanarium Fishing",
-  "data": "21 dic 2026",
-  "prezzo": "3,99€",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/4241310/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241310/95ba0a577147b139d26024216b4e2c312b0bfb1d/header.jpg?t=1797966275"
- },
- {
-  "appid": "5539860",
-  "titolo": "Ascenfell",
-  "data": "21 dic 2026",
-  "prezzo": "Gratis",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/5539860/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539860/9c86555828bf681c9eb632f831759f84f91f83c7/header.jpg?t=1797938793"
- },
- {
-  "appid": "4502660",
-  "titolo": "Homeguard",
-  "data": "21 dic 2026",
-  "prezzo": "7,68€",
   "recensioni": "Perlopiù positive",
-  "url": "https://store.steampowered.com/app/4502660/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4502660/dbd7f021349064bc736d8c182e0641ac312b75b7/header.jpg?t=1797857116"
+  "url": "https://store.steampowered.com/app/5588000/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588000/8d3b81fa72871a534a317a4d29895e54f85cebcc/header.jpg?t=1798676053"
  },
  {
-  "appid": "5661450",
-  "titolo": "Hulin Backrooms RPG",
-  "data": "21 dic 2026",
-  "prezzo": "5,21€",
-  "recensioni": "Nella media",
-  "url": "https://store.steampowered.com/app/5661450/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661450/fd4818ad02c874db4cc2104b7c61c07e537bc599/header.jpg?t=1797851865"
- },
- {
-  "appid": "5319080",
-  "titolo": "Iron Trails",
-  "data": "20 dic 2026",
-  "prezzo": "23,19€",
+  "appid": "5824390",
+  "titolo": "Before Tuonela",
+  "data": "30 dic 2026",
+  "prezzo": "Gratis",
   "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/5319080/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5319080/294ad34748c1203f5b81ab8bbbfe3f7e1df42d8b/header.jpg?t=1798015123"
+  "url": "https://store.steampowered.com/app/5824390/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/75fa28bb7a59610c5996c29f446f4c8c171385e9/header.jpg?t=1798713507"
  },
  {
-  "appid": "4828800",
-  "titolo": "L'avventura di Alice sul desktop",
-  "data": "20 dic 2026",
+  "appid": "4595270",
+  "titolo": "Tactical Commanders R",
+  "data": "30 dic 2026",
+  "prezzo": "16,19€",
+  "recensioni": "Molto positive",
+  "url": "https://store.steampowered.com/app/4595270/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4595270/4b1b1fda74f43b02bddae9bb87aba3fbadb93ac0/header.jpg?t=1798694649"
+ },
+ {
+  "appid": "5484230",
+  "titolo": "BIRDS HUNTING",
+  "data": "30 dic 2026",
+  "prezzo": "4,15€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5484230/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484230/269d8df4a6108e98848ff422f46a97a9479bb507/header.jpg?t=1798641512"
+ },
+ {
+  "appid": "4766400",
+  "titolo": "Fairyland Online",
+  "data": "29 dic 2026",
+  "prezzo": "Gratis",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/4766400/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766400/6700df1e647650a58a788b58cb5ee7f82088dede/header.jpg?t=1798613639"
+ },
+ {
+  "appid": "5373440",
+  "titolo": "AfterRealm: Memories",
+  "data": "29 dic 2026",
+  "prezzo": "9,69€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5373440/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373440/60f85b606707f79623374d57ccbcb48badaa4df6/header.jpg?t=1798609191"
+ },
+ {
+  "appid": "3011610",
+  "titolo": "Privateer Online",
+  "data": "29 dic 2026",
+  "prezzo": "Gratis",
+  "recensioni": "Perlopiù negative",
+  "url": "https://store.steampowered.com/app/3011610/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3011610/079584fbacf51df207ea4b43c7a729b1caafbb40/header.jpg?t=1798581380"
+ },
+ {
+  "appid": "4955600",
+  "titolo": "Capy of Gods",
+  "data": "29 dic 2026",
   "prezzo": "3,11€",
-  "recensioni": "Nella media",
-  "url": "https://store.steampowered.com/app/4828800/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/e8c4d4a061f7e137f6d10ca24ff8dd8a41a7e30d/header.jpg?t=1797812218"
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/4955600/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/0ee71e1597d3efd4ba4ec71b4d7318c6fc3b69b7/header_alt_assets_0.jpg?t=1798572672"
  },
  {
-  "appid": "5673600",
-  "titolo": "1,000,000 Zombies",
-  "data": "20 dic 2026",
+  "appid": "5695060",
+  "titolo": "No More BzZz",
+  "data": "29 dic 2026",
+  "prezzo": "7,38€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5695060/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695060/8f7701faee2a8449ca20b2862a5a132bf2777a46/header.jpg?t=1798541644"
+ },
+ {
+  "appid": "5673080",
+  "titolo": "天尊传奇",
+  "data": "28 dic 2026",
+  "prezzo": "Gratis",
+  "recensioni": "Molto positive",
+  "url": "https://store.steampowered.com/app/5673080/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/65fd252cd8a566d2cac2777b2c1253745d89a779/header.jpg?t=1798513670"
+ },
+ {
+  "appid": "2967820",
+  "titolo": "Warriors of Thalyrion",
+  "data": "28 dic 2026",
   "prezzo": "5,77€",
   "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/5673600/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/f1af2b28e21c6c465b70ad6207c310c17a0ce860/header_alt_assets_0.jpg?t=1798053192"
+  "url": "https://store.steampowered.com/app/2967820/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2967820/header.jpg?t=1798635556"
  },
  {
-  "appid": "1038080",
-  "titolo": "FortressCraft : Phoenix",
-  "data": "20 dic 2026",
-  "prezzo": "24,49€",
+  "appid": "5283140",
+  "titolo": "WHAT THE BOOM AM I?",
+  "data": "28 dic 2026",
+  "prezzo": "3,91€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5283140/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283140/55cdc4d7291a0873c4bb71fe4b6bc1871bb7be02/header.jpg?t=1798628560"
+ },
+ {
+  "appid": "5698220",
+  "titolo": "Supermarket Clean Up 2027",
+  "data": "28 dic 2026",
+  "prezzo": "3,30€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5698220/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698220/601de7f6385d030660c4615ea5b1da0d22b77f16/header.jpg?t=1798565657"
+ },
+ {
+  "appid": "5575500",
+  "titolo": "Warship Arsenal",
+  "data": "28 dic 2026",
+  "prezzo": "13,04€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5575500/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575500/408cabfafb2ef79eebea9f101f2a853b131e6def/header.jpg?t=1798547311"
+ },
+ {
+  "appid": "5672210",
+  "titolo": "Dig Through a Mountain",
+  "data": "27 dic 2026",
+  "prezzo": "6,23€",
+  "recensioni": "Nella media",
+  "url": "https://store.steampowered.com/app/5672210/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672210/473438e32a5667f62e401c044bc6b2252ce33241/header.jpg?t=1798442401"
+ },
+ {
+  "appid": "5781860",
+  "titolo": "Shhh! Babanne's Junkyard",
+  "data": "27 dic 2026",
+  "prezzo": "4,15€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5781860/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798413506"
+ },
+ {
+  "appid": "5770260",
+  "titolo": "街机合集：贪吃蛇、打砖块、下落拼块、迷宫坦克、弹球、迷宫拾光",
+  "data": "27 dic 2026",
+  "prezzo": "5,09€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5770260/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770260/f18f8458c548f7afe4de680f9c9af736b61ca7f4/header.jpg?t=1798393583"
+ },
+ {
+  "appid": "5793160",
+  "titolo": "Frutiger Sportsplex",
+  "data": "27 dic 2026",
+  "prezzo": "7,01€",
   "recensioni": "Perlopiù positive",
-  "url": "https://store.steampowered.com/app/1038080/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1038080/bdb6a1cda6aedd7b02329dd5542212dfb1ab3b57/header.jpg?t=1797767521"
+  "url": "https://store.steampowered.com/app/5793160/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793160/a581c1718803fb47fccea402b57cbf3f842667fc/header.jpg?t=1798386936"
  },
  {
-  "appid": "4781090",
-  "titolo": "Friction",
-  "data": "19 dic 2026",
-  "prezzo": "Gratis",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/4781090/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781090/4189cb6628f86b5799718bff2b53e3003a6471d1/header.jpg?t=1797709630"
- },
- {
-  "appid": "2558300",
-  "titolo": "Netherwyn",
-  "data": "19 dic 2026",
-  "prezzo": "12,31€",
+  "appid": "3613050",
+  "titolo": "Gravebound",
+  "data": "27 dic 2026",
+  "prezzo": "4,43€",
   "recensioni": "Nella media",
-  "url": "https://store.steampowered.com/app/2558300/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2558300/261befc33963ca6ba87c40ebafcb9632a359e005/header.jpg?t=1797695549"
+  "url": "https://store.steampowered.com/app/3613050/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613050/ac8cf611caf716eaa47a3289d3b745ef6fd98e9d/header.jpg?t=1798378013"
  },
  {
-  "appid": "5641330",
-  "titolo": "Nobunaga Arena",
-  "data": "18 dic 2026",
+  "appid": "5023050",
+  "titolo": "SUMMIT",
+  "data": "27 dic 2026",
   "prezzo": "Gratis",
   "recensioni": "Nella media",
-  "url": "https://store.steampowered.com/app/5641330/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/4dbadfef7d7a2cc339aba28eb6172aeb8adb95eb/header.jpg?t=1798030234"
+  "url": "https://store.steampowered.com/app/5023050/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023050/e6bc85b87ecc37530042a55a43c9cd16f124e692/header.jpg?t=1798362837"
  },
  {
-  "appid": "5149130",
-  "titolo": "Whispers from Below",
-  "data": "18 dic 2026",
-  "prezzo": "Gratis",
-  "recensioni": "Positive",
-  "url": "https://store.steampowered.com/app/5149130/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149130/fac86a591fb013f1671ce4c535b2646dee3ba0eb/header.jpg?t=1797914748"
- },
- {
-  "appid": "4799200",
-  "titolo": "Neophyte Protocol",
-  "data": "18 dic 2026",
-  "prezzo": "4,89€",
-  "recensioni": "Nella media",
-  "url": "https://store.steampowered.com/app/4799200/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799200/8c83ac6ff1f2a96e3bdfc6eda5df1a4cf0e5f39d/header.jpg?t=1797641702"
- },
- {
-  "appid": "4935330",
-  "titolo": "The Backrooms : Threshold",
-  "data": "18 dic 2026",
-  "prezzo": "13,49€",
+  "appid": "5783200",
+  "titolo": "Boom and Bust: A Minister's Dilemma",
+  "data": "26 dic 2026",
+  "prezzo": "15,29€",
   "recensioni": "Molto positive",
-  "url": "https://store.steampowered.com/app/4935330/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4935330/210182c756a0ba4e3dd66540b5bd385accfe7734/header.jpg?t=1798008010"
+  "url": "https://store.steampowered.com/app/5783200/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/33737022337ec9e07fcb9f1d3a3968c23162cee1/header.jpg?t=1798329336"
  },
  {
-  "appid": "4171130",
-  "titolo": "Isekai Guardians",
-  "data": "18 dic 2026",
+  "appid": "5309380",
+  "titolo": "Hidden Front",
+  "data": "26 dic 2026",
+  "prezzo": "4,63€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5309380/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/4a8cac5b10987dfd9459a5861455978547ea6670/header.jpg?t=1798302487"
+ },
+ {
+  "appid": "5793640",
+  "titolo": "Trust Me, I'm a Builder",
+  "data": "26 dic 2026",
+  "prezzo": "4,75€",
+  "recensioni": "Nella media",
+  "url": "https://store.steampowered.com/app/5793640/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793640/d1cc496ad47e31be632a056e56ad6661797119f4/header.jpg?t=1798574416"
+ },
+ {
+  "appid": "5519820",
+  "titolo": "BUBBA PEG SURVIVORS",
+  "data": "25 dic 2026",
+  "prezzo": "2,31€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5519820/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519820/177e82333c74414e204be8900cf15d840a342a67/header.jpg?t=1798690061"
+ },
+ {
+  "appid": "5412050",
+  "titolo": "UnLoop: Flat As Your Ass",
+  "data": "25 dic 2026",
+  "prezzo": "4,92€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5412050/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412050/8d89d9504bb6ce942f6c40186fcbc485cf8f8624/header.jpg?t=1798221618"
+ },
+ {
+  "appid": "5657910",
+  "titolo": "Celestial Peak",
+  "data": "25 dic 2026",
   "prezzo": "Gratis",
   "recensioni": "Nella media",
-  "url": "https://store.steampowered.com/app/4171130/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171130/2874f05acfda3df97af35f6c27e249aa4b6cfe92/header.jpg?t=1797631237"
+  "url": "https://store.steampowered.com/app/5657910/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657910/cf2dbb18303dee3c62e1818244c9cc6b3d361ae6/header.jpg?t=1798687968"
  },
  {
-  "appid": "5489350",
-  "titolo": "Galaxy Unwritten",
-  "data": "18 dic 2026",
-  "prezzo": "19,49€",
-  "recensioni": "Perlopiù positive",
-  "url": "https://store.steampowered.com/app/5489350/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489350/96e49bed59ab75c9d1f88c9aba551989a68b1039/header.jpg?t=1798027471"
+  "appid": "1408080",
+  "titolo": "Minigame Madness",
+  "data": "25 dic 2026",
+  "prezzo": "5,99€",
+  "recensioni": "Nella media",
+  "url": "https://store.steampowered.com/app/1408080/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1408080/dfe6723ae20a5a9a60fb48b92b269e4634e131d7/header_alt_assets_2.jpg?t=1798608956"
  },
  {
-  "appid": "5624970",
-  "titolo": "Worm Harvest",
-  "data": "18 dic 2026",
-  "prezzo": "7,38€",
-  "recensioni": "Perlopiù positive",
-  "url": "https://store.steampowered.com/app/5624970/",
-  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624970/ba86bb16d08d216cdd2cb820ba415938909cc509/header.jpg?t=1797681524"
+  "appid": "1361330",
+  "titolo": "Симулятор Бухания Online",
+  "data": "25 dic 2026",
+  "prezzo": "0,60€",
+  "recensioni": "Nella media",
+  "url": "https://store.steampowered.com/app/1361330/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361330/881ac8af9639560fd91f77ff4bd8ec9423a93f4d/header.jpg?t=1798391209"
+ },
+ {
+  "appid": "3182410",
+  "titolo": "Space Cat Forever",
+  "data": "25 dic 2026",
+  "prezzo": "8,72€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/3182410/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3182410/2835e4409e2817d92d1ec4ccd09e802441766d77/header.jpg?t=1798195735"
+ },
+ {
+  "appid": "5590960",
+  "titolo": "Biathlon Manager 2027",
+  "data": "25 dic 2026",
+  "prezzo": "11,59€",
+  "recensioni": "Positive",
+  "url": "https://store.steampowered.com/app/5590960/",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590960/d501c1a1626de853d0d976ef64276f3e83ca5ff8/header.jpg?t=1798194627"
  }
 ];
